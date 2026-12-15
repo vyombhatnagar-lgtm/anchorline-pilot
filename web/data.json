@@ -99,6 +99,60 @@
    "spy_entry": 693.36,
    "entry_price": 14.56,
    "filled": true
+  },
+  {
+   "id": "al-701e800f1f00b9d3e95c",
+   "news_id": "sec-0001193125-26-496741-index.htm",
+   "symbol": "LYEL",
+   "qty": 321,
+   "source": "sec-8k/earnings",
+   "confidence": 0.85,
+   "score": 0.722,
+   "trust": 0.85,
+   "headline": "8-K - Lyell Immunopharma, Inc. (0001806952) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526496741/0001193125-26-496741-index.htm",
+   "published": "2026-12-15T08:00:06-05:00",
+   "reason": "Lyell Immunopharma announced strong updated clinical data showing a 93% overall response rate and 73% complete response rate for ronde-cel in large B-cell lymphoma.",
+   "order_id": "79941968-4c12-49ff-bc93-c3b38eda3863",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 692.31
+  },
+  {
+   "id": "al-2b0661997dc9c88530ac",
+   "news_id": "sec-0001628280-26-079151-index.htm",
+   "symbol": "IRMD",
+   "qty": 53,
+   "source": "sec-8k/other",
+   "confidence": 0.75,
+   "score": 0.637,
+   "trust": 0.85,
+   "headline": "8-K - IRADIMED CORP (0001325618) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1325618/000162828026079151/0001628280-26-079151-index.htm",
+   "published": "2026-12-15T12:47:03-05:00",
+   "reason": "IRadimed Corporation declared a special cash dividend of $1.00 per share, which typically provides positive near-term price support.",
+   "order_id": "2d49dabe-0a84-4ff0-9fa5-5e4605de70aa",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 692.31
+  },
+  {
+   "id": "al-2447634e76c7521a24c2",
+   "news_id": "sec-0001193125-26-496727-index.htm",
+   "symbol": "PVLA",
+   "qty": 26,
+   "source": "sec-8k/approval",
+   "confidence": 0.7,
+   "score": 0.595,
+   "trust": 0.85,
+   "headline": "8-K - PALVELLA THERAPEUTICS, INC. (0001583648) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/0001193125-26-496727-index.htm",
+   "published": "2026-12-15T07:30:15-05:00",
+   "reason": "Palvella Therapeutics announced the dosing of the first patient in its Phase 3 VIRTA trial for QTORIN rapamycin in cutaneous venous malformations.",
+   "order_id": "1b60f6db-f3b9-4ed4-8b2a-4c5a02f9ee95",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 692.31
   }
  ],
  "trust": {},
@@ -308,7 +362,14 @@
   "bz-144677968",
   "bz-144677967",
   "bz-144677966",
-  "bz-144677965"
+  "bz-144677965",
+  "sec-0001628280-26-079151-index.htm",
+  "sec-0001493152-26-056775-index.htm",
+  "sec-0001493152-26-056773-index.htm",
+  "sec-0001193125-26-496741-index.htm",
+  "sec-0000950103-26-019242-index.htm",
+  "sec-0001193125-26-496732-index.htm",
+  "sec-0001193125-26-496727-index.htm"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -798,27 +859,6 @@
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "PVLA",
-   "headline": "Palvella Therapeutics Doses First Patient in Phase 3 VIRTA Trial of QTORIN\u2122 Rapamycin",
-   "why": "evidence score 0.49 below 0.5",
-   "url": "https://www.morningstar.com/news/globe-newswire/9896082/palvella-therapeutics-announces-first-patient-dosed-in-phase-3-virta-trial-of-qtorin-rapamycin-in-cutaneous-venous-malformations"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "BRBR",
-   "headline": "Bernstein Upgrades BellRing Brands to Outperform From Market Perform, Price Target is $23",
-   "why": "evidence score 0.45 below 0.5",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/bellring-brands-inc-von-bernstein-zum-kaufen-aufgeruestet-ce7850ded08ef521"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AVPT",
-   "headline": "Oppenheimer Initiates Coverage on AvePoint With Outperform Rating",
-   "why": "evidence score 0.41 below 0.5",
-   "url": "https://www.marketscreener.com/news/oppenheimer-initiates-coverage-on-avepoint-with-outperform-rating-25-price-target-ce7850dfd988ff20"
-  },
   {
    "date": "2026-12-15",
    "symbol": "CALY",
@@ -2190,13 +2230,41 @@
    "headline": "Clarksons Securities Serves as Financial Advisor in SEACOR Marine Take-Private Transaction",
    "why": "analyst model: Disclosure of a financial advisory role in a transaction.",
    "url": "https://www.globenewswire.com/news-release/2026/12/14/3421197/0/en/seacor-marine-to-be-acquired-by-britoil-in-all-cash-transaction.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AASP",
+   "headline": "8-K - Agassi Sports Entertainment Corp. (0000930245) (Filer)",
+   "why": "analyst model: Filing discusses lock-up agreements and waivers rather than operational growth catalysts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/930245/000149315226056775/0001493152-26-056775-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SPAI",
+   "headline": "8-K - Safe Pro Group Inc. (0002011208) (Filer)",
+   "why": "analyst model: The $995,000 milestone acceptance relates to a prime contract announced previously in November, meaning the news is already stale.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226056773/0001493152-26-056773-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "XRPNW",
+   "headline": "8-K - Evernorth Holdings Inc. (0002092592) (Filer)",
+   "why": "analyst model: The filing announces an upcoming investor presentation and strategy update, which does not constitute direct actionable earnings or product news.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2092592/000095010326019242/0000950103-26-019242-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "PYXS",
+   "headline": "8-K - Pyxis Oncology, Inc. (0001782223) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/0001193125-26-496732-index.htm"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0553465
+  "2026-12-15": 0.0590074
  },
  "equity": {
-  "2026-12-15": 99868.2
+  "2026-12-15": 99965.75
  },
  "errors": [
   {
@@ -2254,7 +2322,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 206
+  "2026-12-15": 213
  },
  "config": {
   "position_pct": 0.045,
@@ -2276,7 +2344,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T17:42:52+00:00",
+ "updated": "2026-12-15T17:53:27+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -2342,6 +2410,11 @@
    "t": "2026-12-15T17:42+00:00",
    "equity": 99868.2,
    "spy": 692.44
+  },
+  {
+   "t": "2026-12-15T17:53+00:00",
+   "equity": 99965.75,
+   "spy": 692.47
   }
  ],
  "prices": {
@@ -2377,6 +2450,10 @@
    [
     "2026-12-15T17:42+00:00",
     168.25
+   ],
+   [
+    "2026-12-15T17:53+00:00",
+    168.4
    ]
   ],
   "IOT": [
@@ -2403,6 +2480,10 @@
    [
     "2026-12-15T17:42+00:00",
     41.695
+   ],
+   [
+    "2026-12-15T17:53+00:00",
+    41.54
    ]
   ],
   "KLAR": [
@@ -2416,6 +2497,10 @@
    ],
    [
     "2026-12-15T17:42+00:00",
+    14.48
+   ],
+   [
+    "2026-12-15T17:53+00:00",
     14.48
    ]
   ],
@@ -2431,6 +2516,10 @@
    [
     "2026-12-15T17:42+00:00",
     85.77
+   ],
+   [
+    "2026-12-15T17:53+00:00",
+    86.18
    ]
   ],
   "MLTX": [
@@ -2441,6 +2530,10 @@
    [
     "2026-12-15T17:42+00:00",
     14.44
+   ],
+   [
+    "2026-12-15T17:53+00:00",
+    14.7
    ]
   ]
  }
