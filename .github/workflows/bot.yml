@@ -20,7 +20,7 @@ jobs:
     env:
       ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
       ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
-      LLM_KEY: ${{ secrets.LLM_KEY }}
+      LLM_KEY: ${{ secrets.GEMENI_API_KEY }}
       OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}  # optional second model backend
       EMAIL_USER: ${{ secrets.EMAIL_USER }}
       EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
