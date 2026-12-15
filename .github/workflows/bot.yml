@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "7 11,13,15,17,19 * * 1-5"
   workflow_dispatch:
+    inputs:
+      check:
+        description: "Only test the connections (places no orders)"
+        type: boolean
+        default: false
 concurrency:
   group: pilot
 permissions:
@@ -25,7 +30,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: python test_bot.py
+      - name: Test connections
+        if: ${{ inputs.check }}
+        run: python bot.py check
       - name: Trade until the market closes
+        if: ${{ !inputs.check }}
         run: |
           git config user.name pilot-bot
           git config user.email pilot-bot@users.noreply.github.com

@@ -22,10 +22,9 @@ Paper trading only. The broker address is fixed to Alpaca's paper endpoint. Noth
 5. In the repo, open Settings, Secrets and variables, Actions. Add secrets `ALPACA_KEY`, `ALPACA_SECRET`,
    `LLM_KEY`, `EMAIL_USER`, `EMAIL_PASSWORD`. Never put keys in a file.
 6. **Vercel:** import the repo, set Root Directory to `web`, deploy. Add the link as the Actions variable `DASHBOARD_URL`.
-7. In the Actions tab, run the `pilot` workflow once by hand and read its log.
+7. In the Actions tab, run the `pilot` workflow with **check** ticked and read its log for any FAIL line.
 
 ## Before Monday
-- Run `python bot.py check` (with the same values set as environment variables) to test every connection.
 - Send a test email **from the investment head's address** if you can, and check the dashboard shows it as verified.
   If you cannot, this check stays untested until the first real email.
 - Do not place manual trades in the paper account: the evaluator reads every order.
