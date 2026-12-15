@@ -1,5 +1,24 @@
 {
- "trades": [],
+ "trades": [
+  {
+   "id": "al-cc29fdeea6fbcff7a555",
+   "news_id": "bz-144551473",
+   "symbol": "DASH",
+   "qty": 26,
+   "source": "benzinga/contract",
+   "confidence": 0.6,
+   "score": 0.45,
+   "trust": 0.75,
+   "headline": "DoorDash and American Airlines Announce Partnership for AAdvantage Miles",
+   "url": "https://www.marketscreener.com/news/doordash-american-airlines-sign-deal-allowing-aadvantage-members-to-earn-miles-on-deliveries-ce7850dfd881f624",
+   "published": "2026-12-15T16:02:56Z",
+   "reason": "DoorDash entered a partnership with American Airlines allowing AAdvantage members to earn miles on deliveries.",
+   "order_id": "62014fe0-c2bf-46ad-a81a-77fb4aa16dcd",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 696.095
+  }
+ ],
  "trust": {},
  "seen": [
   "bz-144438088",
@@ -59,7 +78,37 @@
   "sec-0001493152-26-056783-index.htm",
   "sec-0001193125-26-496757-index.htm",
   "sec-0001628280-26-079083-index.htm",
-  "sec-0001615165-26-000014-index.htm"
+  "sec-0001615165-26-000014-index.htm",
+  "bz-144552828",
+  "bz-144552827",
+  "bz-144552826",
+  "bz-144552825",
+  "bz-144552824",
+  "bz-144551475",
+  "bz-144551474",
+  "bz-144551473",
+  "bz-144551472",
+  "bz-144551471",
+  "bz-144551470",
+  "bz-144551469",
+  "bz-144551468",
+  "bz-144551467",
+  "bz-144551466",
+  "bz-144551465",
+  "bz-144551464",
+  "bz-144551463",
+  "bz-144551462",
+  "bz-144551461",
+  "bz-144551460",
+  "bz-144551459",
+  "bz-144551458",
+  "bz-144551457",
+  "bz-144551456",
+  "bz-144551455",
+  "bz-144551454",
+  "bz-144551453",
+  "bz-144551452",
+  "bz-144551451"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -947,10 +996,213 @@
    "headline": "Jefferies & Co. Adjusts NRG Energy Price Target",
    "why": "analyst model: Analyst price target increase.",
    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-nrg-energy-price-target-to-120-from-116-ce7850dfd98ff223"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SRE",
+   "headline": "Morgan Stanley Adjusts Sempra Price Target to $104 From $107",
+   "why": "analyst model: Morgan Stanley lowered its price target on Sempra.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-sempra-price-target-to-104-from-107-maintains-overweight-rating-ce7850dfd88dff24"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "PH",
+   "headline": "Goldman Sachs Adjusts Price Target on Parker-Hannifin to $1,103 From $1,114",
+   "why": "analyst model: Goldman Sachs lowered its price target for Parker-Hannifin.",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-parker-hannifin-to-1-103-from-1-114-ce7850dfdb88f523"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SO",
+   "headline": "Morgan Stanley Adjusts Price Target on Southern Company",
+   "why": "analyst model: Morgan Stanley lowered its price target and maintained an Underweight rating on Southern Company.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-southern-company-to-87-from-90-keeps-underweight-rating-ce7850dfd88cf622"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "PSX",
+   "headline": "Morgan Stanley Adjusts Price Target on Phillips 66",
+   "why": "analyst model: Morgan Stanley lowered its price target on Phillips 66.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-phillips-66-to-270-from-290-ce7850dfd881f621"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NEE",
+   "headline": "Morgan Stanley Adjusts NextEra Energy Price Target to $115",
+   "why": "analyst model: Morgan Stanley lowered its price target on NextEra Energy.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-nextera-energy-price-target-to-115-from-117-maintains-overweight-rating-ce7850dfd88cf325"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MPC",
+   "headline": "Morgan Stanley Adjusts Price Target on Marathon Petroleum",
+   "why": "analyst model: Morgan Stanley lowered its price target on Marathon Petroleum.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marathon-petroleum-to-395-from-458-ce7850dfd88ffe20"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "HOOD",
+   "headline": "Deutsche Bank Adjusts Robinhood Markets Price Target to $85 From $115",
+   "why": "analyst model: Deutsche Bank significantly lowered its price target on Robinhood Markets.",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-robinhood-markets-price-target-to-85-from-115-ce7850dfd88efe22"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KKR",
+   "headline": "Deutsche Bank Adjusts Price Target on KKR to $112 From $115",
+   "why": "analyst model: Deutsche Bank lowered its price target on KKR & Co.",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-kkr-to-112-from-115-ce7850dfd881f325"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VLO",
+   "headline": "Morgan Stanley Adjusts Price Target for Valero Energy",
+   "why": "analyst model: Morgan Stanley lowered its price target on Valero Energy significantly.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/valero-energy-corporation-morgan-stanley-gibt-neutrale-einschaetzung-ce7850dfd880f521"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TITC",
+   "headline": "Eurobank Equities Adjusts Titan S.A. Target Price",
+   "why": "analyst model: Eurobank Equities lowered its target price for Titan S.A.",
+   "url": "https://www.euro2day.gr/news/market/article/2384904/eurobank-equities-kovei-thn-timhstoho-gia-titan-al.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LLY",
+   "headline": "Tampa General Hospital Amends Lawsuit Against Eli Lilly Over 340B Discounts",
+   "why": "analyst model: Tampa General Hospital amended a lawsuit against Eli Lilly, which is negative legal news.",
+   "url": "https://www.rava.com/noticias?ticker=LLY"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NOK",
+   "headline": "Nokia Announces New Energy Efficiency Initiatives for Network Solutions",
+   "why": "analyst model: Nokia announced general energy efficiency initiatives and research updates without immediate financial catalysts.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70392279-nokia-is-helping-customers-improve-energy-efficiency-through-more-efficient-networks-200.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NOK",
+   "headline": "Nokia Reportedly Plans 205 Job Cuts in Finland",
+   "why": "analyst model: Nokia is planning 205 job cuts in Finland, which is an operational reduction rather than a direct growth catalyst.",
+   "url": "https://www.marketscreener.com/news/nokia-reportedly-plans-205-job-cuts-in-finland-ce7850ded18bf521"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DIS",
+   "headline": "BofA Securities Raises Price Target on The Walt Disney Company",
+   "why": "analyst model: BofA Securities raised its price target on The Walt Disney Company, which is analyst chatter without new fundamental company events.",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-walt-disney-to-195-from-135-maintains-buy-rating-ce7850dfdb8bff21"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SHW",
+   "headline": "Goldman Sachs Adjusts Sherwin-Williams Price Target to $425 From $400",
+   "why": "analyst model: Goldman Sachs raised its price target on The Sherwin-Williams Company, which is analyst commentary.",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-sherwin-williams-price-target-to-425-from-400-ce7850dfdb8bf52c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ICE",
+   "headline": "Deutsche Bank Adjusts Price Target on Intercontinental Exchange to $203 From $192",
+   "why": "analyst model: Deutsche Bank raised its price target on Intercontinental Exchange.",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-intercontinental-exchange-to-203-from-192-ce7850dfd881f520"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GILD",
+   "headline": "Morgan Stanley Adjusts Price Target on Gilead Sciences to $198 From $183",
+   "why": "analyst model: Morgan Stanley raised its price target on Gilead Sciences.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-gilead-sciences-to-198-from-183-ce7850dfdb89f42c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KKR",
+   "headline": "Ownership Works Appoints Libbi Lee to Lead European Expansion",
+   "why": "analyst model: Ownership Works appointed a Managing Director for European expansion, which is minor news for KKR.",
+   "url": "https://www.prnewswire.com/news-releases/ownership-works-appoints-former-mckinsey-partner-libbi-lee-to-lead-european-expansion-302962521.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "METSO",
+   "headline": "Barclays upgrades Metso rating to 'neutral'",
+   "why": "analyst model: Barclays upgraded Metso's rating to neutral.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/aktien-im-fokus-nordex-und-knorr-bremse-als-ki-alternativen-gesucht-1036842003"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "REGN",
+   "headline": "Morgan Stanley Adjusts Price Target for Regeneron Pharmaceuticals",
+   "why": "analyst model: Morgan Stanley adjusted its price target for Regeneron Pharmaceuticals.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-regeneron-pharmaceuticals-to-897-from-855-ce7850dfdb89f422"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CEG",
+   "headline": "Morgan Stanley Adjusts Constellation Energy Price Target to $400",
+   "why": "analyst model: Morgan Stanley raised its price target for Constellation Energy.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-constellation-energy-pt-to-400-from-393-maintains-overweight-rating-ce7850dfd88cf723"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VRTX",
+   "headline": "Morgan Stanley Adjusts Vertex Pharmaceuticals Price Target to $664",
+   "why": "analyst model: Morgan Stanley updated its price target for Vertex Pharmaceuticals.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-vertex-pharmaceuticals-price-target-to-664-from-660-ce7850dfd881f522"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VLO",
+   "headline": "RBC Capital Markets Identifies Valero Energy as Well-Positioned in Refining Sector",
+   "why": "analyst model: RBC Capital Markets highlighted Valero Energy as well-positioned, which is analyst commentary.",
+   "url": "https://www.marketscreener.com/news/valero-energy-is-best-positioned-to-capture-refining-strength-rbc-capital-markets-says-ce7850dfdb8af72c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MRSH",
+   "headline": "Marsh & McLennan Companies to Remove 'McLennan' from Legal Name",
+   "why": "analyst model: Marsh & McLennan is shortening its legal name to Marsh, a branding update with no direct financial impact.",
+   "url": "https://www.marketscreener.com/news/marsh-to-drop-mclennan-from-legal-name-ce7850dfdb8af22c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TXN",
+   "headline": "Texas Instruments to Present at CES 2027 Foundry Program",
+   "why": "analyst model: Texas Instruments scheduled a presentation at an upcoming conference, which is routine corporate marketing.",
+   "url": "http://www.airtimes.my/pr-newswire/?rkey=20261215MS19915&filter=15583"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TD",
+   "headline": "TD Bank Reports on Canadian Housing Starts for November 2026",
+   "why": "analyst model: TD Bank published macroeconomic commentary on Canadian housing starts.",
+   "url": "https://www.marketscreener.com/news/canada-s-housing-starts-rise-in-november-but-recovery-remains-weak-td-says-ce7850dfdb89f420"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "COST",
+   "headline": "Daiwa Securities Raises Costco Wholesale Price Target",
+   "why": "analyst model: Daiwa Securities raised its price target for Costco Wholesale Corporation.",
+   "url": "https://www.marketscreener.com/news/daiwa-securities-adjusts-costco-wholesale-price-target-to-1-010-from-950-ce7850dfdb89f225"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "COST",
+   "headline": "Japanese Haircare Brand &honey Launches New Product Set at Costco",
+   "why": "analyst model: A haircare brand launched a product set at Costco stores, which is a standard product placement with limited individual impact.",
+   "url": "https://www.prnewswire.com/news-releases/japanese-haircare-brand-honeys-melty-moist-collection-debuts-at-costco-following-deep-moist-offering-302967982.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TITC",
+   "headline": "Fitch Ratings Upgrades Titan S.A. Credit Rating to BBB-",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2384916/se-ependytikh-vathmida-h-titan-anavathmish-apo-fit.html"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0159704
+  "2026-12-15": 0.0234739
  },
  "equity": {
   "2026-12-15": 100000.0
@@ -986,7 +1238,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 58
+  "2026-12-15": 88
  },
  "config": {
   "position_pct": 0.045,
@@ -1008,7 +1260,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T16:01:13+00:00",
+ "updated": "2026-12-15T16:12:02+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -1029,6 +1281,11 @@
    "t": "2026-12-15T16:00+00:00",
    "equity": 100000.0,
    "spy": 693.8
+  },
+  {
+   "t": "2026-12-15T16:11+00:00",
+   "equity": 100000.0,
+   "spy": 695.91
   }
  ],
  "prices": {}
