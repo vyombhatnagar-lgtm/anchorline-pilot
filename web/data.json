@@ -44,7 +44,7 @@
    "id": "al-cab05080de89887dcff9",
    "news_id": "bz-144634915",
    "symbol": "NBIS",
-   "qty": 51,
+   "qty": 51.0,
    "source": "benzinga/analyst",
    "confidence": 0.65,
    "score": 0.488,
@@ -56,13 +56,15 @@
    "order_id": "bd63bcc0-7f1e-466e-afea-c1da74dea186",
    "status": "open",
    "entry_date": "2026-12-15",
-   "spy_entry": 694.32
+   "spy_entry": 694.32,
+   "entry_price": 86.405294,
+   "filled": true
   },
   {
    "id": "al-580bdf4fb7284e6b07f2",
    "news_id": "bz-144634920",
    "symbol": "KLAR",
-   "qty": 306,
+   "qty": 306.0,
    "source": "benzinga/contract",
    "confidence": 0.6,
    "score": 0.45,
@@ -74,7 +76,27 @@
    "order_id": "26bc8a0e-e427-401c-b5bc-73a352da9032",
    "status": "open",
    "entry_date": "2026-12-15",
-   "spy_entry": 694.32
+   "spy_entry": 694.32,
+   "entry_price": 14.52,
+   "filled": true
+  },
+  {
+   "id": "al-f952fcad0e9e72d99609",
+   "news_id": "sec-0001213900-26-129482-index.htm",
+   "symbol": "MLTX",
+   "qty": 307,
+   "source": "sec-8k/approval",
+   "confidence": 0.7,
+   "score": 0.595,
+   "trust": 0.85,
+   "headline": "8-K - MoonLake Immunotherapeutics (0001821586) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/0001213900-26-129482-index.htm",
+   "published": "2026-12-15T08:15:14-05:00",
+   "reason": "FDA accepted the BLA for sonelokimab with a PDUFA goal date of September 30, 2027, alongside a new Phase 3 trial initiation.",
+   "order_id": "edb3b7b2-b638-48db-9851-d6176b883e20",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 693.36
   }
  ],
  "trust": {},
@@ -226,7 +248,35 @@
   "bz-144634903",
   "bz-144634902",
   "bz-144634901",
-  "bz-144634900"
+  "bz-144634900",
+  "bz-144634899",
+  "bz-144634898",
+  "bz-144634897",
+  "bz-144634896",
+  "bz-144634895",
+  "bz-144634894",
+  "bz-144634893",
+  "bz-144634892",
+  "bz-144634891",
+  "bz-144634890",
+  "bz-144634889",
+  "bz-144634887",
+  "bz-144633445",
+  "bz-144634886",
+  "bz-144633444",
+  "bz-144633443",
+  "bz-144633442",
+  "bz-144633441",
+  "bz-144633440",
+  "bz-144633439",
+  "sec-0000004962-26-000454-index.htm",
+  "sec-0001628280-26-079107-index.htm",
+  "sec-0001193125-26-496751-index.htm",
+  "sec-0001213900-26-129482-index.htm",
+  "sec-0001213900-26-129481-index.htm",
+  "sec-0001437749-26-039779-index.htm",
+  "sec-0001104659-26-137173-index.htm",
+  "sec-0001637459-26-000095-index.htm"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1716,13 +1766,202 @@
    "headline": "Sparebanken Norge Interest Rate Adjustment",
    "why": "analyst model: Routine interest rate adjustment notices for financial instruments are standard operational maintenance.",
    "url": "https://live.euronext.com/en/markets/oslo/equities/company-news"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KYTX",
+   "headline": "8-K - Kyverna Therapeutics, Inc. (0001994702) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/0001193125-26-496751-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AIB",
+   "headline": "8-K - AIB Data Centers Inc. (0002070542) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/0001213900-26-129481-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "WKSP",
+   "headline": "8-K - Worksport Ltd (0001096275) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926039779/0001437749-26-039779-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IACQW",
+   "headline": "8-K - Irenic Acquisition Corp. (0002122505) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926137173/0001104659-26-137173-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ADYEN",
+   "headline": "Adyen and Samsung Electronics GmbH Expand Strategic Partnership",
+   "why": "no usable price data, or under $5",
+   "url": "https://glenbrook.com/payments-news/all-payments-news/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SBMO",
+   "headline": "SBM Offshore Awarded Contracts for Front End Engineering and Design in Guyana",
+   "why": "no usable price data, or under $5",
+   "url": "https://caribbeannewsglobal.com/category/latest-news/page/716/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SKF.B",
+   "headline": "SKF Agrees to Divest Automotive Seals Business to ECCO Group",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.prnewswire.com/news-releases/skf-divests-automotive-seals-business-as-part-of-the-industrial-focus-302967798.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RICHTER",
+   "headline": "Gedeon Richter Initiates Phase 2a Clinical Trial for Social Anxiety Disorder Candidate",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.boerse.de/nachrichten/IRW-News-ACCESS-Newswire-Gedeon-Richter-hat-eine-klinische-Studie-mit-einem-neuen-Wirkstoffkandidaten-zur-Behandlung-der-sozialen-Angststoerung-begonnen/38771407"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NEWTG",
+   "headline": "8-K - NewtekOne, Inc. (0001587987) (Filer)",
+   "why": "analyst model: Routine quarterly common and preferred stock dividend declarations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ERIC",
+   "headline": "Vonage Launches New RCS and Video Engagement Capabilities",
+   "why": "analyst model: Vonage introduced new RCS and video features, which is a routine product update unlikely to significantly move the parent stock in the short term.",
+   "url": "https://martechseries.com/video/vonage-brings-richer-and-more-dynamic-customer-engagement-to-intelligent-workspace/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AXP",
+   "headline": "8-K - AMERICAN EXPRESS CO (0000004962) (Filer)",
+   "why": "analyst model: Routine monthly delinquency and write-off statistics disclosure.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/0000004962-26-000454-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KHC",
+   "headline": "8-K - Kraft Heinz Co (0001637459) (Filer)",
+   "why": "analyst model: CEO Steve Cahillane was appointed to the additional role of Board Chair.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000095/0001637459-26-000095-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MBK",
+   "headline": "mBank S.A. Extends Credit Agreement with KPPD-Szczecinek S.A.",
+   "why": "analyst model: mBank extended a credit agreement term with another company, which is an ordinary banking transaction.",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/kppd-sa-302026-aneks-do-umowy-kredytowej-z-mbank-sa"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TUI1",
+   "headline": "TUI AG Director's Dealing: Marco Ciomperlik",
+   "why": "analyst model: Routine insider share purchase by a board member.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-tui-ag-marco-ciomperlik-kauf-1036842721"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "O2D",
+   "headline": "Telef\u00f3nica dispatches logistics unit",
+   "why": "analyst model: Logistics unit reorganization lacks immediate financial impact metrics.",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/telekom.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ADYEN",
+   "headline": "Adyen Joins Open Secure AI Alliance",
+   "why": "analyst model: Joining a large open AI security alliance is a general membership rather than a direct commercial catalyst.",
+   "url": "https://www.moomoo.com/hans/news/post/1007653230/open-secure-ai-alliance-reaches-300-members-to-advance-open"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "EDEN",
+   "headline": "French Parliament Passes Law Reforming Meal Voucher System",
+   "why": "analyst model: French parliament passed a general regulatory law regarding meal vouchers affecting the industry broadly.",
+   "url": "https://www.abcbourse.com/marches/titres-restaurant-l-usage-en-supermarche-perennise-les-commissions-des-emetteu_707665"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "UQA",
+   "headline": "UNIQA Insurance Group AG Board Member Ren\u00e9 Knapp Purchases Shares",
+   "why": "analyst model: Routine insider share acquisition.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-dd-uniqa-insurance-group-ag-di-rene-knapp-kauf-1036842290"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SWON",
+   "headline": "SoftwareOne Expands Partnership with Google Cloud to Advance AI Adoption",
+   "why": "analyst model: Expanded partnership with Google Cloud for AI adoption is long-term strategic rather than an immediate catalyst.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/softwareone-expands-partnership-with-google-cloud-to-accelerate-ai-adoption-1036842272"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SCMN",
+   "headline": "Swisscom Enables RCS Messaging for iPhones",
+   "why": "analyst model: Enabling RCS messaging support for iPhone users is a standard telecom feature update.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/swisscom-aktie-etwas-hoeher-rcs-nachrichtendienst-jetzt-auch-fuer-iphones-verfuegbar-1036842696"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NETC",
+   "headline": "Netcompany Launches New Digital Tax Platform for Lithuania",
+   "why": "analyst model: Implementation of a digital platform for a state tax agency is project execution rather than a sudden earnings driver.",
+   "url": "https://www.epixeiro.gr/business-news/article/487940/netcompany-h-lithoiania-eksighkhronizei-ti-forologhiki-tis-dioikisi-aksiopoiwntas-nea-platforma-me-vasi-to-solon-tax"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MONC",
+   "headline": "Intermonte lowers Moncler target price to 52.7 EUR",
+   "why": "analyst model: Analyst target price cut without fresh fundamental earnings catalysts.",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-intermonte-lime-tp-e-resta-outperform-202612151356023093"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SAX",
+   "headline": "Str\u00f6er SE & Co. KGaA Voting Rights Notification",
+   "why": "analyst model: Standard regulatory notification regarding voting rights and shareholdings.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-stroeer-se-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036842152"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SGSN",
+   "headline": "SGS Announces Launch of New Exporter Portal for Q1 2027",
+   "why": "analyst model: Announcement of a digital portal launch scheduled far out in Q1 2027.",
+   "url": "https://www.einpresswire.com/article/962686354/sgs-to-launch-new-exporter-portal-to-simplify-product-conformity-assessment-requests"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BESI",
+   "headline": "Bank of America Lowers Price Target for Besi",
+   "why": "analyst model: Analyst price target reduction based on a cautious sector outlook.",
+   "url": "https://www.moomoo.com/hans/news/post/1007640602"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TEF",
+   "headline": "Telef\u00f3nica Recognized with 2026 Appian Innovation Award for Legal Operations Transformation",
+   "why": "analyst model: Company received an industry innovation award for internal legal operations.",
+   "url": "https://www.prnewswire.com/news-releases/appian-celebrates-2026-emea-innovation-award-winners-302968008.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KIT",
+   "headline": "Kitron Announces Regional Restructuring and Management Appointments",
+   "why": "analyst model: Regional restructuring and management appointments.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421480/0/en/kitron-expands-group-management.html"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0392277
+  "2026-12-15": 0.0481242
  },
  "equity": {
-  "2026-12-15": 99980.99
+  "2026-12-15": 99951.68
  },
  "errors": [
   {
@@ -1775,7 +2014,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 148
+  "2026-12-15": 176
  },
  "config": {
   "position_pct": 0.045,
@@ -1797,7 +2036,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T17:09:34+00:00",
+ "updated": "2026-12-15T17:20:13+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -1848,6 +2087,11 @@
    "t": "2026-12-15T17:09+00:00",
    "equity": 99980.99,
    "spy": 694.29
+  },
+  {
+   "t": "2026-12-15T17:19+00:00",
+   "equity": 99951.68,
+   "spy": 693.25
   }
  ],
  "prices": {
@@ -1871,6 +2115,10 @@
    [
     "2026-12-15T17:09+00:00",
     168.755
+   ],
+   [
+    "2026-12-15T17:19+00:00",
+    168.635
    ]
   ],
   "IOT": [
@@ -1885,6 +2133,22 @@
    [
     "2026-12-15T17:09+00:00",
     41.94
+   ],
+   [
+    "2026-12-15T17:19+00:00",
+    41.865
+   ]
+  ],
+  "KLAR": [
+   [
+    "2026-12-15T17:19+00:00",
+    14.53
+   ]
+  ],
+  "NBIS": [
+   [
+    "2026-12-15T17:19+00:00",
+    86.085
    ]
   ]
  }
