@@ -555,7 +555,8 @@ def run():
     s = load()
     try:
         try:
-            inbox(s)  # first, so a change applies before any order in this pass
+            if os.getenv("EMAIL_PASSWORD"):  # no mailbox set up: skip, never block trading
+                inbox(s)  # first, so a change applies before any order in this pass
         except Exception as e:
             log_error(s, "email", e)
         try:
@@ -574,9 +575,14 @@ def run():
             if DRY:
                 print(text)
             else:
-                send(f"Anchorline pilot report {today()}", text)
-                s["reports"].append(today())
-                audit("report_sent", today(), to=BOSS, equity=equity)
+                s["last_report"] = {"date": today(), "text": text}  # kept for the dashboard whether or not mail works
+                try:
+                    if os.getenv("EMAIL_PASSWORD"):
+                        send(f"Anchorline pilot report {today()}", text)
+                    s["reports"].append(today())
+                    audit("report_sent", today(), to=BOSS, equity=equity, emailed=bool(os.getenv("EMAIL_PASSWORD")))
+                except Exception as e:  # a mail failure must not stop the buying below; retried next pass
+                    log_error(s, "report email", e)
         if clock["is_open"]:
             exits(s, cal, equity)
             minutes = t.hour * 60 + t.minute

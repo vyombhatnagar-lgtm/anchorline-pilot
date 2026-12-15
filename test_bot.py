@@ -79,6 +79,7 @@ def check_llm():
 
 
 def main():
+    os.environ["EMAIL_PASSWORD"] = "test"
     check_llm()
     b, sent = Broker(), []
     syms = [f"AA{chr(65 + i)}" for i in range(30)]
@@ -136,6 +137,13 @@ def main():
     b.call("/v2/orders", {"symbol": "ZZZ", "qty": "5", "side": "buy"})  # a position the bot never ordered
     bot.run()
     assert any(e["where"] == "orphan position" for e in bot.load()["errors"])
+
+    s = bot.load(); s["reports"].clear(); bot.save(s)  # no mailbox: report is kept for the dashboard, no crash
+    os.environ.pop("EMAIL_PASSWORD"); n_sent = len(sent)
+    bot.run()
+    s = bot.load()
+    assert len(sent) == n_sent and s["last_report"]["text"] and s["reports"], "no mailbox must not stop a pass"
+    os.environ["EMAIL_PASSWORD"] = "test"
 
     c = dict(bot.DEFAULTS)
     assert bot.apply_change(c, {"vague": True, "changes": {"position_pct": 0.09, "paused": False}}) == {}

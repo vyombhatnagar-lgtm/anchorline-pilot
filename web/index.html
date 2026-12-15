@@ -97,6 +97,7 @@ function render(s) {
   section('Rules in force', ['Setting', 'Value'], Object.entries(s.config).map(([k, v]) => [k, JSON.stringify(v)]));
   section('Recently rejected', ['Date', 'Stock', 'News', 'Why not'],
     s.skips.slice(-40).reverse().map(k => [k.date, k.symbol || '', link(k.url, k.headline), k.why]));
+  if (s.last_report) section('Latest evening report (' + s.last_report.date + ')', ['Report'], [[s.last_report.text.replace(/\n/g, ' | ')]]);
   section('Problems', ['Date', 'Where', 'Error'], [...s.errors].reverse().map(e => [e.date, e.where, e.error]));
 }
 // Fresh state lives on GitHub (commits do not redeploy this site); the deployed copy is the fallback.
