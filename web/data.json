@@ -2352,7 +2352,7 @@
   "2026-12-15": 0.0802813
  },
  "equity": {
-  "2026-12-15": 99895.11
+  "2026-12-15": 99877.28
  },
  "errors": [
   {
@@ -2432,7 +2432,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T19:49:09+00:00",
+ "updated": "2026-12-15T19:59:34+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -2558,6 +2558,11 @@
    "t": "2026-12-15T19:49+00:00",
    "equity": 99895.11,
    "spy": 693.64
+  },
+  {
+   "t": "2026-12-15T19:59+00:00",
+   "equity": 99877.28,
+   "spy": 692.93
   }
  ],
  "prices": {
@@ -2641,6 +2646,10 @@
    [
     "2026-12-15T19:49+00:00",
     168.2
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    168.865
    ]
   ],
   "IOT": [
@@ -2715,6 +2724,10 @@
    [
     "2026-12-15T19:49+00:00",
     41.47
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    41.48
    ]
   ],
   "KLAR": [
@@ -2777,6 +2790,10 @@
    [
     "2026-12-15T19:49+00:00",
     14.205
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    14.305
    ]
   ],
   "NBIS": [
@@ -2839,6 +2856,10 @@
    [
     "2026-12-15T19:49+00:00",
     86.15
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    85.66
    ]
   ],
   "MLTX": [
@@ -2897,6 +2918,10 @@
    [
     "2026-12-15T19:49+00:00",
     14.345
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    14.295
    ]
   ],
   "IRMD": [
@@ -2942,6 +2967,10 @@
    ],
    [
     "2026-12-15T19:49+00:00",
+    83
+   ],
+   [
+    "2026-12-15T19:59+00:00",
     83
    ]
   ],
@@ -2989,6 +3018,10 @@
    [
     "2026-12-15T19:49+00:00",
     13.75
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    13.75
    ]
   ],
   "PVLA": [
@@ -3035,6 +3068,10 @@
    [
     "2026-12-15T19:49+00:00",
     179.38
+   ],
+   [
+    "2026-12-15T19:59+00:00",
+    178.19
    ]
   ]
  }
