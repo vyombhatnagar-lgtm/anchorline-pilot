@@ -108,12 +108,12 @@ Status is only ticked after the test named next to it passes.
 - [ ] Vercel Authentication off (waiting for your "yes, make it public")
 - [ ] Connection test run (workflow dispatch with "check"): every line OK
 
-**Phase 1: safe money path and audit ledger (done offline, 15 Dec).** Ticked = the offline test fails when the fix is removed (checked by breaking each fix in a scratch copy). The policy-version check is only exercised by code reading: `test_bot.py` stubs the inbox, so it is not covered by a test.
+**Phase 1: safe money path and audit ledger (done offline, 15 Dec).** Ticked = the offline test fails when the fix is removed (checked by breaking each fix in a scratch copy). The policy-version item stays unticked: the code is written, but `test_bot.py` stubs the inbox, so nothing exercises it yet.
 - [x] Duplicate `client_order_id` recovers the existing order instead of leaving an orphan. Test: wipe state, rerun, no new orders, 8 trades restored
 - [x] A bad price snapshot rejects one item, not the batch. Test: item with no `prevDailyBar` is skipped, others still buy
 - [x] Broker positions with no trade record are flagged. Test: manual order raises `orphan position`
 - [x] Hash-chained audit ledger plus verifier. Test: full run verifies; edited line fails
-- [x] Policy changes keep previous values and a version number. Test: applied email shows `previous`
+- [ ] Policy changes keep previous values and a version number. Test: applied email shows `previous`
 - [ ] State commits do not redeploy Vercel. Workflow now commits with `[skip ci]` and the page reads GitHub directly; **confirmed live only after the first run**
 
 **Phase 2: first live day (Tue 15 Dec or Wed 16 Dec).** All **[Untested]** until here.
