@@ -21,6 +21,7 @@ jobs:
       ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
       ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
       LLM_KEY: ${{ secrets.LLM_KEY }}
+      OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}  # optional second model backend
       EMAIL_USER: ${{ secrets.EMAIL_USER }}
       EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
       DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}

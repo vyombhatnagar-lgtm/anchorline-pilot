@@ -18,7 +18,8 @@ Paper trading only. The broker address is fixed to Alpaca's paper endpoint. Noth
 ## Setup (about 30 minutes)
 1. **Alpaca:** create a paper account at alpaca.markets and generate paper API keys.
 2. **Email:** make a new Gmail address. Turn on 2-step verification, then create an app password.
-3. **Model:** use a Gemini key (aistudio.google.com) or an OpenAI key (platform.openai.com). Set a spend limit.
+3. **Model:** use a Gemini key (aistudio.google.com) or an OpenAI key (platform.openai.com) as `LLM_KEY`. Set a spend limit.
+   Optionally add an OpenRouter key (`sk-or-...`) as the secret `OPENROUTER_KEY`: if the first backend fails, the bot tries it.
 4. **GitHub:** create a **public** repository and upload these files, keeping the folders (`.github/workflows/bot.yml` included).
 5. In the repo, open Settings, Secrets and variables, Actions. Add secrets `ALPACA_KEY`, `ALPACA_SECRET`,
    `LLM_KEY`, `EMAIL_USER`, `EMAIL_PASSWORD`. Never put keys in a file.

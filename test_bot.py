@@ -49,11 +49,32 @@ class Broker:
 def check_llm():
     os.environ.pop("MODEL", None)
     real = bot.http
-    bot.http = lambda url, body, headers: {"usage": {"prompt_tokens": 1000000, "completion_tokens": 0},
-                                           "choices": [{"message": {"content": "```json\n[1]\n```"}}]}
-    for key, price in (("sk-x", 0.10), ("AIza-x", 0.30)):
+    down = set()
+
+    def fake(url, body, headers):
+        if any(d in url for d in down):
+            raise OSError("backend down")
+        return {"usage": {"prompt_tokens": 1000000, "completion_tokens": 0}, "choices": [{"message": {"content": "```json\n[1]\n```"}}]}
+    bot.http = fake
+    os.environ.pop("OPENROUTER_KEY", None)
+    for key, price in (("sk-x", 0.10), ("AIza-x", 0.30), ("sk-or-x", 0.30)):
         os.environ["LLM_KEY"], state = key, {"costs": {}}
         assert bot.llm(state, "s", "u") == [1] and list(state["costs"].values()) == [price]
+    os.environ["LLM_KEY"], os.environ["OPENROUTER_KEY"], state = "AIza-x", "sk-or-y", {"costs": {}}
+    down.add("generativelanguage")  # Gemini is down: OpenRouter answers
+    assert bot.llm(state, "s", "u") == [1]
+    down.add("openrouter")  # both down: the failure is raised, not swallowed
+    try:
+        bot.llm(state, "s", "u")
+        raise SystemExit("both backends down must raise")
+    except OSError:
+        pass
+    os.environ.pop("LLM_KEY"), os.environ.pop("OPENROUTER_KEY")
+    try:
+        bot.llm(state, "s", "u")
+        raise SystemExit("no key must raise")
+    except RuntimeError:
+        pass
     bot.http = real
 
 

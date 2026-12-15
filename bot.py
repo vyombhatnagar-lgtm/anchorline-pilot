@@ -51,21 +51,34 @@ def jload(text):
     return json.JSONDecoder().raw_decode(text[start:])[0]
 
 
-def provider():
-    """OpenAI and Gemini share one request format; the key prefix tells them apart."""
-    if os.environ["LLM_KEY"].startswith("sk-"):
-        return "https://api.openai.com/v1/chat/completions", os.getenv("MODEL") or "gpt-6-luna", 0.10, 0.50
-    return ("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-            os.getenv("MODEL") or "gemini-3.5-flash-lite", 0.30, 2.50)
+def backends():
+    """Model backends that have a key, best first. All speak the same request format; the key prefix picks the provider."""
+    out = []
+    for var in ("LLM_KEY", "OPENROUTER_KEY"):
+        key = os.environ.get(var, "").strip()
+        if key.startswith("sk-or-"):  # prices: USD per million tokens, an estimate for the default model
+            out.append((key, "https://openrouter.ai/api/v1/chat/completions", os.getenv("OPENROUTER_MODEL") or "openrouter/auto", 0.30, 2.50))
+        elif key.startswith("sk-"):
+            out.append((key, "https://api.openai.com/v1/chat/completions", os.getenv("MODEL") or "gpt-6-luna", 0.10, 0.50))
+        elif key:
+            out.append((key, "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+                        os.getenv("MODEL") or "gemini-3.5-flash-lite", 0.30, 2.50))
+    return out
 
 
 def llm(state, system, user):
-    url, model, price_in, price_out = provider()  # prices: USD per million tokens of the default models
-    r = http(url, {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
-             {"Authorization": "Bearer " + os.environ["LLM_KEY"], "Content-Type": "application/json"})
-    u, day = r["usage"], today()
-    state["costs"][day] = state["costs"].get(day, 0) + (u["prompt_tokens"] * price_in + u["completion_tokens"] * price_out) / 1e6
-    return jload(r["choices"][0]["message"]["content"])
+    """Ask the first backend that answers with usable JSON; fall through to the next on any failure."""
+    last = RuntimeError("no model key set (LLM_KEY or OPENROUTER_KEY)")
+    for key, url, model, price_in, price_out in backends():
+        try:
+            r = http(url, {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
+                     {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+            u, day = r["usage"], today()
+            state["costs"][day] = state["costs"].get(day, 0) + (u["prompt_tokens"] * price_in + u["completion_tokens"] * price_out) / 1e6
+            return jload(r["choices"][0]["message"]["content"])
+        except Exception as e:
+            last = e
+    raise last
 
 
 def now():
