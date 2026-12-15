@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anchorline Pilot</title>
+<style>
+:root{color-scheme:light dark;--line:#8884;--up:#178a4c;--down:#c2352b}
+body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:0 auto;padding:20px}
+nav a{margin-right:16px}nav a[aria-current]{font-weight:700;text-decoration:none}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px 18px;min-width:150px}
+.card b{display:block;font-size:24px}.up{color:var(--up)}.down{color:var(--down)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-bottom:24px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+svg{width:100%;height:140px;border:1px solid var(--line);border-radius:10px}
+select{font:inherit}
+</style>
+</head>
+<body>
+<h1>Anchorline news-driven pilot</h1>
+<nav><a href="?view=karthik">Karthik: full detail</a><a href="?view=family">Family view</a><a href="?view=anand">Mr Anand: summary</a></nav>
+<p id="updated">Loading…</p>
+<main id="app"></main>
+<script>
+const q = new URLSearchParams(location.search), view = q.get('view') || 'karthik', FAMILIES = 14, start = 100000;
+const app = document.getElementById('app');
+// Text is only ever set as text, never parsed as HTML: headlines come from outside.
+function el(tag, kids, attrs) {
+  const n = document.createElement(tag);
+  for (const k in attrs || {}) n.setAttribute(k, attrs[k]);
+  for (const c of [].concat(kids ?? [])) n.append(c);
+  return n;
+}
+const money = v => (v < 0 ? '-$' : '$') + Math.abs(v).toLocaleString('en-US', {maximumFractionDigits: 2});
+const pct = v => (v >= 0 ? '+' : '') + (v * 100).toFixed(2) + '%';
+const tone = v => v > 0 ? 'up' : v < 0 ? 'down' : '';
+const link = (url, text) => /^https?:\/\//.test(url) ? el('a', text, {href: url, target: '_blank', rel: 'noopener'}) : text;
+const card = (label, value, cls) => el('div', [label, el('b', value, {class: cls || ''})], {class: 'card'});
+const section = (title, heads, rows) => app.append(el('h2', title), rows.length
+  ? el('div', el('table', [el('tr', heads.map(h => el('th', h))), ...rows.map(r => el('tr', r.map(c => el('td', c))))]), {class: 'scroll'})
+  : el('p', 'Nothing yet.'));
+function chart(points, start) {
+  if (points.length < 2) return el('p', 'The progress chart appears after the second trading day.');
+  const ys = points.map(p => p[1]), lo = Math.min(...ys, start), hi = Math.max(...ys, start), span = hi - lo || 1;
+  const y = v => 130 - (v - lo) / span * 120, x = i => i / (points.length - 1) * 1000;
+  const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 1000 140'); svg.setAttribute('preserveAspectRatio', 'none');
+  svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', points.map(p => p[0] + ' ' + money(p[1])).join(', '));
+  for (const [pts, dash] of [[points.map((p, i) => x(i) + ',' + y(p[1])).join(' '), ''], [`0,${y(start)} 1000,${y(start)}`, '6 6']]) {
+    const l = document.createElementNS(ns, 'polyline');
+    l.setAttribute('points', pts); l.setAttribute('fill', 'none'); l.setAttribute('stroke', 'currentColor');
+    l.setAttribute('stroke-dasharray', dash); l.setAttribute('vector-effect', 'non-scaling-stroke'); svg.append(l);
+  }
+  return svg;
+}
+function render(s) {
+  const equity = Object.entries(s.equity).sort(), value = equity.length ? equity.at(-1)[1] : start;
+  const trades = s.trades.filter(t => t.status !== 'cancelled'), closed = trades.filter(t => t.status === 'closed');
+  const share = view === 'family' ? 1 / FAMILIES : 1;
+  document.getElementById('updated').textContent = 'Paper money only. Last updated ' + new Date(s.updated).toLocaleString();
+  for (const a of document.querySelectorAll('nav a')) if (a.search === '?view=' + view) a.setAttribute('aria-current', 'page');
+
+  if (view === 'family') {
+    const n = Math.min(Math.max(+q.get('f') || 1, 1), FAMILIES);
+    const pick = el('select', Array.from({length: FAMILIES}, (_, i) => el('option', 'Family ' + (i + 1), {value: i + 1})), {'aria-label': 'Choose family'});
+    pick.value = n; pick.onchange = () => location.search = '?view=family&f=' + pick.value;
+    app.append(pick, el('p', 'Assumption: each of the 14 families holds an equal one-fourteenth share.'));
+  }
+  app.append(el('div', [
+    card(view === 'family' ? 'Your share now' : 'Portfolio value', money(value * share)),
+    card('Gain or loss', money((value - start) * share), tone(value - start)),
+    card('Return', pct(value / start - 1), tone(value - start)),
+    card('Completed trades', `${closed.length} of 20`),
+    card('Winning trades', closed.length ? `${closed.filter(t => t.pnl > 0).length} of ${closed.length}` : '-')
+  ], {class: 'cards'}), chart(equity.map(([d, v]) => [d, v * share]), start * share));
+
+  if (view === 'anand') {
+    const best = [...closed].sort((a, b) => b.pnl - a.pnl);
+    const open = trades.filter(t => t.status === 'open');
+    app.append(el('p', `${open.length} positions are open. ` + (closed.length
+      ? `Best trade: ${best[0].symbol} ${money(best[0].pnl)}. Worst: ${best.at(-1).symbol} ${money(best.at(-1).pnl)}.`
+      : 'No trade has closed yet.')));
+    return;
+  }
+  section(view === 'family' ? 'Trades made for you' : 'Every trade',
+    ['Bought', 'Stock', view === 'family' ? 'Your share of shares' : 'Shares', 'Why', 'News', 'Result', ...(view === 'karthik' ? ['Source and trust'] : [])],
+    [...trades].reverse().map(t => [t.entry_date, t.symbol, +(t.qty * share).toFixed(2) + '', t.reason, link(t.url, t.headline),
+      t.status === 'closed' ? el('span', `${money(t.pnl * share)} (${t.exit_reason}, ${t.exit_date})`, {class: tone(t.pnl)}) : 'Still held',
+      ...(view === 'karthik' ? [`${t.source}: trust ${t.trust}, confidence ${t.confidence}, score ${t.score}` + (t.trust_after ? `, then ${t.trust_after}` : '')] : [])]));
+  if (view !== 'karthik') return;
+
+  section('Cost to run each day (model calls, USD; hosting is free tier)', ['Date', 'Cost', 'News items reviewed'],
+    Object.entries(s.costs).sort().reverse().map(([d, c]) => [d, '$' + c.toFixed(4), String(s.reviewed[d] || 0)]));
+  section('Source trust after closed trades', ['Source', 'Trust'], Object.entries(s.trust).map(([k, v]) => [k, v.toFixed(3)]));
+  section('Emails and condition changes', ['Date', 'From', 'Subject', 'What happened'],
+    [...s.changes].reverse().map(m => [m.date, m.from, m.subject, m.result + (m.applied ? ' ' + JSON.stringify(m.applied) : '')]));
+  section('Rules in force', ['Setting', 'Value'], Object.entries(s.config).map(([k, v]) => [k, JSON.stringify(v)]));
+  section('Recently rejected', ['Date', 'Stock', 'News', 'Why not'],
+    s.skips.slice(-40).reverse().map(k => [k.date, k.symbol || '', link(k.url, k.headline), k.why]));
+  section('Problems', ['Date', 'Where', 'Error'], [...s.errors].reverse().map(e => [e.date, e.where, e.error]));
+}
+fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(render)
+  .catch(() => document.getElementById('updated').textContent = 'No data yet. The first scheduled run creates it.');
+</script>
+</body>
+</html>

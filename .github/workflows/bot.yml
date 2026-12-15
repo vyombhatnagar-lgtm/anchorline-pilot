@@ -1,0 +1,42 @@
+name: pilot
+on:
+  # Several start times so one delayed or dropped schedule does not lose the night (UTC).
+  schedule:
+    - cron: "7 11,13,15,17,19 * * 1-5"
+  workflow_dispatch:
+concurrency:
+  group: pilot
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+      ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+      LLM_KEY: ${{ secrets.LLM_KEY }}
+      EMAIL_USER: ${{ secrets.EMAIL_USER }}
+      EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+      DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python test_bot.py
+      - name: Trade until the market closes
+        run: |
+          git config user.name pilot-bot
+          git config user.email pilot-bot@users.noreply.github.com
+          end=$((SECONDS+20400)); failed=0
+          while :; do
+            git pull -q --rebase
+            python bot.py || failed=1
+            git add web/data.json 2>/dev/null || true
+            git diff --cached --quiet || { git commit -qm "state" && git push -q; } || failed=1
+            [ $SECONDS -ge $end ] && break
+            [ "$(date -u +%H%M)" -ge 2105 ] && break
+            sleep 600
+          done
+          exit $failed
