@@ -12,6 +12,7 @@ Paper trading only. The broker address is fixed to Alpaca's paper endpoint. Noth
 | Learn | Each source (feed and event type) gains or loses up to 0.05 trust from the trade's return against SPY |
 | Email | Changes accepted only from the investment head's address when Gmail confirms the domain. Unclear wording can only reduce risk |
 | Report | One email each trading day from 8:00 am New York (6:30 pm IST) |
+| Audit | `web/audit.jsonl`: every rejection, order, fill, exit, trust change and email, each line hashed with the one before it. `PLAN.md` has the design |
 | Dashboard | `web/`: Karthik (`?view=karthik`), families (`?view=family&f=1`), Mr Anand (`?view=anand`) |
 
 ## Setup (about 30 minutes)

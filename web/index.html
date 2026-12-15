@@ -99,7 +99,10 @@ function render(s) {
     s.skips.slice(-40).reverse().map(k => [k.date, k.symbol || '', link(k.url, k.headline), k.why]));
   section('Problems', ['Date', 'Where', 'Error'], [...s.errors].reverse().map(e => [e.date, e.where, e.error]));
 }
-fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(render)
+// Fresh state lives on GitHub (commits do not redeploy this site); the deployed copy is the fallback.
+const LIVE = 'https://raw.githubusercontent.com/vyombhatnagar-lgtm/anchorline-pilot/main/web/data.json';
+const get = url => fetch(url, {cache: 'no-store'}).then(r => { if (!r.ok) throw 0; return r.json(); });
+get(LIVE).catch(() => get('data.json')).then(render)
   .catch(() => document.getElementById('updated').textContent = 'No data yet. The first scheduled run creates it.');
 </script>
 </body>

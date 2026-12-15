@@ -42,8 +42,8 @@ jobs:
           while :; do
             git pull -q --rebase
             python bot.py || failed=1
-            git add web/data.json 2>/dev/null || true
-            git diff --cached --quiet || { git commit -qm "state" && git push -q; } || failed=1
+            git add -A web  # data.json and audit.jsonl; "[skip ci]" stops Vercel redeploying every 10 minutes
+            git diff --cached --quiet || { git commit -qm "state [skip ci]" && git push -q; } || failed=1
             [ $SECONDS -ge $end ] && break
             [ "$(date -u +%H%M)" -ge 2105 ] && break
             sleep 600

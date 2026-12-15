@@ -1,12 +1,13 @@
 """Offline check of the whole loop with a fake broker, model and clock. python test_bot.py"""
-import email, email.policy, os, tempfile
+import email, email.policy, json, os, tempfile
 from datetime import datetime
 import bot
 
 
 class Broker:
     def __init__(self):
-        self.orders, self.cash, self.price = {}, 100000.0, {"SPY": 600.0}
+        self.orders, self.cash, self.price = {}, 100000.0, {"SPY": 600.0, "ZZZ": 50.0}
+        self.broken = set()  # symbols whose snapshot lacks yesterday's close
         self.day, self.n = "2026-12-14", 0
 
     def call(self, path, body=None, method=None, base=None, **q):
@@ -18,13 +19,19 @@ class Broker:
         if path == "/v2/clock":
             return {"is_open": True}
         if path == "/v2/stocks/snapshots":
-            return {s: {"latestTrade": {"p": self.price[s]}, "prevDailyBar": {"c": self.price[s] / 1.01}}
+            return {s: {"latestTrade": {"p": self.price[s]}, **({} if s in self.broken else {"prevDailyBar": {"c": self.price[s] / 1.01}})}
                     for s in q["symbols"].split(",") if s in self.price}
+        if path == "/v2/positions":
+            return [{"symbol": o["symbol"], "qty": o["qty"]} for o in self.held()]
+        if path == "/v2/orders:by_client_order_id":
+            return next(o for o in self.orders.values() if o.get("client_order_id") == q["client_order_id"])
         if path.startswith("/v2/positions/"):
             return {"qty": next(o["qty"] for o in self.held() if o["symbol"] == path.split("/")[-1])}
         if method == "DELETE":
             return {}
         if body:
+            if body.get("client_order_id") and any(o.get("client_order_id") == body["client_order_id"] for o in self.orders.values()):
+                raise RuntimeError("422 client_order_id must be unique")
             self.n += 1
             p, oid = self.price[body["symbol"]], f"o{self.n}"
             self.cash += (1 if body["side"] == "sell" else -1) * float(body["qty"]) * p
@@ -55,6 +62,7 @@ def main():
     b, sent = Broker(), []
     syms = [f"AA{chr(65 + i)}" for i in range(30)]
     b.price.update({s: 100.0 for s in syms})
+    b.broken.add("AAD")
     items = [{"id": s, "feed": "sec-8k", "headline": s, "text": "x", "url": "https://x/" + s, "symbols": [s], "time": ""} for s in syms]
     clock = {"t": datetime(2026, 12, 14, 10, 0, tzinfo=bot.NY)}
     bot.STATE = os.path.join(tempfile.mkdtemp(), "data.json")
@@ -69,6 +77,17 @@ def main():
     assert len(s["trades"]) == 8, "daily limit"
     assert all(t["qty"] * 100 <= 0.045 * 100000 for t in s["trades"]), "position size"
     assert b.cash > 0 and len(sent) == 1 and "Nothing" in sent[0][1]
+    assert "AAD" not in {t["symbol"] for t in s["trades"]}, "a broken snapshot must reject that item only"
+    assert any(k["symbol"] == "AAD" and "no usable price" in k["why"] for k in s["skips"])
+    assert bot.verify_audit() >= 8 + 1, "every order and rejection is in the ledger"
+
+    keep = {t["order_id"] for t in s["trades"]}  # a crash after the orders but before the save loses the records
+    s["trades"], s["seen"] = [], []
+    bot.save(s)
+    bot.run()
+    s = bot.load()
+    assert {t["order_id"] for t in s["trades"]} == keep and len(b.orders) == 8, "duplicates are adopted, not re-ordered"
+    assert not any(e["where"] == "orphan position" for e in s["errors"])
 
     b.price[syms[0]] = 110.0  # first stock beats a flat market
     b.day, clock["t"] = "2026-12-15", datetime(2026, 12, 15, 14, 30, tzinfo=bot.NY)
@@ -81,6 +100,21 @@ def main():
     assert len(sent) == 2 and "BOUGHT" in sent[1][1]
     bot.run()
     assert len(sent) == 2, "one report a day"
+    n = bot.verify_audit()
+    assert n > 30 and {"fill", "exit_order", "closed", "trust_update", "report_sent"} <= \
+        {json.loads(l)["kind"] for l in open(bot.audit_path())}
+    lines = open(bot.audit_path()).read().splitlines()
+    lines[5] = lines[5].replace("risk", "RISK") if "risk" in lines[5] else lines[5].replace("a", "b", 1)
+    open(bot.audit_path(), "w").write("\n".join(lines) + "\n")
+    try:
+        bot.verify_audit()
+        raise SystemExit("an edited audit line must fail verification")
+    except ValueError:
+        pass
+
+    b.call("/v2/orders", {"symbol": "ZZZ", "qty": "5", "side": "buy"})  # a position the bot never ordered
+    bot.run()
+    assert any(e["where"] == "orphan position" for e in bot.load()["errors"])
 
     c = dict(bot.DEFAULTS)
     assert bot.apply_change(c, {"vague": True, "changes": {"position_pct": 0.09, "paused": False}}) == {}

@@ -103,6 +103,51 @@ def log_error(s, where, e):
     s["errors"].append({"date": today(), "where": where, "error": f"{type(e).__name__}: {e}"[:200]})
 
 
+# ---------- audit ledger: append-only, each line carries the hash of the one before ----------
+_tail = {}
+
+
+def audit_path():
+    return os.path.join(os.path.dirname(STATE), "audit.jsonl")
+
+
+def chain_hash(prev, body):
+    return hashlib.sha256((prev + json.dumps(body, sort_keys=True)).encode()).hexdigest()
+
+
+def audit(kind, entity, **data):
+    if DRY:
+        return
+    try:
+        path = audit_path()
+        if path not in _tail:
+            _tail[path] = ""
+            if os.path.exists(path):
+                with open(path) as f:
+                    for line in f:
+                        _tail[path] = json.loads(line)["hash"]
+        body = {"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"), "kind": kind, "entity": entity, "data": data}
+        h = chain_hash(_tail[path], body)
+        with open(path, "a") as f:
+            f.write(json.dumps({**body, "hash": h}) + "\n")
+        _tail[path] = h
+    except Exception as e:  # a full disk must not stop the trading pass; it is printed for the Actions log
+        print("AUDIT FAILED", kind, repr(e), file=sys.stderr)
+
+
+def verify_audit(path=None):
+    """Number of intact lines; raises ValueError at the first line that was edited, removed or reordered."""
+    prev, n = "", 0
+    with open(path or audit_path()) as f:
+        for n, line in enumerate(f, 1):
+            row = json.loads(line)
+            h = row.pop("hash")
+            if chain_hash(prev, row) != h:
+                raise ValueError(f"audit line {n} does not match its hash")
+            prev = h
+    return n
+
+
 # ---------- news ----------
 def clean(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>|&\w+;|&#\d+;", " ", html or "")).strip()
@@ -227,12 +272,18 @@ def inbox(s):
                     [p for p in msg.walk() if p.get_content_type() == "text/html"]
             body = clean(" ".join(p.get_payload(decode=True).decode(p.get_content_charset() or "utf-8", "replace") for p in parts))
             parsed = llm(s, EMAIL_PROMPT + json.dumps(s["config"]), f"Subject: {entry['subject']}\n\n{body[:4000]}")
+            before = dict(s["config"])
             entry["applied"] = apply_change(s["config"], parsed)
+            if entry["applied"]:
+                s["policy_version"] = s.get("policy_version", 0) + 1
+                entry["version"] = s["policy_version"]
+                entry["previous"] = {k: before.get(k) for k in entry["applied"] if k != "rules"}
             entry["result"] = str(parsed.get("summary", ""))[:300]
             if parsed.get("vague", True) is not False and parsed.get("changes"):
                 entry["result"] += " (unclear wording: only risk-reducing changes applied)"
         s["changes"].append(entry)
         s["mail_seen"].append(key)
+        audit("email", key[:12], **entry)
     box.logout()
 
 
@@ -249,6 +300,7 @@ def learn(s, t, spy_now):
     before = trust_of(s, t["source"])
     s["trust"][t["source"]] = round(min(max(before + 0.05 * min(max(t["excess"] / 0.05, -1), 1), 0.2), 1.0), 3)
     t["trust_after"] = s["trust"][t["source"]]
+    audit("trust_update", t["source"], trade=t["order_id"], before=before, after=t["trust_after"], excess=t["excess"])
 
 
 def snapshots(symbols):
@@ -267,7 +319,10 @@ def reconcile(s):
                 t["status"] = "cancelled"
             continue
         t["qty"], t["entry_price"] = float(o["filled_qty"]), float(o["filled_avg_price"])
-        fills = [(leg, "target hit" if leg["type"] == "limit" else "stop-loss hit") for leg in o.get("legs") or []]
+        if not t.get("filled"):
+            t["filled"] = True
+            audit("fill", t["order_id"], symbol=t["symbol"], qty=t["qty"], price=t["entry_price"], status=o["status"])
+        fills =[(leg, "target hit" if leg["type"] == "limit" else "stop-loss hit") for leg in o.get("legs") or []]
         if t.get("exit_order_id"):
             sold = alpaca(f"/v2/orders/{t['exit_order_id']}")
             if sold["status"] in ("canceled", "expired", "rejected"):
@@ -278,7 +333,26 @@ def reconcile(s):
                 t.update(status="closed", exit_price=float(order["filled_avg_price"]), exit_reason=why,
                          exit_date=order["filled_at"][:10])
                 learn(s, t, price_of(snapshots(["SPY"])["SPY"]))
+                audit("closed", t["order_id"], symbol=t["symbol"], exit_price=t["exit_price"], reason=why, pnl=t["pnl"])
                 break
+
+
+def orphans(s):
+    """A broker position with no trade record has no news reason and no time exit: flag it once."""
+    known = {t["symbol"] for t in s["trades"] if t["status"] == "open"}
+    for p in alpaca("/v2/positions"):
+        if p["symbol"] not in known and p["symbol"] not in s.setdefault("orphans", []):
+            s["orphans"].append(p["symbol"])
+            log_error(s, "orphan position", f"{p['symbol']} x{p['qty']} is held at the broker but has no trade record")
+            audit("orphan_position", p["symbol"], qty=p["qty"])
+
+
+def move_today(snap):
+    """Today's move against yesterday's close, or None when the snapshot is incomplete."""
+    try:
+        return price_of(snap) / snap["prevDailyBar"]["c"] - 1
+    except (KeyError, TypeError, ZeroDivisionError):
+        return None
 
 
 def sell_reason(s, t, day, hour, value_pct):
@@ -311,6 +385,7 @@ def exits(s, calendar, equity):
                 o = alpaca("/v2/orders", {"symbol": t["symbol"], "qty": str(min(held, int(t["qty"]))), "side": "sell",
                                           "type": "market", "time_in_force": "day"})
                 t["exit_order_id"], t["exit_reason"] = o["id"], why
+                audit("exit_order", t["order_id"], symbol=t["symbol"], qty=o["qty"], reason=why)
                 break
             except Exception as e:
                 if attempt == 4:
@@ -357,9 +432,9 @@ def pick(s, items, verdicts, snaps, cash, equity, bought_today):
             no = "daily buy limit reached"
         elif n_open >= c["max_open"]:
             no = "maximum open positions reached"
-        elif not snap or price_of(snap) < 5:
-            no = "no price, or under $5"
-        elif price_of(snap) / snap["prevDailyBar"]["c"] - 1 > c["max_chase"]:
+        elif move_today(snap) is None or price_of(snap) < 5:
+            no = "no usable price data, or under $5"
+        elif move_today(snap) > c["max_chase"]:
             no = "already up too much today; not chasing"
         else:
             price = price_of(snap)
@@ -369,12 +444,13 @@ def pick(s, items, verdicts, snaps, cash, equity, bought_today):
                 no = "not enough spare cash"
         if no:
             s["skips"].append({"date": today(), "symbol": sym, "headline": item["headline"], "why": no, "url": item["url"]})
+            audit("rejected", item["id"], symbol=sym, why=no, url=item["url"], score=round(score, 3))
             continue
         cash -= qty * price * 1.01
         n_open += 1
         held.add(sym)
-        orders.append({"id": "al-" + hashlib.sha1(f"{item['id']}-{sym}".encode()).hexdigest()[:20], "symbol": sym,
-                       "qty": qty, "price": price, "source": source, "confidence": conf, "score": round(score, 3),
+        orders.append({"id": "al-" + hashlib.sha1(f"{item['id']}-{sym}".encode()).hexdigest()[:20], "news_id": item["id"],
+                       "symbol": sym, "qty": qty, "price": price, "source": source, "confidence": conf, "score": round(score, 3),
                        "trust": trust_of(s, source), "headline": item["headline"], "url": item["url"],
                        "published": item["time"], "reason": str(v.get("reason", ""))[:400]})
     return orders
@@ -395,17 +471,28 @@ def entries(s, account):
         if DRY:
             print("DRY buy", o["qty"], o["symbol"], o["reason"])
             continue
+        if any(t["id"] == o["id"] for t in s["trades"]):
+            continue  # already recorded
         try:
             placed = alpaca("/v2/orders", {
                 "symbol": o["symbol"], "qty": str(o["qty"]), "side": "buy", "type": "market", "time_in_force": "gtc",
                 "order_class": "bracket", "client_order_id": o["id"],
                 "take_profit": {"limit_price": f"{price * (1 + c['target_pct']):.2f}"},
                 "stop_loss": {"stop_price": f"{price * (1 - c['stop_pct']):.2f}"}})
+            audit("order_submitted", o["id"], order_id=placed["id"], **{k: o[k] for k in (
+                "symbol", "qty", "news_id", "source", "confidence", "score", "trust", "reason", "url", "headline", "published")})
         except Exception as e:
-            log_error(s, f"buy {o['symbol']}", e)
-            continue
+            # Alpaca refuses a repeated client_order_id. If the first attempt got through but its record was lost
+            # (crash before save), the order exists: adopt it so it gets its exit and its news reason.
+            try:
+                placed = alpaca("/v2/orders:by_client_order_id", client_order_id=o["id"])
+                audit("order_recovered", o["id"], order_id=placed["id"], symbol=o["symbol"])
+            except Exception:
+                log_error(s, f"buy {o['symbol']}", e)
+                continue
         s["trades"].append({**o, "order_id": placed["id"], "status": "open", "entry_date": today(),
                             "spy_entry": price_of(snaps["SPY"])})
+        save(s)  # the order is real from now on; never leave it unrecorded
     s["seen"] += [i["id"] for i in items]
 
 
@@ -476,6 +563,7 @@ def run():
             else:
                 send(f"Anchorline pilot report {today()}", text)
                 s["reports"].append(today())
+                audit("report_sent", today(), to=BOSS, equity=equity)
         if clock["is_open"]:
             exits(s, cal, equity)
             minutes = t.hour * 60 + t.minute
@@ -486,6 +574,10 @@ def run():
                     entries(s, account)
                 except Exception as e:
                     log_error(s, "buying", e)
+        try:
+            orphans(s)  # last, so an order adopted by entries() above is not reported as lost
+        except Exception as e:
+            log_error(s, "orphans", e)
     finally:
         save(s)
 
