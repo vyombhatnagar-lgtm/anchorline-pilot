@@ -67,8 +67,8 @@ def check_llm():
     try:
         bot.llm(state, "s", "u")
         raise SystemExit("both backends down must raise")
-    except OSError:
-        pass
+    except RuntimeError as e:
+        assert "gemini" in str(e) and "openrouter" in str(e), e  # every backend's failure is named
     os.environ.pop("LLM_KEY"), os.environ.pop("OPENROUTER_KEY")
     try:
         bot.llm(state, "s", "u")
