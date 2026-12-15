@@ -19,6 +19,24 @@
    "spy_entry": 696.095,
    "entry_price": 169.36,
    "filled": true
+  },
+  {
+   "id": "al-ebe0e949d0aff6cbf854",
+   "news_id": "bz-144592121",
+   "symbol": "IOT",
+   "qty": 105,
+   "source": "benzinga/approval",
+   "confidence": 0.6,
+   "score": 0.45,
+   "trust": 0.75,
+   "headline": "SECO Launches Clea OS 3.0 Embedded Linux Operating System",
+   "url": "https://www.milanofinanza.it/news/seco-lancia-clea-os-3-0-il-nuovo-sistema-operativo-linux-per-l-industria-202612150832538054",
+   "published": "2026-12-15T16:32:44Z",
+   "reason": "SECO launched Clea OS 3.0, a major updated embedded Linux operating system for industrial devices.",
+   "order_id": "97bf93d8-7861-4a93-89a2-80990f9b2f1b",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 694.6
   }
  ],
  "trust": {},
@@ -110,7 +128,37 @@
   "bz-144551454",
   "bz-144551453",
   "bz-144551452",
-  "bz-144551451"
+  "bz-144551451",
+  "bz-144593555",
+  "bz-144593554",
+  "bz-144593553",
+  "bz-144593552",
+  "bz-144593551",
+  "bz-144593550",
+  "bz-144593549",
+  "bz-144593548",
+  "bz-144593547",
+  "bz-144593546",
+  "bz-144593545",
+  "bz-144593544",
+  "bz-144593543",
+  "bz-144592131",
+  "bz-144592130",
+  "bz-144592129",
+  "bz-144592128",
+  "bz-144592127",
+  "bz-144592126",
+  "bz-144592125",
+  "bz-144592124",
+  "bz-144592123",
+  "bz-144592122",
+  "bz-144592121",
+  "bz-144592120",
+  "bz-144592119",
+  "bz-144592118",
+  "bz-144592117",
+  "bz-144592116",
+  "bz-144592115"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1208,13 +1256,209 @@
    "headline": "Fitch Ratings Upgrades Titan S.A. Credit Rating to BBB-",
    "why": "no usable price data, or under $5",
    "url": "https://www.euro2day.gr/news/enterprises/article/2384916/se-ependytikh-vathmida-h-titan-anavathmish-apo-fit.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SUS",
+   "headline": "Surgical Science Sweden Announces SEK 2 Billion Impairment Charge, Buyback, and Dividend Proposal",
+   "why": "analyst model: Surgical Science Sweden announced a massive SEK 2 billion impairment charge for the fourth quarter.",
+   "url": "https://www.marketscreener.com/news/surgical-science-sweden-flags-sek2-billion-impairment-charge-in-q4-ce7850dedf8af62c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "JCI",
+   "headline": "Wells Fargo Adjusts Price Target on Johnson Controls International",
+   "why": "analyst model: Wells Fargo lowered its price target on Johnson Controls International.",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-johnson-controls-international-to-161-from-200-ce7850dfd981f220"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IMTX",
+   "headline": "BofA Securities Adjusts Immatics N.V. Price Target to $12 from $14",
+   "why": "analyst model: BofA Securities lowered its price target on Immatics N.V., making it an unfavorable setup for a short-term lift.",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-immatics-n-v-price-target-to-12-from-14-maintains-buy-rating-ce7850dfd98bf225"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BAYN",
+   "headline": "AlphaValue/Baader Europe Downgrades Bayer to Reduce",
+   "why": "analyst model: AlphaValue/Baader Europe downgraded Bayer AG to 'Reduce'.",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-bayer-to-reduce-ce7850dfd980f022"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SIVE",
+   "headline": "Two Sigma Investments Discloses New Short Position in Sivers Semiconductors",
+   "why": "analyst model: Two Sigma Investments disclosed a new short position in Sivers Semiconductors.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fforvaltaren-om-astras-fetmakop-passar-astras-befintliga-portfolj-2026-12-15"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CLA.B",
+   "headline": "Danske Bank Initiates Coverage of Cloetta with Buy Recommendation",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_1cab1c5b-4f8d-428b-8636-f437943b5814"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BERG.B",
+   "headline": "CEO Magnus S\u00f6derlind Purchases Shares in Bergman & Beving",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_8be40b7b-79e5-4051-8a77-c6bdfa1bbcf0"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AFRY",
+   "headline": "AFRY selected as framework partner for Helsinki public transport infrastructure",
+   "why": "no usable price data, or under $5",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/afry-erhaelt-auftrag-fuer-finnisches-nahverkehrsprojekt-ce7850dedf81f127"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BESQAB",
+   "headline": "Besqab Agrees to Acquire Residential Building Rights from Atrium Ljungberg",
+   "why": "no usable price data, or under $5",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/atrium-ljungberg-verkauft-wohnbaurechte-fuer-schwedische-immobilie-ce7850dede8bf12d"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CORE.B",
+   "headline": "Corem CEO and Principal Owner Rutger Arnhult Purchases Shares",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_c7cc4c37-ea6b-45c2-8b96-fababdeda228"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "HEBA.B",
+   "headline": "Heba Chairman Johan Vogel Increases Shareholding",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_c7aea72d-f4f7-4d1e-8ace-7e1945951818"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MIPS",
+   "headline": "Wellington Management International Reduces Short Position in Mips AB",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_0570bc8e-df48-4ff4-98da-fda299e6b6a5"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TRIAN.B",
+   "headline": "Trianon Acquires Five Residential Properties in Malm\u00f6",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_67108821-4604-4cb0-b5bd-4ef6b1f435fd"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MEKO",
+   "headline": "MEKO Improves Sustainability Rating with EcoVadis",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_2e313c77-a055-4482-861a-38f835a27139"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DBAN",
+   "headline": "Deutsche Beteiligungs AG Announces Upcoming Financial Report Publication",
+   "why": "analyst model: Preliminary notice of upcoming financial report publication contains no new fundamental surprise.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-deutsche-beteiligungs-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten-gemass-%C2%A7%C2%A7-114-115-117-wphg-1036842309"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DBAN",
+   "headline": "Deutsche Beteiligungs AG Announces Future Quarterly Financial Reporting Date",
+   "why": "analyst model: Routine preliminary notice of future interim reporting dates.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e43949a2-a503-493f-956c-a43a39ce66ee"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BILI.A",
+   "headline": "Bilia Chairman Mats Qviberg Discusses Strategic Diversification and Volvo Dependency",
+   "why": "analyst model: Interview comments from the chairman discussing general strategic diversification away from Volvo.",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fintervju%2Fqviberg-ex60-riskerar-att-bli-omodern-2026-12-14"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KAR",
+   "headline": "Karnov Group Announces Acquisition of Own Series A Shares",
+   "why": "analyst model: Routine company share buyback reporting without major new catalysts.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_1c982b30-4655-4bcb-9186-fc5850601ebe"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "UCG",
+   "headline": "UniCredit Launches New Tracker Open End Certificate on Defense Infrastructure Index",
+   "why": "analyst model: UniCredit issued a certificate tracking a defense index, which is a product offering rather than company news.",
+   "url": "https://www.milanofinanza.it/investimenti-trading/da-unicredit-un-tracker-su-aerospazio-e-difesa-202612151232391951"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "PLX",
+   "headline": "French Parliament Passes Law Reforming Meal Voucher System",
+   "why": "analyst model: Broad legislative reform passed by the French parliament regarding meal vouchers.",
+   "url": "https://www.abcbourse.com/marches/titres-restaurant-l-usage-en-supermarche-perennise-les-commissions-des-emetteu_707665"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ZIL2",
+   "headline": "ElringKlinger AG Board Member Acquires Shares",
+   "why": "analyst model: A board member acquired shares to fulfill a contractual purchase obligation rather than discretionary buying.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-elringklinger-ag-ulrich-zimmer-die-aktien-wurden-im-rahmen-der-dem-vorstandsmitglied-obliegenden-erwerbsverpflichtung-aus-seinem-dienstvertrag-erworben--1036842640"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "B2I",
+   "headline": "B2 Impact ASA Announces Exercise of Employee Share Options",
+   "why": "analyst model: Routine employee share option exercise filing.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_8be40b7b-79e5-4051-8a77-c6bdfa1bbcf0"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TOM2",
+   "headline": "Overture Maps Foundation Expands Membership and Updates Collaboration Model",
+   "why": "analyst model: Overture Maps Foundation expanded its membership model and added new members.",
+   "url": "https://www.prnewswire.com/news-releases/overture-maps-foundation-welcomes-14-new-members-introduces-new-model-for-industry-collaboration-302967393.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SYNSAM",
+   "headline": "Synsam Announces Share Repurchases for Week 50 of 2026",
+   "why": "analyst model: Routine weekly disclosure of share repurchases.",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fuppgifter-nvidia-stoppar-leveranser-av-ai-chip-till-kina-2026-12-15"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KKGG",
+   "headline": "Miluna Acquisition Corp. Postpones Extraordinary General Meeting to Approve Business Combination",
+   "why": "analyst model: Postponement of an extraordinary general meeting to allow more time for review.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896163/miluna-acquisition-corp-announces-postponement-of-its-extraordinary-general-meeting"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RCS",
+   "headline": "RCS MediaGroup Leadership and RCS Sports & Events Representatives Attend Regional Sporting Event",
+   "why": "analyst model: Company leadership attended a regional sporting event and roadshow meeting.",
+   "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IVSO",
+   "headline": "DNB and Carnegie execute internal trade of approximately 0.6 percent of Invisio capital",
+   "why": "analyst model: Internal trade of shares executed between financial institutions.",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_b65c4d61-0779-40bd-9914-a3a4bb8343d4"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ALBFR",
+   "headline": "Sidetrade Announces 2027 Financial Calendar",
+   "why": "analyst model: Indicative financial calendar release for the upcoming fiscal year.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421334/0/en/sidetrade-2027-financial-calendar.html"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0234739
+  "2026-12-15": 0.0311548
  },
  "equity": {
-  "2026-12-15": 99997.92
+  "2026-12-15": 99999.22
  },
  "errors": [
   {
@@ -1246,13 +1490,18 @@
    "date": "2026-12-15",
    "where": "buying",
    "error": "RuntimeError: no model answered: gemini-3.5-flash-lite: HTTP 503 from generativelanguage.googleapis.com/v1beta/openai/chat/completions | gemini-flash-latest: The read operation timed out | openrouter/"
+  },
+  {
+   "date": "2026-12-15",
+   "where": "buy PLT",
+   "error": "RuntimeError: HTTP 422 from paper-api.alpaca.markets/v2/orders"
   }
  ],
  "reports": [
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 88
+  "2026-12-15": 118
  },
  "config": {
   "position_pct": 0.045,
@@ -1274,7 +1523,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T16:24:29+00:00",
+ "updated": "2026-12-15T16:35:35+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -1305,6 +1554,11 @@
    "t": "2026-12-15T16:22+00:00",
    "equity": 99997.92,
    "spy": 695.88
+  },
+  {
+   "t": "2026-12-15T16:34+00:00",
+   "equity": 99999.22,
+   "spy": 695.19
   }
  ],
  "prices": {
@@ -1312,6 +1566,10 @@
    [
     "2026-12-15T16:22+00:00",
     169.28
+   ],
+   [
+    "2026-12-15T16:34+00:00",
+    169.31
    ]
   ]
  }
