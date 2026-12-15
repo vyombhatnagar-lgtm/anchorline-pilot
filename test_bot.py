@@ -69,6 +69,16 @@ def check_llm():
         raise SystemExit("both backends down must raise")
     except RuntimeError as e:
         assert "gemini" in str(e) and "openrouter" in str(e), e  # every backend's failure is named
+    calls, slept = [], []
+    def flaky(url, *a, **k):
+        calls.append(url)
+        if len(calls) < 3:
+            raise RuntimeError("HTTP 503 from x")  # overloaded twice, then fine
+        return {"usage": {"prompt_tokens": 1, "completion_tokens": 1}, "choices": [{"message": {"content": "[2]"}}]}
+    bot.http, real_sleep, bot.time.sleep = flaky, bot.time.sleep, slept.append
+    os.environ["LLM_KEY"] = "AIza-x"
+    assert bot.llm({"costs": {}}, "s", "u") == [2] and len(calls) == 3 and slept == [0, 4, 12][:3], (calls, slept)
+    bot.time.sleep = real_sleep
     os.environ.pop("LLM_KEY"), os.environ.pop("OPENROUTER_KEY")
     try:
         bot.llm(state, "s", "u")

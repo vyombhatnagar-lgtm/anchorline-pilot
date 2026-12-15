@@ -64,8 +64,8 @@ def backends():
         elif key.startswith("sk-"):
             out.append((key, "https://api.openai.com/v1/chat/completions", os.getenv("MODEL") or "gpt-6-luna", 0.10, 0.50))
         elif key:
-            out.append((key, "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-                        os.getenv("MODEL") or "gemini-3.5-flash-lite", 0.30, 2.50))
+            for m in (os.getenv("MODEL") or "gemini-3.5-flash-lite", "gemini-flash-latest"):  # 2nd alias: one model can be overloaded alone
+                out.append((key, "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", m, 0.30, 2.50))
     return out
 
 
@@ -74,8 +74,15 @@ def llm(state, system, user):
     failed = []
     for key, url, model, price_in, price_out in backends():
         try:
-            r = http(url, {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
-                     {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+            for wait in (0, 4, 12):  # 429/5xx are usually momentary: retry before giving up on this backend
+                time.sleep(wait)
+                try:
+                    r = http(url, {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
+                             {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+                    break
+                except RuntimeError as e:
+                    if not re.match(r"HTTP (429|5\d\d)", str(e)) or wait == 12:
+                        raise
             u, day = r["usage"], today()
             state["costs"][day] = state["costs"].get(day, 0) + (u["prompt_tokens"] * price_in + u["completion_tokens"] * price_out) / 1e6
             return jload(r["choices"][0]["message"]["content"])
