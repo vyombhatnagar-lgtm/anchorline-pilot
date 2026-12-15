@@ -2,28 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anchorline Pilot</title>
+<title>Anchorline Capital: Investment Command Centre</title>
 <style>
-:root{color-scheme:light dark;--line:#8884;--up:#178a4c;--down:#c2352b}
-body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:0 auto;padding:20px}
-nav a{margin-right:16px}nav a[aria-current]{font-weight:700;text-decoration:none}
-.cards{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
-.card{border:1px solid var(--line);border-radius:10px;padding:12px 18px;min-width:150px}
-.card b{display:block;font-size:24px}.up{color:var(--up)}.down{color:var(--down)}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-bottom:24px}
-th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-svg{width:100%;height:140px;border:1px solid var(--line);border-radius:10px}
-select{font:inherit}
+:root{--navy:#17263C;--navy2:#17263C;--gold:#B99A62;--bg:#F7F6F2;--card:#FFFFFF;--line:#E7E5DF;--text:#14213d;--mute:#718096;
+--up:#45866B;--upbg:#dff3e6;--down:#B85C58;--downbg:#fbe3e0;--blue:#17263C;--spy:#B99A62;--neutral:#f4ead0}
+*{box-sizing:border-box}
+body{margin:0;background:#F7F6F2;color:var(--text);font:14.5px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+aside{background:#17263C;color:#dfe6f5;padding:22px 14px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.brand{display:flex;gap:10px;align-items:center;padding:0 8px 16px;border-bottom:1px solid #ffffff22}
+.brand b{font:600 19px/1.1 Georgia,serif;letter-spacing:1.3px;color:#fff;display:block}
+.cmd{font-size:11px;letter-spacing:1.6px;color:#9fb0d4;padding:14px 8px 10px}
+aside nav{display:flex;flex-direction:column;gap:2px;overflow:auto}
+aside nav a{display:flex;align-items:center;gap:12px;color:#cdd8ef;text-decoration:none;padding:9px 12px;border-radius:10px;font-size:14px}
+aside nav a:hover{background:#ffffff12}aside nav a.on{background:#ffffff1f;color:#fff;font-weight:600;box-shadow:inset 0 0 0 1px #ffffff30}
+aside nav a i{font-style:normal;width:20px;text-align:center;color:var(--gold)}
+.badge2{margin-left:auto;background:var(--gold);color:#102040;border-radius:99px;padding:0 8px;font-size:12px;font-weight:700}
+.views{margin-top:auto;padding:10px 8px;border-top:1px solid #ffffff22;font-size:13px}.views a{color:#b9c6e4;display:block;padding:4px 0;text-decoration:none}.views a.on{color:#fff;font-weight:700}
+.quote{font:italic 16px/1.35 Georgia,serif;color:#e9d9a6;padding:12px 8px 0}
+.main{padding:18px 26px 50px;min-width:0}
+.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.top .tag{font:italic 15px Georgia,serif;color:#4a5575}
+.pills{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pill{background:#d8efdf;border:1px solid #bfe3cb;color:#14653a;border-radius:99px;padding:7px 18px;font-weight:600}
+.dateb{color:var(--mute);font-size:14px}.who{display:flex;gap:8px;align-items:center;font-weight:600}
+.av{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center}
+.hero{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin-bottom:16px;border-left:3px solid var(--gold);padding-left:14px}
+.hero h1{font:600 30px/1.15 Georgia,serif;margin:0}.hero p{margin:4px 0 0;color:var(--mute)}
+.sys{background:#fffdf8e0;border:1px solid var(--line);border-radius:14px;padding:10px 18px;box-shadow:0 4px 14px #1a2a4a10}
+.sys b{display:flex;align-items:center;gap:8px}.sys small{color:var(--mute);margin-left:18px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--up);display:inline-block}.dot.bad{background:var(--down)}
+.grid{align-items:start;display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.c12{grid-column:span 12}.c9{grid-column:span 9}.c8{grid-column:span 8}.c7{grid-column:span 7}.c6{grid-column:span 6}.c5{grid-column:span 5}.c4{grid-column:span 4}.c3{grid-column:span 3}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 6px 18px #1a2a4a0d;min-width:0}
+.card h2{font:400 19px 'DM Serif Display',Georgia,serif;margin:0 0 2px;display:flex;justify-content:space-between;align-items:center}
+.card h2 a{font:500 13px system-ui;color:var(--navy2);text-decoration:none}
+.card p.note{margin:0 0 10px;color:var(--mute);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{display:flex;gap:12px;align-items:center}.stat .ic{font-size:26px;color:var(--gold);width:40px;text-align:center}
+.stat small{color:var(--mute);display:block}.stat b{font:600 27px Georgia,serif;display:block;line-height:1.15}.stat span{font-size:13px;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}
+.seg{display:inline-flex;background:#ece7d8;border-radius:99px;padding:3px}.seg button{border:0;background:none;padding:4px 14px;border-radius:99px;font:inherit;font-size:13px;color:var(--mute);cursor:pointer}
+.seg button.on{background:var(--navy2);color:#fff}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--mute);margin:2px 0 4px;flex-wrap:wrap}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.chartbox{position:relative}svg.chart{width:100%;height:auto;display:block}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:12px;white-space:nowrap;transform:translate(-50%,0);display:none;z-index:2;box-shadow:0 6px 18px #1a2a4a22}
+.glance{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
+.facts div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--line)}.facts div:last-child{border:0}.facts b{font-weight:700}
+.scroll{overflow-x:auto}body{font-variant-numeric:tabular-nums}table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{color:var(--mute);font-weight:600;text-align:left;font-size:12.5px}th,td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}tr:last-child td{border:0}
+a{color:var(--navy2)}
+.chip{font-size:12px;font-weight:700;border-radius:8px;padding:2px 10px;display:inline-block}
+.buy{background:var(--upbg);color:var(--up)}.sell{background:var(--downbg);color:var(--down)}.neu{background:var(--neutral);color:#8a6a1b}
+.feed{list-style:none;margin:0;padding:0}.feed li{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.feed li:last-child{border:0}.feed .ago{color:var(--mute);font-size:12.5px}
+.news{list-style:none;margin:0;padding:0}.news li{display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.news li:last-child{border:0}.news small{color:var(--mute);display:block}
+.health{list-style:none;margin:0;padding:0}.health li{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.health li:last-child{border:0}.ok{color:var(--up);font-weight:600}.warn{color:var(--down);font-weight:600}
+.pipe{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:stretch}
+.stepb{border-radius:12px;padding:12px;border:1px solid var(--line);background:#FBFAF6;position:relative}
+.stepb b{display:block}.stepb p{margin:2px 0 6px;font-size:12px;color:var(--mute)}.stepb em{font:400 19px 'DM Serif Display',Georgia,serif;font-style:normal}
+.stepb:not(:last-child):after{content:"→";position:absolute;right:-14px;top:42%;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.pos{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}.pos header{display:flex;justify-content:space-between;align-items:baseline}
+.bars .row{display:grid;grid-template-columns:70px 1fr 86px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+.track{background:#ece7d8;border-radius:99px;height:12px;position:relative;overflow:hidden}.fill{position:absolute;top:0;bottom:0;border-radius:99px}
+.empty{color:var(--mute);padding:22px 0;text-align:center}
+select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:5px 9px;background:#fff}
+pre{white-space:pre-wrap;margin:0;font:13px/1.5 ui-monospace,monospace}
+footer{color:var(--mute);font-size:12px;text-align:center;margin-top:26px}
+@media(max-width:1100px){.shell{grid-template-columns:1fr}aside{position:static;height:auto}.c9,.c8,.c7,.c6,.c5,.c4,.c3{grid-column:span 12}.stats{grid-template-columns:repeat(2,1fr)}.pipe{grid-template-columns:repeat(2,1fr)}.stepb:after{display:none}.glance{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<h1>Anchorline news-driven pilot</h1>
-<nav><a href="?view=karthik">Karthik: full detail</a><a href="?view=family">Family view</a><a href="?view=anand">Mr Anand: summary</a></nav>
-<p id="updated">Loading…</p>
-<main id="app"></main>
+<div class="shell">
+<aside>
+  <div class="brand"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 38 22 4l16 34-10-9H16z" fill="#e9d9a6"/><path d="M22 4v25l16 9z" fill="#c8a24a"/></svg><div><b>ANCHORLINE<br>CAPITAL</b></div></div>
+  <div class="cmd">INVESTMENT COMMAND CENTRE</div>
+  <nav id="nav"></nav>
+  <div class="views" id="views"></div>
+  <div class="quote">“Intelligence.<br>&nbsp;&nbsp;Discipline.<br>Compound Growth.”</div>
+</aside>
+<div class="main">
+  <div class="top"><div class="tag">Autonomous investment intelligence for the 14 families</div>
+    <div class="pills"><span class="pill">Paper trading · simulated $100,000</span><span class="dateb">📅 14 – 18 Dec 2026</span><span class="who"><span class="av" id="av">K</span><span id="who">Karthik</span></span></div></div>
+  <div id="app"></div>
+  <footer>Pretend money in a paper-trading account. Nothing here is investment advice.</footer>
+</div>
+</div>
 <script>
-const q = new URLSearchParams(location.search), view = q.get('view') || 'karthik', FAMILIES = 14, start = 100000;
-const app = document.getElementById('app');
+const q = new URLSearchParams(location.search), view = q.get('view') || 'karthik', FAMILIES = 14, START = 100000;
+const REPO = 'https://raw.githubusercontent.com/vyombhatnagar-lgtm/anchorline-pilot/main/web/';
+const NS = 'http://www.w3.org/2000/svg', app = document.getElementById('app');
+const C = {grid: '#E7E5DF', text: '#718096', blue: '#17263C', spy: '#B99A62', up: '#45866B', down: '#B85C58'};
 // Text is only ever set as text, never parsed as HTML: headlines come from outside.
 function el(tag, kids, attrs) {
   const n = document.createElement(tag);
@@ -31,80 +103,263 @@ function el(tag, kids, attrs) {
   for (const c of [].concat(kids ?? [])) n.append(c);
   return n;
 }
-const money = v => (v < 0 ? '-$' : '$') + Math.abs(v).toLocaleString('en-US', {maximumFractionDigits: 2});
-const pct = v => (v >= 0 ? '+' : '') + (v * 100).toFixed(2) + '%';
+function sv(tag, attrs, kids) {
+  const n = document.createElementNS(NS, tag);
+  for (const k in attrs || {}) n.setAttribute(k, attrs[k]);
+  for (const c of [].concat(kids ?? [])) n.append(c);
+  return n;
+}
+const money = v => (v < 0 ? '-$' : '$') + Math.abs(v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const pct = (v, d = 2) => (v >= 0 ? '+' : '') + (v * 100).toFixed(d) + '%';
 const tone = v => v > 0 ? 'up' : v < 0 ? 'down' : '';
 const link = (url, text) => /^https?:\/\//.test(url) ? el('a', text, {href: url, target: '_blank', rel: 'noopener'}) : text;
-const card = (label, value, cls) => el('div', [label, el('b', value, {class: cls || ''})], {class: 'card'});
-const section = (title, heads, rows) => app.append(el('h2', title), rows.length
+const NY = {timeZone: 'America/New_York'};
+const fmtT = ms => new Date(ms).toLocaleString('en-US', {...NY, month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'});
+const fmtD = ms => new Date(ms).toLocaleDateString('en-US', {...NY, month: 'short', day: 'numeric'});
+const ago = ms => { const m = Math.max(0, Math.round((Date.now() - ms) / 60000)); return m < 1 ? 'just now' : m < 60 ? m + 'm ago' : m < 1440 ? Math.round(m / 60) + 'h ago' : Math.round(m / 1440) + 'd ago'; };
+const card = (title, note, kids, cls, more) => el('section', [el('h2', [title, more || '']), el('p', note || '', {class: 'note'}), ...[].concat(kids)], {class: 'card ' + (cls || '')});
+const table = (heads, rows) => rows.length
   ? el('div', el('table', [el('tr', heads.map(h => el('th', h))), ...rows.map(r => el('tr', r.map(c => el('td', c))))]), {class: 'scroll'})
-  : el('p', 'Nothing yet.'));
-function chart(points, start) {
-  if (points.length < 2) return el('p', 'The progress chart appears after the second trading day.');
-  const ys = points.map(p => p[1]), lo = Math.min(...ys, start), hi = Math.max(...ys, start), span = hi - lo || 1;
-  const y = v => 130 - (v - lo) / span * 120, x = i => i / (points.length - 1) * 1000;
-  const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 1000 140'); svg.setAttribute('preserveAspectRatio', 'none');
-  svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', points.map(p => p[0] + ' ' + money(p[1])).join(', '));
-  for (const [pts, dash] of [[points.map((p, i) => x(i) + ',' + y(p[1])).join(' '), ''], [`0,${y(start)} 1000,${y(start)}`, '6 6']]) {
-    const l = document.createElementNS(ns, 'polyline');
-    l.setAttribute('points', pts); l.setAttribute('fill', 'none'); l.setAttribute('stroke', 'currentColor');
-    l.setAttribute('stroke-dasharray', dash); l.setAttribute('vector-effect', 'non-scaling-stroke'); svg.append(l);
+  : el('p', 'Nothing yet.', {class: 'empty'});
+const bizAdd = (d, n) => { const x = new Date(d + 'T12:00:00Z'); while (n > 0) { x.setUTCDate(x.getUTCDate() + 1); if (x.getUTCDay() % 6) n--; } return x.toISOString().slice(0, 10); };
+
+// Line chart with axes, grid and a hover read-out. series: [{name, color, points: [[ms, value]]}]
+function lineChart(series, {fmt, base = null, h = 270, W = 900}) {
+  const all = series.flatMap(s => s.points), pad = {l: 62, r: 14, t: 12, b: 28};
+  if (all.length < 2) return el('p', 'This chart fills in once the market opens and the system has taken a few readings.', {class: 'empty'});
+  const xs = all.map(p => p[0]), ys = all.map(p => p[1]).concat(base === null ? [] : [base]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs);
+  let lo = Math.min(...ys), hi = Math.max(...ys); if (hi === lo) { hi += 1; lo -= 1; }
+  const gap = (hi - lo) * .12; lo -= gap; hi += gap;
+  const X = t => pad.l + (t - x0) / ((x1 - x0) || 1) * (W - pad.l - pad.r), Y = v => pad.t + (hi - v) / (hi - lo) * (h - pad.t - pad.b);
+  const svg = sv('svg', {viewBox: `0 0 ${W} ${h}`, class: 'chart', role: 'img', 'aria-label': series.map(s => s.name).join(' versus ')});
+  const defs = sv('defs'); svg.append(defs);
+  for (let i = 0; i <= 4; i++) {
+    const v = lo + (hi - lo) * i / 4, y = Y(v), t = x0 + (x1 - x0) * i / 4;
+    svg.append(sv('line', {x1: pad.l, x2: W - pad.r, y1: y, y2: y, stroke: C.grid}), sv('text', {x: pad.l - 8, y: y + 4, 'text-anchor': 'end', fill: C.text, 'font-size': 11}, fmt(v)),
+      sv('text', {x: X(t), y: h - 8, 'text-anchor': i === 0 ? 'start' : i === 4 ? 'end' : 'middle', fill: C.text, 'font-size': 11}, fmtT(t)));
   }
+  if (base !== null) svg.append(sv('line', {x1: pad.l, x2: W - pad.r, y1: Y(base), y2: Y(base), stroke: '#9aa3b6', 'stroke-dasharray': '5 5'}));
+  series.forEach((s, i) => {
+    const d = s.points.map((p, j) => (j ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join('');
+    if (i === 0) {
+      defs.append(sv('linearGradient', {id: 'g0', x1: 0, y1: 0, x2: 0, y2: 1}, [sv('stop', {offset: '0%', 'stop-color': s.color, 'stop-opacity': .28}), sv('stop', {offset: '100%', 'stop-color': s.color, 'stop-opacity': 0})]));
+      svg.append(sv('path', {d: d + `L${X(s.points.at(-1)[0])} ${Y(lo)}L${X(s.points[0][0])} ${Y(lo)}Z`, fill: 'url(#g0)'}));
+    }
+    svg.append(sv('path', {d, fill: 'none', stroke: s.color, 'stroke-width': 2.4, 'stroke-linejoin': 'round'}));
+    const e = s.points.at(-1); svg.append(sv('circle', {cx: X(e[0]), cy: Y(e[1]), r: 4.5, fill: s.color, stroke: '#fff', 'stroke-width': 2}));
+  });
+  const guide = sv('line', {y1: pad.t, y2: h - pad.b, stroke: '#9aa3b6', 'stroke-dasharray': '3 3', visibility: 'hidden'}); svg.append(guide);
+  const tip = el('div', '', {class: 'tip'}), box = el('div', [svg, tip], {class: 'chartbox'});
+  const nearest = (pts, t) => { let b = pts[0]; for (const p of pts) if (Math.abs(p[0] - t) < Math.abs(b[0] - t)) b = p; return b; };
+  svg.addEventListener('mousemove', e => {
+    const r = svg.getBoundingClientRect(), t = x0 + ((e.clientX - r.left) / r.width * W - pad.l) / (W - pad.l - pad.r) * (x1 - x0), best = nearest(series[0].points, t);
+    guide.setAttribute('x1', X(best[0])); guide.setAttribute('x2', X(best[0])); guide.setAttribute('visibility', 'visible');
+    tip.replaceChildren(fmtT(best[0]), ...series.map(s => el('div', [el('span', '● ', {style: 'color:' + s.color}), s.name + ': ' + fmt(nearest(s.points, best[0])[1])])));
+    tip.style.display = 'block'; tip.style.left = (X(best[0]) / W * 100) + '%'; tip.style.top = '24px';
+  });
+  svg.addEventListener('mouseleave', () => { tip.style.display = 'none'; guide.setAttribute('visibility', 'hidden'); });
+  return box;
+}
+const legend = s => el('div', s.map(x => el('span', [el('i', '', {style: 'background:' + x.color}), x.name])), {class: 'legend'});
+function donut(frac) {
+  const r = 52, c = 2 * Math.PI * r;
+  return sv('svg', {viewBox: '0 0 130 130', width: 140, height: 140, role: 'img', 'aria-label': (frac * 100).toFixed(1) + '% deployed'}, [
+    sv('circle', {cx: 65, cy: 65, r, fill: 'none', stroke: '#e3dfd3', 'stroke-width': 14}),
+    sv('circle', {cx: 65, cy: 65, r, fill: 'none', stroke: '#18934f', 'stroke-width': 14, 'stroke-dasharray': `${c * Math.min(frac, 1)} ${c}`, transform: 'rotate(-90 65 65)', 'stroke-linecap': 'round'}),
+    sv('text', {x: 65, y: 66, 'text-anchor': 'middle', 'font-size': 20, 'font-family': 'Georgia', 'font-weight': 600, fill: '#14213d'}, (frac * 100).toFixed(1) + '%'),
+    sv('text', {x: 65, y: 84, 'text-anchor': 'middle', 'font-size': 11, fill: C.text}, 'Deployed')]);
+}
+function spark(points, entry, stop, target) {
+  const W = 320, h = 110, ys = points.map(p => p[1]).concat([entry, stop, target]), lo = Math.min(...ys), hi = Math.max(...ys), span = hi - lo || 1;
+  const x0 = points[0][0], x1 = points.at(-1)[0], X = t => 4 + (t - x0) / ((x1 - x0) || 1) * (W - 8), Y = v => 6 + (hi - v) / span * (h - 12);
+  const svg = sv('svg', {viewBox: `0 0 ${W} ${h}`, class: 'chart', role: 'img', 'aria-label': 'Price since purchase'});
+  for (const [v, c, dash] of [[target, C.up, '4 4'], [entry, '#9aa3b6', '2 4'], [stop, C.down, '4 4']]) svg.append(sv('line', {x1: 0, x2: W, y1: Y(v), y2: Y(v), stroke: c, 'stroke-dasharray': dash}));
+  svg.append(sv('path', {d: points.map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join(''), fill: 'none', stroke: C.blue, 'stroke-width': 2.2}));
   return svg;
 }
+
+// ---------- data model ----------
+function model(s, audit) {
+  const cfg = s.config || {}, trades = s.trades.filter(t => t.status !== 'cancelled'), closed = trades.filter(t => t.status === 'closed'), open = trades.filter(t => t.status === 'open');
+  const series = (s.series || []).map(p => ({t: Date.parse(p.t), equity: p.equity, spy: p.spy}));
+  const daily = Object.entries(s.equity || {}).sort(), prices = s.prices || {};
+  const value = series.length ? series.at(-1).equity : daily.length ? daily.at(-1)[1] : START;
+  const last = sym => (prices[sym] || []).at(-1)?.[1];
+  const deployed = open.reduce((a, t) => a + t.qty * (last(t.symbol) || t.entry_price || 0), 0);
+  const spyBase = series.length ? series[0].spy : 0, mkt = series.length > 1 && spyBase ? series.at(-1).spy / spyBase - 1 : null;
+  const hold = closed.length ? closed.reduce((a, t) => a + (Date.parse(t.exit_date) - Date.parse(t.entry_date)) / 864e5, 0) / closed.length : null;
+  const sinceDay = new Date().toLocaleDateString('en-CA', NY), errs = (s.errors || []).filter(e => e.date >= sinceDay);
+  const bad = re => errs.some(e => re.test(e.where));
+  const health = [['Data ingestion', bad(/fed|news|sec|feed/)], ['AI research engine', bad(/model|llm|ai/)], ['Risk engine', bad(/orphan|risk/)],
+    ['Alpaca (paper)', bad(/reconcile|buying|alpaca|order/)], ['Email service', bad(/email|report/)]];
+  return {s, cfg, trades, closed, open, series, daily, prices, value, last, deployed, mkt, hold, health, errs, audit, spyBase,
+    overCap: open.some(t => t.qty * (last(t.symbol) || t.entry_price || 0) / value > (cfg.max_stock_pct || .1) + 1e-9)};
+}
+
+// ---------- reusable cards ----------
+function statCards(m, share) {
+  const ret = m.value / START - 1, cash = m.value - m.deployed;
+  const one = (ic, label, val, sub, cls) => el('div', [el('div', ic, {class: 'ic'}), el('div', [el('small', label), el('b', val, {class: cls || ''}), el('span', sub, {class: cls || ''})])], {class: 'stat'});
+  return el('div', [
+    one('◈', view === 'family' ? 'Your share now' : 'Portfolio Value', money(m.value * share), (ret >= 0 ? '▲ ' : '▼ ') + pct(ret), tone(ret)),
+    one('▮', 'Total P&L', money((m.value - START) * share), 'realised ' + money(m.closed.reduce((a, t) => a + t.pnl, 0) * share), tone(ret)),
+    one('▣', 'Available Cash', money(cash * share), ((cash / m.value) * 100).toFixed(1) + '% of portfolio'),
+    one('◇', 'Deployed Capital', money(m.deployed * share), '(' + ((m.deployed / m.value) * 100).toFixed(1) + '%)')
+  ], {class: 'stats'});
+}
+function perfCard(m, share, cls) {
+  let range = '5D'; const holder = el('div'), seg = el('div', ['1D', '5D', 'All'].map(r => el('button', r, {type: 'button'})), {class: 'seg'});
+  const draw = () => {
+    for (const b of seg.children) b.classList.toggle('on', b.textContent === range);
+    let ser = m.series;
+    if (range === '1D' && ser.length) { const d = new Date(ser.at(-1).t).toLocaleDateString('en-CA', NY); ser = ser.filter(p => new Date(p.t).toLocaleDateString('en-CA', NY) === d); }
+    const base = ser.length ? ser[0] : null;
+    const lines = [{name: view === 'family' ? 'Your share' : 'Anchorline portfolio', color: C.blue, points: ser.map(p => [p.t, (p.equity / START - 1) * 100])},
+      {name: 'US market (SPY)', color: C.spy, points: ser.map(p => [p.t, base && base.spy ? (p.spy / base.spy - 1) * 100 : 0])}];
+    holder.replaceChildren(ser.length > 1 ? legend(lines) : '', ser.length > 1 ? lineChart(lines, {fmt: v => (v >= 0 ? '+' : '') + v.toFixed(2) + '%', base: 0})
+      : m.daily.length > 1 ? lineChart([{name: 'Portfolio', color: C.blue, points: m.daily.map(([d, v]) => [Date.parse(d + 'T21:00:00Z'), (v / START - 1) * 100])}], {fmt: v => v.toFixed(2) + '%', base: 0})
+      : el('p', 'The chart starts when the market opens and the first readings arrive.', {class: 'empty'}));
+  };
+  seg.addEventListener('click', e => { if (e.target.tagName === 'BUTTON') { range = e.target.textContent; draw(); } });
+  draw();
+  return card('Portfolio Performance', 'Blue is our portfolio, gold is the whole US stock market. Both start at zero, so a blue line above gold means picking stocks from news beat the market.', holder, cls, seg);
+}
+function glanceCard(m) {
+  const f = m.deployed / m.value, fact = (k, v, cls) => el('div', [k, el('b', v, {class: cls || ''})]);
+  return card('Portfolio at a Glance', '', el('div', [donut(f), el('div', [fact('Open positions', String(m.open.length)), fact('Completed trades', String(m.closed.length)),
+    fact('Avg. holding period', m.hold === null ? '-' : m.hold.toFixed(1) + ' days'), fact('Risk status', m.overCap ? '✕ Over a limit' : '✓ Within limits', m.overCap ? 'down' : 'up'),
+    fact('Cash', ((1 - f) * 100).toFixed(1) + '%')], {class: 'facts'})], {class: 'glance'}), 'c4');
+}
+function positionsCard(m, share, cls) {
+  const rows = m.open.map(t => {
+    const px = m.last(t.symbol), mv = px && t.entry_price ? px / t.entry_price - 1 : null;
+    return [t.symbol, String(+(t.qty * share).toFixed(2)), t.entry_price ? money(t.entry_price) : 'pending', px ? money(px) : '-', mv === null ? '-' : el('span', pct(mv), {class: tone(mv)}),
+      px ? ((t.qty * px / m.value) * 100).toFixed(1) + '%' : '-', bizAdd(t.entry_date, Math.max((m.cfg.exit_day || 2) - 1, 0)).slice(5)];
+  });
+  return card(`Open Positions (${m.open.length})`, 'Each one is sold on its stop, target or exit day, whichever comes first.', table(['Ticker', 'Qty', 'Entry', 'Current', 'P&L', 'Allocation', 'Exit by'], rows), cls);
+}
+function activityCard(m, share, cls) {
+  const ev = [];
+  for (const l of m.audit || []) {
+    const d = l.data || {}, t = Date.parse(l.ts);
+    if (l.kind === 'fill') ev.push({t, side: 'BUY', sym: d.symbol, txt: `${+(d.qty * share).toFixed(2)} @ ${money(d.price)}`});
+    if (l.kind === 'closed') ev.push({t, side: 'SELL', sym: d.symbol, txt: `${money(d.pnl * share)} (${d.reason})`});
+  }
+  if (!ev.length) for (const t of m.trades) { ev.push({t: Date.parse(t.entry_date), side: 'BUY', sym: t.symbol, txt: t.entry_price ? `${+(t.qty * share).toFixed(2)} @ ${money(t.entry_price)}` : 'ordered'}); if (t.status === 'closed') ev.push({t: Date.parse(t.exit_date), side: 'SELL', sym: t.symbol, txt: money(t.pnl * share)}); }
+  ev.sort((a, b) => b.t - a.t);
+  return card('Recent Activity', 'Every buy and sell, newest first.', ev.length ? el('ul', ev.slice(0, 7).map(e => el('li', [el('span', e.side, {class: 'chip ' + (e.side === 'BUY' ? 'buy' : 'sell')}), el('span', [el('b', e.sym + ' '), e.txt]), el('span', ago(e.t), {class: 'ago'})])), {class: 'feed'})
+    : el('p', 'The first trade appears here after the US market opens.', {class: 'empty'}), cls);
+}
+function intelCard(m, cls) {
+  const items = [...m.trades.map(t => ({d: t.entry_date, sym: t.symbol, h: t.headline, u: t.url, tag: 'Bought', c: 'buy'})),
+    ...(m.s.skips || []).map(k => ({d: k.date, sym: k.symbol || '', h: k.headline, u: k.url, tag: 'Passed', c: 'neu'}))].sort((a, b) => (b.d || '').localeCompare(a.d || '')).slice(0, 4);
+  return card('AI Intelligence', 'News the system judged recently and what it did about it.', items.length ? el('ul', items.map(i => el('li', [el('div', [link(i.u, (i.sym ? i.sym + ': ' : '') + i.h), el('small', i.d)]), el('span', i.tag, {class: 'chip ' + i.c})])), {class: 'news'}) : el('p', 'Waiting for the first news cycle.', {class: 'empty'}), cls);
+}
+function healthCard(m, cls) {
+  return card('System Health', '', el('ul', m.health.map(([n, bad]) => el('li', [n, el('span', bad ? 'Check' : n.startsWith('Alpaca') ? 'Connected' : 'Healthy', {class: bad ? 'warn' : 'ok'})])), {class: 'health'}), cls);
+}
+function pipelineCard(m) {
+  const reviewed = Object.values(m.s.reviewed || {}).reduce((a, b) => a + b, 0);
+  const steps = [['News & Filings', 'Benzinga, SEC 8-Ks and the Fed feed are scanned.', reviewed + ' read'], ['AI Research', 'A model judges each item: real event, which stock, how strong.', 'proposes'],
+    ['Risk Check', 'Code vetoes: price, 10% cap, cash, daily limit.', (m.s.skips || []).length + ' turned down'], ['Execute', 'Bracket order with stop and target held at the broker.', m.trades.length + ' placed'],
+    ['Monitor', 'Sold on stop, target or the exit day. Never held longer.', m.closed.length + ' closed'], ['Learn', 'Each source is scored against the market.', Object.keys(m.s.trust || {}).length + ' sources'], ['Report', 'One email each evening to the investment head.', (m.s.reports || []).length + ' sent']];
+  return card('Autonomous Trading Pipeline: From News to Trade', 'Repeats every 10 minutes, with no human in the loop.', el('div', steps.map(([t, d, n]) => el('div', [el('b', t), el('p', d), el('em', n)], {class: 'stepb'})), {class: 'pipe'}), 'c12');
+}
+
+// ---------- pages ----------
+const withTitle = (t, d, kids) => [el('h2', t, {style: "font:400 22px 'DM Serif Display',Georgia,serif;margin:6px 0 2px"}), el('p', d, {class: 'note'}), ...kids];
+const PAGES = {
+  overview: (m, sh) => {
+    const g = el('div', [el('div', [statCards(m, sh)], {class: 'card c9'}), intelCard(m, 'c3'), perfCard(m, sh, 'c5'), glanceCard(m), healthCard(m, 'c3'),
+      positionsCard(m, sh, 'c5'), activityCard(m, sh, 'c4'), pipelineCard(m)], {class: 'grid'});
+    g.children[0].style.gridColumn = 'span 9'; g.children[2].style.gridColumn = 'span 5'; g.children[3].style.gridColumn = 'span 4'; g.children[4].style.gridColumn = 'span 3';
+    g.children[5].style.gridColumn = 'span 5'; g.children[6].style.gridColumn = 'span 4';
+    return g;
+  },
+  portfolio: m => {
+    const held = m.open.filter(t => (m.prices[t.symbol] || []).length > 1 && t.entry_price).map(t => {
+      const all = m.prices[t.symbol].map(p => [Date.parse(p[0]), p[1]]), since = all.filter(p => p[0] >= Date.parse(t.entry_date + 'T13:00:00Z'));
+      return {t, pts: since.length > 1 ? since : all.slice(-30)};
+    });
+    const cap = m.cfg.max_stock_pct || .1, parts = m.open.map(t => ({n: t.symbol, v: t.qty * (m.last(t.symbol) || t.entry_price || 0) / m.value})).filter(p => p.v > 0);
+    const real = m.closed.reduce((a, t) => a + t.pnl, 0), unreal = m.open.reduce((a, t) => a + (m.last(t.symbol) && t.entry_price ? (m.last(t.symbol) - t.entry_price) * t.qty : 0), 0);
+    return el('div', [el('div', [statCards(m, 1)], {class: 'card c12'}), perfCard(m, 1, 'c8'), glanceCard(m), positionsCard(m, 1, 'c12'),
+      card('How each holding is moving', 'Dark line is the live price. Green dashes: profit target. Red dashes: stop-loss. Grey: what we paid.',
+      held.length ? el('div', held.map(({t, pts}) => { const mv = pts.at(-1)[1] / t.entry_price - 1; return el('div', [el('header', [el('b', t.symbol), el('span', pct(mv), {class: tone(mv)})]),
+        spark(pts, t.entry_price, t.entry_price * (1 - m.cfg.stop_pct), t.entry_price * (1 + m.cfg.target_pct)), el('small', `bought ${t.entry_date} at ${money(t.entry_price)}`)], {class: 'pos'}); }), {class: 'grid2'})
+        : el('p', m.open.length ? 'Price history arrives within a few minutes.' : 'No open positions right now.', {class: 'empty'}), 'c12'),
+      card('Exposure and concentration', `Each stock is capped at ${(cap * 100).toFixed(0)}% of the portfolio. Bars use a 15% scale.`, parts.length ? el('div', parts.map(p => el('div', [el('span', p.n), el('div', el('div', '', {class: 'fill', style: `left:0;width:${Math.min(p.v / .15 * 100, 100)}%;background:${p.v > cap ? C.down : C.blue}`}), {class: 'track'}), el('span', pct(p.v, 1))], {class: 'row'})), {class: 'bars'}) : el('p', 'No open positions.', {class: 'empty'}), 'c6'),
+      card('Realised and unrealised', 'Realised comes from closed trades. Unrealised uses the latest recorded price of open positions.', table(['', 'Amount'], [['Realised', el('span', money(real), {class: tone(real)})], ['Unrealised', el('span', money(unreal), {class: tone(unreal)})]]), 'c6')], {class: 'grid'});
+  },
+  intelligence: m => {
+    const bought = m.trades.map(t => ({d: t.entry_date, t}));
+    const trust = Object.entries(m.s.trust || {}).sort((a, b) => b[1] - a[1]);
+    const mx = Math.max(1, ...m.closed.map(t => Math.abs(t.pnl)));
+    return el('div', [
+      card('Research briefings: what the system acted on', 'Each row is a news item the model judged worth a buy. The stated reason is the model\'s own; the link is the source. Bull and bear cases are not recorded by the current model, so none are shown.', bought.length ? el('div', [...m.trades].reverse().map(t => el('details', [el('summary', [el('b', t.symbol + ' '), t.headline, ' ', el('span', t.status === 'closed' ? 'Closed' : 'Open', {class: 'chip neu'})]),
+        table(['Item', 'Detail'], [['Source', link(t.url, t.source)], ['Published', t.published || '-'], ['AI interpretation', t.reason], ['Model confidence', String(t.confidence)], ['Source trust at the time', String(t.trust)],
+          ['System decision', `Bought ${t.qty} shares on ${t.entry_date}` + (t.entry_price ? ' at ' + money(t.entry_price) : '')],
+          ['Outcome', t.status === 'closed' ? `${money(t.pnl)} (${t.exit_reason}, ${t.exit_date})` : 'Still held']])], {style: 'border-bottom:1px solid var(--line);padding:8px 0'})), {}) : el('p', 'No research has led to a trade yet.', {class: 'empty'}), 'c12'),
+      card('Considered and passed', 'News the rules or the model turned down, and why.', table(['Date', 'Stock', 'News', 'Why not'], (m.s.skips || []).slice(-25).reverse().map(k => [k.date, k.symbol || '', link(k.url, k.headline), k.why])), 'c8'),
+      card('Source intelligence', 'Trust moves up to 0.05 after each closed trade, by return minus the market, within 0.2 to 1.0.', trust.length ? el('div', trust.map(([k, v]) => el('div', [el('span', k), el('div', el('div', '', {class: 'fill', style: `left:0;width:${v * 100}%;background:${C.blue}`}), {class: 'track'}), el('span', v.toFixed(3))], {class: 'row'})), {class: 'bars'}) : el('p', 'No source scored yet.', {class: 'empty'}), 'c4'),
+      card('Learning: against the market', 'Excess return is the stock\'s return minus the market\'s. It is what moves source trust.', m.closed.length ? table(['Stock', 'P&L', 'Excess', 'Trust before to after'], m.closed.map(t => [t.symbol, el('span', money(t.pnl), {class: tone(t.pnl)}), el('span', pct(t.excess || 0), {class: tone(t.excess)}), `${t.trust} to ${t.trust_after ?? '-'}`])) : el('p', 'Nothing has closed yet.', {class: 'empty'}), 'c12')], {class: 'grid'});
+  },
+  activity: m => {
+    const kinds = ['all', ...new Set((m.audit || []).map(l => l.kind))]; let f = 'all';
+    const sel = el('select', kinds.map(k => el('option', k, {value: k})), {'aria-label': 'Filter events'}), holder = el('div');
+    const draw = () => holder.replaceChildren(table(['Time (NY)', 'Event', 'Entity', 'Details'], [...(m.audit || [])].filter(l => f === 'all' || l.kind === f).reverse().slice(0, 100).map(l => [fmtT(Date.parse(l.ts)), l.kind, String(l.entity).slice(0, 14), JSON.stringify(l.data).slice(0, 110)])));
+    sel.onchange = () => { f = sel.value; draw(); }; draw();
+    return el('div', [card('Trades', 'Every position with its reason and news link. Paper-trading money, not real capital.', table(['Bought', 'Stock', 'Shares', 'Why', 'News', 'Status', 'Result'],
+      [...m.trades].reverse().map(t => [t.entry_date, t.symbol, String(t.qty), t.reason, link(t.url, t.headline), t.filled ? 'Filled' : 'Ordered', t.status === 'closed' ? el('span', `${money(t.pnl)} (${t.exit_reason}, ${t.exit_date})`, {class: tone(t.pnl)}) : 'Still held'])), 'c12'),
+      card('Audit trail', 'Append-only. Each line carries a hash of the line before it, so any edit breaks every later line.', [sel, holder], 'c12')], {class: 'grid'});
+  },
+  administration: m => {
+    const costs = Object.entries(m.s.costs || {}).sort().reverse();
+    return el('div', [card('Risk controls and policy', 'Hard limits enforced in code. The model cannot override them. Only verified mail from the investment head can change them.', table(['Setting', 'Value'], Object.entries(m.cfg).map(([k, v]) => [k, JSON.stringify(v)])), 'c6'),
+      card('Where we stand against the limits', '', el('div', [el('p', `Biggest single stock: ${m.open.length ? (Math.max(...m.open.map(t => t.qty * (m.last(t.symbol) || t.entry_price || 0) / m.value)) * 100).toFixed(1) + '%' : 'none held'} (limit ${((m.cfg.max_stock_pct || .1) * 100).toFixed(0)}%).`),
+        el('p', `Cash: ${(((m.value - m.deployed) / m.value) * 100).toFixed(1)}% (floor ${((m.cfg.min_cash_pct || .01) * 100).toFixed(0)}%).`), el('p', `Open positions: ${m.open.length} (limit ${m.cfg.max_open}).`)]), 'c6'),
+      healthCard(m, 'c4'), card('Running AI cost per day', 'Model calls in US dollars. Hosting is on free tiers.', table(['Date', 'Cost', 'News read'], costs.map(([d, c]) => [d, '$' + c.toFixed(4), String((m.s.reviewed || {})[d] || 0)])), 'c8'),
+      card('Emails and condition changes', 'Mail is accepted only from the investment head and only if Google\'s sender checks pass. Vague mail can only make the system safer.', table(['Date', 'From', 'Subject', 'What happened'], [...(m.s.changes || [])].reverse().map(c => [c.date, c.from, c.subject, c.result + (c.applied ? ' ' + JSON.stringify(c.applied) : '')])), 'c12'),
+      m.s.last_report ? card('Latest evening report (' + m.s.last_report.date + ')', '', el('pre', m.s.last_report.text), 'c12') : '',
+      card('Problems', 'Anything that went wrong, shown for transparency.', table(['Date', 'Where', 'Error'], [...(m.s.errors || [])].reverse().map(e => [e.date, e.where, e.error])), 'c12')], {class: 'grid'});
+  }
+};
+const NAV = [['overview', '⌂', 'Overview'], ['portfolio', '▤', 'Portfolio'], ['intelligence', '✦', 'Intelligence'], ['activity', '⇄', 'Activity'], ['administration', '⚙', 'Administration']];
+
+let current = null, audit = [];
 function render(s) {
-  const equity = Object.entries(s.equity).sort(), value = equity.length ? equity.at(-1)[1] : start;
-  const trades = s.trades.filter(t => t.status !== 'cancelled'), closed = trades.filter(t => t.status === 'closed');
-  const share = view === 'family' ? 1 / FAMILIES : 1;
-  document.getElementById('updated').textContent = 'Paper money only. Last updated ' + new Date(s.updated).toLocaleString();
-  for (const a of document.querySelectorAll('nav a')) if (a.search === '?view=' + view) a.setAttribute('aria-current', 'page');
-
-  if (view === 'family') {
-    const n = Math.min(Math.max(+q.get('f') || 1, 1), FAMILIES);
-    const pick = el('select', Array.from({length: FAMILIES}, (_, i) => el('option', 'Family ' + (i + 1), {value: i + 1})), {'aria-label': 'Choose family'});
-    pick.value = n; pick.onchange = () => location.search = '?view=family&f=' + pick.value;
-    app.append(pick, el('p', 'Assumption: each of the 14 families holds an equal one-fourteenth share.'));
+  const m = model(s, audit), share = view === 'family' ? 1 / FAMILIES : 1;
+  const fam = Math.min(Math.max(+q.get('f') || 1, 1), FAMILIES), name = view === 'family' ? 'Family ' + fam : view === 'anand' ? 'Mr Anand' : 'Karthik';
+  document.getElementById('who').textContent = name; document.getElementById('av').textContent = name[0];
+  const page = view === 'karthik' && PAGES[location.hash.slice(1)] ? location.hash.slice(1) : 'overview';
+  document.getElementById('nav').replaceChildren(...(view === 'karthik' ? NAV : NAV.slice(0, 1)).map(([k, ic, t]) => el('a', [el('i', ic), t, k === 'administration' && (s.changes || []).length ? el('span', String(s.changes.length), {class: 'badge2'}) : ''], {href: '#' + k, class: k === page ? 'on' : ''})));
+  document.getElementById('views').replaceChildren(...[['karthik', 'Karthik: full detail', '?view=karthik'], ['family', 'Family view', '?view=family'], ['anand', 'Mr Anand: summary', '?view=anand']].map(([k, t, h]) => el('a', t, {href: h, class: k === view ? 'on' : ''})));
+  const hr = +new Date().toLocaleString('en-US', {timeZone: 'Asia/Kolkata', hour: 'numeric', hour12: false}) % 24, bad = m.health.filter(h => h[1]).length;
+  const top = el('div', [el('div', [el('h1', `Good ${hr < 12 ? 'morning' : hr < 17 ? 'afternoon' : 'evening'}, ${name}`), el('p', bad ? `${bad} system check${bad > 1 ? 's need' : ' needs'} attention.` : 'Your autonomous US equity trading system is running smoothly.')]),
+    el('div', [el('b', [el('span', '', {class: 'dot' + (bad ? ' bad' : '')}), bad ? 'System: Attention' : 'System: Operational']), el('small', 'Last run: ' + new Date(s.updated).toLocaleString('en-US', {timeZone: 'Asia/Kolkata', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}) + ' IST')], {class: 'sys'})], {class: 'hero'});
+  const body = [top];
+  if (view === 'family') body.push(el('div', [el('select', Array.from({length: FAMILIES}, (_, i) => el('option', 'Family ' + (i + 1), {value: i + 1})), {'aria-label': 'Choose family', id: 'fam'}), el('span', '  Each of the 14 families holds an equal one-fourteenth share.', {class: 'tag'})], {style: 'margin-bottom:14px'}));
+  if (view === 'karthik') body.push(page === 'overview' ? PAGES.overview(m, 1) : PAGES[page](m, 1));
+  else if (view === 'family') body.push(el('div', [el('div', [statCards(m, share)], {class: 'card c12'}), perfCard(m, share, 'c8'), glanceCard(m), positionsCard(m, share, 'c12'), activityCard(m, share, 'c12'),
+    card('About these numbers', '', el('p', 'This is simulated paper-trading money, not real capital. Each family holds an equal one-fourteenth share of the portfolio. Stocks are bought after a company news event and sold within three trading days.'), 'c12')], {class: 'grid'}));
+  else {
+    const best = [...m.closed].sort((a, b) => b.pnl - a.pnl), top = m.bad = m.health.filter(h => h[1]);
+    body.push(el('div', [el('div', [statCards(m, 1)], {class: 'card c12'}), perfCard(m, 1, 'c8'), glanceCard(m), activityCard(m, 1, 'c7'),
+      card('What requires attention', '', el('p', top.length ? top.map(h => h[0]).join(', ') + ' need a look.' : 'Nothing. All systems healthy and every position is within its limits.' + (m.overCap ? ' A position is above its size limit.' : '')), 'c5'),
+      card('In one paragraph', '', el('p', `${m.open.length} positions are open. ` + (m.closed.length ? `Best finished trade: ${best[0].symbol} ${money(best[0].pnl)}. Worst: ${best.at(-1).symbol} ${money(best.at(-1).pnl)}.` : 'No trade has closed yet. Positions are held for up to three trading days.')), 'c12')], {class: 'grid'}));
   }
-  app.append(el('div', [
-    card(view === 'family' ? 'Your share now' : 'Portfolio value', money(value * share)),
-    card('Gain or loss', money((value - start) * share), tone(value - start)),
-    card('Return', pct(value / start - 1), tone(value - start)),
-    card('Completed trades', `${closed.length} of 20`),
-    card('Winning trades', closed.length ? `${closed.filter(t => t.pnl > 0).length} of ${closed.length}` : '-')
-  ], {class: 'cards'}), chart(equity.map(([d, v]) => [d, v * share]), start * share));
-
-  if (view === 'anand') {
-    const best = [...closed].sort((a, b) => b.pnl - a.pnl);
-    const open = trades.filter(t => t.status === 'open');
-    app.append(el('p', `${open.length} positions are open. ` + (closed.length
-      ? `Best trade: ${best[0].symbol} ${money(best[0].pnl)}. Worst: ${best.at(-1).symbol} ${money(best.at(-1).pnl)}.`
-      : 'No trade has closed yet.')));
-    return;
-  }
-  section(view === 'family' ? 'Trades made for you' : 'Every trade',
-    ['Bought', 'Stock', view === 'family' ? 'Your share of shares' : 'Shares', 'Why', 'News', 'Result', ...(view === 'karthik' ? ['Source and trust'] : [])],
-    [...trades].reverse().map(t => [t.entry_date, t.symbol, +(t.qty * share).toFixed(2) + '', t.reason, link(t.url, t.headline),
-      t.status === 'closed' ? el('span', `${money(t.pnl * share)} (${t.exit_reason}, ${t.exit_date})`, {class: tone(t.pnl)}) : 'Still held',
-      ...(view === 'karthik' ? [`${t.source}: trust ${t.trust}, confidence ${t.confidence}, score ${t.score}` + (t.trust_after ? `, then ${t.trust_after}` : '')] : [])]));
-  if (view !== 'karthik') return;
-
-  section('Cost to run each day (model calls, USD; hosting is free tier)', ['Date', 'Cost', 'News items reviewed'],
-    Object.entries(s.costs).sort().reverse().map(([d, c]) => [d, '$' + c.toFixed(4), String(s.reviewed[d] || 0)]));
-  section('Source trust after closed trades', ['Source', 'Trust'], Object.entries(s.trust).map(([k, v]) => [k, v.toFixed(3)]));
-  section('Emails and condition changes', ['Date', 'From', 'Subject', 'What happened'],
-    [...s.changes].reverse().map(m => [m.date, m.from, m.subject, m.result + (m.applied ? ' ' + JSON.stringify(m.applied) : '')]));
-  section('Rules in force', ['Setting', 'Value'], Object.entries(s.config).map(([k, v]) => [k, JSON.stringify(v)]));
-  section('Recently rejected', ['Date', 'Stock', 'News', 'Why not'],
-    s.skips.slice(-40).reverse().map(k => [k.date, k.symbol || '', link(k.url, k.headline), k.why]));
-  if (s.last_report) section('Latest evening report (' + s.last_report.date + ')', ['Report'], [[s.last_report.text.replace(/\n/g, ' | ')]]);
-  section('Problems', ['Date', 'Where', 'Error'], [...s.errors].reverse().map(e => [e.date, e.where, e.error]));
+  app.replaceChildren(...body);
+  const f = document.getElementById('fam'); if (f) { f.value = fam; f.onchange = () => location.search = '?view=family&f=' + f.value; }
 }
 // Fresh state lives on GitHub (commits do not redeploy this site); the deployed copy is the fallback.
-const LIVE = 'https://raw.githubusercontent.com/vyombhatnagar-lgtm/anchorline-pilot/main/web/data.json';
-const get = url => fetch(url, {cache: 'no-store'}).then(r => { if (!r.ok) throw 0; return r.json(); });
-get(LIVE).catch(() => get('data.json')).then(render)
-  .catch(() => document.getElementById('updated').textContent = 'No data yet. The first scheduled run creates it.');
+const get = (url, json = true) => fetch(url, {cache: 'no-store'}).then(r => { if (!r.ok) throw 0; return json ? r.json() : r.text(); });
+const loadAll = () => Promise.all([get(REPO + 'data.json').catch(() => get('data.json')),
+  get(REPO + 'audit.jsonl', false).catch(() => get('audit.jsonl', false)).then(t => t.split('\n').filter(Boolean).map(l => JSON.parse(l))).catch(() => [])])
+  .then(([s, a]) => { audit = a; current = s; render(s); });
+loadAll().catch(() => app.replaceChildren(el('p', 'No data yet. The first scheduled run creates it.', {class: 'empty'})));
+addEventListener('hashchange', () => current && render(current));
+setInterval(() => loadAll().catch(() => {}), 120000);
 </script>
 </body>
 </html>
