@@ -71,7 +71,7 @@ def backends():
 
 def llm(state, system, user):
     """Ask the first backend that answers with usable JSON; fall through to the next on any failure."""
-    last = RuntimeError("no model key set (LLM_KEY or OPENROUTER_KEY)")
+    failed = []
     for key, url, model, price_in, price_out in backends():
         try:
             r = http(url, {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
@@ -80,8 +80,8 @@ def llm(state, system, user):
             state["costs"][day] = state["costs"].get(day, 0) + (u["prompt_tokens"] * price_in + u["completion_tokens"] * price_out) / 1e6
             return jload(r["choices"][0]["message"]["content"])
         except Exception as e:
-            last = e
-    raise last
+            failed.append(f"{model}: {str(e)[:120]}")
+    raise RuntimeError("no model answered: " + " | ".join(failed or ["no model key set (LLM_KEY or OPENROUTER_KEY)"]))
 
 
 def now():
