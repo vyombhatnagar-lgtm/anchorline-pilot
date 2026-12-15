@@ -278,7 +278,37 @@
   "sec-0001213900-26-129481-index.htm",
   "sec-0001437749-26-039779-index.htm",
   "sec-0001104659-26-137173-index.htm",
-  "sec-0001637459-26-000095-index.htm"
+  "sec-0001637459-26-000095-index.htm",
+  "bz-144681013",
+  "bz-144681012",
+  "bz-144679499",
+  "bz-144679498",
+  "bz-144679497",
+  "bz-144679496",
+  "bz-144677987",
+  "bz-144679493",
+  "bz-144677986",
+  "bz-144677985",
+  "bz-144677984",
+  "bz-144677983",
+  "bz-144677982",
+  "bz-144677981",
+  "bz-144677980",
+  "bz-144677979",
+  "bz-144677978",
+  "bz-144677977",
+  "bz-144677976",
+  "bz-144677975",
+  "bz-144677974",
+  "bz-144677973",
+  "bz-144677972",
+  "bz-144677971",
+  "bz-144677970",
+  "bz-144677969",
+  "bz-144677968",
+  "bz-144677967",
+  "bz-144677966",
+  "bz-144677965"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1957,13 +1987,216 @@
    "headline": "Kitron Announces Regional Restructuring and Management Appointments",
    "why": "analyst model: Regional restructuring and management appointments.",
    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421480/0/en/kitron-expands-group-management.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "YOU",
+   "headline": "YouGov Survey Reports German Public Sentiment for 2027",
+   "why": "analyst model: General macroeconomic survey about German sentiment rather than company-specific financial news.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/umfrage-zu-2027-duestere-prognose-fuer-deutschland-hellere-fuer-sich-1036841429"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "N91",
+   "headline": "Ninety One Investment Director Sahil Mahtani on Market Supply Trends",
+   "why": "analyst model: General market commentary by an investment director regarding equity market supply trends.",
+   "url": "https://www.moomoo.com/hans/news/post/1007577866/the-ai-funding-frenzy-disrupts-the-20-year-supply-demand"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SSPG",
+   "headline": "RBC Capital Markets issues neutral rating on SSP Group plc",
+   "why": "analyst model: RBC Capital Markets assigned a neutral rating to SSP Group plc, which lacks positive upside catalysts.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-rbc-capital-markets-gibt-neutrale-bewertung-ab-ce7850dfd88bf526"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VCT",
+   "headline": "JPMorgan Issues Neutral Rating for Victrex plc",
+   "why": "analyst model: JPMorgan issued a neutral assessment for Victrex plc.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/victrex-plc-jpmorgan-gibt-neutrale-einschaetzung-ce7850dfd88bf524"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TT",
+   "headline": "Goldman Sachs Adjusts Price Target on Trane Technologies",
+   "why": "analyst model: Goldman Sachs lowered its price target on Trane Technologies from $556 to $499, presenting a negative sentiment.",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-trane-technologies-to-499-from-556-ce7850dfdb88f525"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TPK",
+   "headline": "Panmure Liberum Adjusts Travis Perkins 2027 Earnings Forecast",
+   "why": "analyst model: Panmure Liberum reduced its earnings forecast for Travis Perkins by 18%.",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/asktraders-com.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RZLV",
+   "headline": "Rezolve AI Extends Monroe Capital Facility and Reports $42 Million in Annualized Cost Savings",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421520/0/en/rezolve-ai-extends-monroe-capital-facility-delivers-42-million-in-annualized-cost-savings-and-expects-no-further-capital-raise-to-fund-operations.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NSCL",
+   "headline": "Nscale Explored Reverse Merger with Ionic Digital",
+   "why": "analyst model: Nscale merely explored a potential reverse merger, which is speculative and unconfirmed.",
+   "url": "https://www.moomoo.com/news/post/1007556076/energy-down-as-oil-wallows-near-lows-energy-roundup"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "OPT",
+   "headline": "Berenberg Research Reaffirms Buy Rating for Optima Health PLC",
+   "why": "analyst model: Berenberg Research reiterated an existing buy recommendation, which is generally already priced in.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/optima-health-plc-berenberg-research-bekraeftigt-seine-kaufempfehlung-ce7850dfd888fe2d"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "JUP",
+   "headline": "Jupiter Fund Management plc: Director Shareholding Notification",
+   "why": "analyst model: Routine insider share purchase by the Chair of the Board.",
+   "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-shareholding/9927324"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AXIN",
+   "headline": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 Announce Form F-4 Submission and Business Combination Amendment",
+   "why": "analyst model: Submission of a draft Form F-4 and business combination amendment is a procedural step in a SPAC merger.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421393/0/en/terra-quantum-advances-3-5-billion-transaction-and-accelerates-commercialization-of-its-quantum-technology-portfolio.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IMCR",
+   "headline": "Immunocore Presents Phase 1/2 Clinical Data for Brenetafusp at ESMO Immuno-Oncology 2026",
+   "why": "analyst model: Presentation of early Phase 1/2 clinical data at a medical conference is standard scientific reporting rather than an immediate commercial catalyst.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421011/0/en/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a-02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentat.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "WVIA",
+   "headline": "Winvia Entertainment to Sell Romanian Online Business to GTB Global Business",
+   "why": "analyst model: Divestiture of a single online gaming operation is a standard portfolio adjustment.",
+   "url": "https://g3newswire.com/category/sports-betting/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RWS",
+   "headline": "RWS Holdings plc Announces Board Departure",
+   "why": "analyst model: Planned departure of a non-executive director far in advance.",
+   "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/directorate-change/9925249"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VCT",
+   "headline": "Victrex plc Announces Transaction in Own Shares",
+   "why": "analyst model: Routine share buyback transactions typically do not drive significant outperformance over a 1-2 day period.",
+   "url": "https://www.investegate.co.uk/announcement/rns/victrex-plc--vct/transaction-in-own-shares/9925174"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "HAS",
+   "headline": "Hays plc Director Shareholding Disclosure",
+   "why": "analyst model: Director share acquisition via a dividend reinvestment is a routine administrative filing.",
+   "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9926784"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VIC",
+   "headline": "Victorian Plumbing Group plc Announces Share Buyback Transaction",
+   "why": "analyst model: Standard ongoing share buyback execution.",
+   "url": "https://www.investegate.co.uk/announcement/rns/victorian-plumbing-group--vic/transaction-in-own-shares/9925215"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "JDW",
+   "headline": "J D Wetherspoon plc Announces Total Voting Rights",
+   "why": "analyst model: Routine disclosure of total voting rights.",
+   "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/total-voting-rights/9927074"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GVR",
+   "headline": "Glenveagh Properties plc Announces Weekly Share Buyback Transaction",
+   "why": "analyst model: Routine weekly share buyback update.",
+   "url": "https://direct.euronext.com/api/PublicAnnouncements/RISDocument/202612140200RNS_____UKDISCLO_20261214_0238H.xml.xmlc.xml.html?id=79a5178c-fcc5-49dd-86d2-3903e91a25dc"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GVR",
+   "headline": "Morgan Stanley Notifies Glenveagh Properties of Major Holdings Change",
+   "why": "analyst model: Standard major holdings notification regarding Morgan Stanley crossing a threshold.",
+   "url": "https://uk.advfn.com/stock-market/share-news/Glenveagh-Properties-plc-Holdings-in-Company/99897085"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MPE",
+   "headline": "M.P. Evans Group PLC Announces Share Purchase for Cancellation",
+   "why": "analyst model: Routine share purchase for cancellation.",
+   "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/transaction-in-own-shares/9925193"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TRB",
+   "headline": "Tribal Group plc Announces Change of Name to TRB Group plc",
+   "why": "analyst model: Corporate name change following asset sales.",
+   "url": "https://www.investegate.co.uk/announcement/rns/tribal-group--trb/change-of-name/9926897"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RKH",
+   "headline": "Rockhopper Exploration Announces Allotment of 1,500,000 New Ordinary Shares",
+   "why": "analyst model: Allotment of new ordinary shares following option exercises creates slight dilution without immediate positive earnings impact.",
+   "url": "https://www.investegate.co.uk/announcement/rns/rockhopper-exploration--rkh/exercise-of-options-total-voting-rights/9925210"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FGP",
+   "headline": "FirstGroup plc Announces Director/PDMR Shareholding",
+   "why": "analyst model: Routine minor share purchase by an executive through an incentive plan.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394487-firstgroup-plc-director-pdmr-shareholding-008.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CLIG",
+   "headline": "City of London Investment Group PLC Announces Employee Benefit Trust Share Purchase",
+   "why": "analyst model: Routine share purchase by an Employee Benefit Trust.",
+   "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/holding-s-in-company/9926383"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DEBS",
+   "headline": "Debenhams Group Launches AI-Powered Shopping Assistant",
+   "why": "analyst model: Launch of a customer-facing AI shopping feature is a minor operational update.",
+   "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SAG",
+   "headline": "AB Dynamics plc Responds to Science Group plc Shareholding",
+   "why": "analyst model: Corporate response to an external stakeholder's shareholding disclosure.",
+   "url": "https://www.investegate.co.uk/announcement/rns/ab-dynamics--abdp/statement-following-science-group-plc-announcement/9922792"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VSVS",
+   "headline": "Vesuvius plc: Holding(s) in Company Notification",
+   "why": "analyst model: Standard regulatory notification of major shareholdings.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70382674-vesuvius-plc-holding-s-in-company-008.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CKN",
+   "headline": "Clarksons Securities Serves as Financial Advisor in SEACOR Marine Take-Private Transaction",
+   "why": "analyst model: Disclosure of a financial advisory role in a transaction.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421197/0/en/seacor-marine-to-be-acquired-by-britoil-in-all-cash-transaction.html"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0481242
+  "2026-12-15": 0.0553465
  },
  "equity": {
-  "2026-12-15": 99943.68
+  "2026-12-15": 99868.2
  },
  "errors": [
   {
@@ -2021,7 +2254,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 176
+  "2026-12-15": 206
  },
  "config": {
   "position_pct": 0.045,
@@ -2043,7 +2276,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T17:32:20+00:00",
+ "updated": "2026-12-15T17:42:52+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -2104,6 +2337,11 @@
    "t": "2026-12-15T17:30+00:00",
    "equity": 99943.68,
    "spy": 693.21
+  },
+  {
+   "t": "2026-12-15T17:42+00:00",
+   "equity": 99868.2,
+   "spy": 692.44
   }
  ],
  "prices": {
@@ -2135,6 +2373,10 @@
    [
     "2026-12-15T17:30+00:00",
     168.53
+   ],
+   [
+    "2026-12-15T17:42+00:00",
+    168.25
    ]
   ],
   "IOT": [
@@ -2157,6 +2399,10 @@
    [
     "2026-12-15T17:30+00:00",
     41.92
+   ],
+   [
+    "2026-12-15T17:42+00:00",
+    41.695
    ]
   ],
   "KLAR": [
@@ -2167,6 +2413,10 @@
    [
     "2026-12-15T17:30+00:00",
     14.52
+   ],
+   [
+    "2026-12-15T17:42+00:00",
+    14.48
    ]
   ],
   "NBIS": [
@@ -2177,12 +2427,20 @@
    [
     "2026-12-15T17:30+00:00",
     86.085
+   ],
+   [
+    "2026-12-15T17:42+00:00",
+    85.77
    ]
   ],
   "MLTX": [
    [
     "2026-12-15T17:30+00:00",
     14.52
+   ],
+   [
+    "2026-12-15T17:42+00:00",
+    14.44
    ]
   ]
  }
