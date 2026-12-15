@@ -404,7 +404,37 @@
   "bz-144723409",
   "bz-144723408",
   "bz-144723407",
-  "bz-144723406"
+  "bz-144723406",
+  "bz-144821062",
+  "bz-144821061",
+  "bz-144821060",
+  "bz-144821059",
+  "bz-144821058",
+  "bz-144821057",
+  "bz-144821056",
+  "bz-144821055",
+  "bz-144821054",
+  "bz-144821053",
+  "bz-144821052",
+  "bz-144821051",
+  "bz-144821050",
+  "bz-144821049",
+  "bz-144821048",
+  "bz-144821047",
+  "bz-144821046",
+  "bz-144821045",
+  "bz-144821044",
+  "bz-144821043",
+  "bz-144821042",
+  "bz-144821041",
+  "bz-144821040",
+  "bz-144821039",
+  "bz-144819343",
+  "bz-144819342",
+  "bz-144819341",
+  "bz-144819340",
+  "bz-144819339",
+  "bz-144819338"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -894,216 +924,6 @@
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "FBNC",
-   "headline": "8-K - FIRST BANCORP /NC/ (0000811589) (Filer)",
-   "why": "analyst model: First Bancorp declared a regular cash dividend of $0.24 per share.",
-   "url": "https://www.sec.gov/Archives/edgar/data/811589/000081158926000167/0000811589-26-000167-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "GM",
-   "headline": "8-K - General Motors Co (0001467858) (Filer)",
-   "why": "analyst model: General Motors announced executive leadership appointments and role changes.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "LFTO",
-   "headline": "Liftoff Mobile Announces New Enhancements to GameRefinery Platform",
-   "why": "analyst model: Company announced platform enhancements and new intelligence features.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "F-PD",
-   "headline": "8-K - FORD MOTOR CO (0000037996) (Filer)",
-   "why": "analyst model: Ford amended a credit agreement to extend loan commitments and maturity dates.",
-   "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000222/0000037996-26-000222-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "MMTXW",
-   "headline": "8-K - Miluna Acquisition Corp (0002077033) (Filer)",
-   "why": "analyst model: Postponement of a shareholder meeting regarding a business combination.",
-   "url": "https://www.sec.gov/Archives/edgar/data/2077033/000149315226056783/0001493152-26-056783-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VERI",
-   "headline": "8-K - Veritone, Inc. (0001615165) (Filer)",
-   "why": "analyst model: Veritone entered exchange agreements to refinance maturing convertible notes into term loans and warrants.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1615165/000161516526000014/0001615165-26-000014-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "BFH",
-   "headline": "Bank of America Securities Maintains Buy Rating on Bread Financial, Raises Price Target",
-   "why": "analyst model: Analyst price target increase and rating maintenance.",
-   "url": "https://www.moomoo.com/ja/news/post/1007630774/bofa-securities-maintains-bread-financial-bfhus-with-buy-rating-raises"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "ARQT",
-   "headline": "Frank Watanabe, CEO of Arcutis Biotherapeutics, Nominated to ProQR Therapeutics Board",
-   "why": "analyst model: Nomination of an executive to another company's board of directors.",
-   "url": "https://www.morningstar.com/news/globe-newswire/1001318171/proqr-announces-nomination-of-frank-watanabe-to-its-board-of-directors"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CLDX",
-   "headline": "Celldex Therapeutics Names Robert Mecca as Chief Financial Officer",
-   "why": "analyst model: Appointment of a new Chief Financial Officer.",
-   "url": "https://www.nasdaq.com/articles/celldex-names-robert-mecca-cfo"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "FFR",
-   "headline": "8-K - FF EAI Robotics Ecosystem Inc. (0001460702) (Filer)",
-   "why": "analyst model: Small private placement of stock to executives with dilutive features.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226056786/0001493152-26-056786-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NEOVW",
-   "headline": "8-K - NeoVolta Inc. (0001748137) (Filer)",
-   "why": "analyst model: Registered direct offering of common stock and warrants resulting in dilution.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/0001683168-26-009520-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AIN",
-   "headline": "8-K - ALBANY INTERNATIONAL CORP /DE/ (0000819793) (Filer)",
-   "why": "analyst model: Hosting of an investor-analyst day event.",
-   "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079083/0001628280-26-079083-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SF",
-   "headline": "Stifel Initiates Coverage of Avalyn Pharma with Buy Rating",
-   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
-   "url": "https://www.marketscreener.com/news/stifel-initiates-avalyn-pharma-at-buy-with-68-price-target-ce7850dfd988f12c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SF",
-   "headline": "Stifel Initiates Coverage of Ocular Therapeutix with Buy Rating",
-   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
-   "url": "https://www.marketscreener.com/news/stifel-initiates-ocular-therapeutix-at-buy-with-31-price-target-ce7850dfd988f722"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SF",
-   "headline": "Stifel Initiates Coverage of Pharvaris with Buy Rating",
-   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
-   "url": "https://www.marketscreener.com/news/stifel-initiates-pharvaris-at-buy-with-59-price-target-ce7850dfd988f62c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RJF",
-   "headline": "Raymond James Initiates Coverage on HCI Group",
-   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
-   "url": "https://www.marketscreener.com/news/raymond-james-initiates-hci-at-outperform-with-210-price-target-ce7850ded081f42d"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RJF",
-   "headline": "Raymond James Adjusts Price Target on Humana",
-   "why": "analyst model: Price target adjustment by an analyst.",
-   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-humana-to-550-from-520-maintains-strong-buy-rating-ce7850ded081f321"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RJF",
-   "headline": "Raymond James Downgrades Four Corners Property Trust",
-   "why": "analyst model: Analyst rating downgrade.",
-   "url": "https://www.marketscreener.com/news/raymond-james-downgrades-four-corners-property-trust-to-market-perform-from-outperform-ce7850ded08aff20"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "GOLF",
-   "headline": "Ladenburg Thalmann Initiates Acushnet at Buy With $100 Price Target",
-   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
-   "url": "https://www.marketscreener.com/news/ladenburg-thalmann-initiates-acushnet-at-buy-with-100-price-target-ce7850dfd988f020"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CARG",
-   "headline": "CarGurus Releases Research on Consumer Pricing Transparency Awareness",
-   "why": "analyst model: Publication of consumer research survey results.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421611/0/en/cargurus-research-3-in-4-shoppers-aren-t-aware-of-new-us-guidelines-making-car-pricing-more-transparent.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TGTX",
-   "headline": "BofA Adjusts Price Target on TG Therapeutics to $25 From $21, Keeps Underperform Rating",
-   "why": "analyst model: Analyst price target update with an Underperform rating.",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-tg-therapeutics-to-25-from-21-keeps-underperform-rating-ce7850dfd98cf12c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CGNX",
-   "headline": "Goldman Sachs Adjusts Cognex Price Target",
-   "why": "analyst model: Analyst price target reduction.",
-   "url": "https://www.moomoo.com/hans/news/post/1007649847"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SM",
-   "headline": "Scotiabank Lowers Price Target for SM Energy",
-   "why": "analyst model: Analyst price target cut.",
-   "url": "https://www.moomoo.com/ja/news/flash/1007637882/sm-energy-co-scotiabank-cuts-target-price-to-36-from"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AEE",
-   "headline": "Morgan Stanley Adjusts Price Target on Ameren to $114 From $119",
-   "why": "analyst model: Analyst price target reduction.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-ameren-to-114-from-119-keeps-equalweight-rating-ce7850dfd88cf324"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "UDR",
-   "headline": "Huntington Securities Initiates Coverage of UDR with 'Outperform' Rating",
-   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
-   "url": "https://www.moomoo.com/hans/news/post/1007621162"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NRG",
-   "headline": "Jefferies & Co. Adjusts NRG Energy Price Target",
-   "why": "analyst model: Analyst price target increase.",
-   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-nrg-energy-price-target-to-120-from-116-ce7850dfd98ff223"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SRE",
-   "headline": "Morgan Stanley Adjusts Sempra Price Target to $104 From $107",
-   "why": "analyst model: Morgan Stanley lowered its price target on Sempra.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-sempra-price-target-to-104-from-107-maintains-overweight-rating-ce7850dfd88dff24"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "PH",
-   "headline": "Goldman Sachs Adjusts Price Target on Parker-Hannifin to $1,103 From $1,114",
-   "why": "analyst model: Goldman Sachs lowered its price target for Parker-Hannifin.",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-parker-hannifin-to-1-103-from-1-114-ce7850dfdb88f523"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SO",
-   "headline": "Morgan Stanley Adjusts Price Target on Southern Company",
-   "why": "analyst model: Morgan Stanley lowered its price target and maintained an Underweight rating on Southern Company.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-southern-company-to-87-from-90-keeps-underweight-rating-ce7850dfd88cf622"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "PSX",
-   "headline": "Morgan Stanley Adjusts Price Target on Phillips 66",
-   "why": "analyst model: Morgan Stanley lowered its price target on Phillips 66.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-phillips-66-to-270-from-290-ce7850dfd881f621"
-  },
   {
    "date": "2026-12-15",
    "symbol": "NEE",
@@ -2293,13 +2113,223 @@
    "headline": "Nestl\u00e9 Philippines Receives PMAP Grand Slam Recognition",
    "why": "analyst model: Nestle Philippines received a workplace culture and employee development recognition.",
    "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/nestle-phs-pmap-grand-slam-highlights-development/2490296"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FE",
+   "headline": "FirstEnergy Issues Holiday Electrical Safety Reminder",
+   "why": "analyst model: The article is a routine holiday safety reminder and public service announcement with no direct financial impact.",
+   "url": "https://www.prnewswire.com/news-releases/firstenergy-urges-families-to-keep-electrical-safety-in-play-this-holiday-season-302967109.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ADPT",
+   "headline": "Adaptive Biotechnologies Insider Reports Stock Sale",
+   "why": "analyst model: An insider stock sale of $14.84 million is generally viewed as negative or neutral for near-term momentum.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-adaptive-biotechnologies-veraeusserte-aktien-im-wert-von-14-841-581-usd-wie-aus-einer-akt-ce7850dede8fff20"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FIZZ",
+   "headline": "National Beverage Corp. Commemorates 33rd Year of Partnership with St. Jude Children's Research Hospital",
+   "why": "analyst model: Commemorating a long-standing philanthropic partnership is standard corporate PR with no direct financial impact.",
+   "url": "https://www.businesswire.com/newsroom/industry/retail/food-beverage"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "UCB",
+   "headline": "United Community Announces $1 Million Commitment to MUSC Cancer Hospital",
+   "why": "analyst model: A philanthropic donation, while commendable, is a cash outflow and does not drive near-term stock outperformance.",
+   "url": "https://www.prnewswire.com/news-releases/united-community-and-its-foundation-commit-1-million-to-muscs-new-comprehensive-cancer-hospital-302968103.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ULCC",
+   "headline": "AirOnPrice Releases 2026 U.S. Airline Hidden Fee and DOT Cash Refund Study",
+   "why": "analyst model: An independent third-party study on airline hidden fees is commentary and analysis rather than company-driven news.",
+   "url": "https://www.prlog.org/13190012-aironprice-publishes-2026-us-airline-hidden-fee-dot-cash-refund-study.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GRAL",
+   "headline": "FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test",
+   "why": "daily buy limit reached",
+   "url": "https://www.prnewswire.com/news-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test-302968104.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FE",
+   "headline": "Morgan Stanley Adjusts FirstEnergy Price Target to $53",
+   "why": "analyst model: An analyst price target adjustment by Morgan Stanley is not a new fundamental catalyst for outperformance.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-firstenergy-price-target-to-53-from-55-maintains-overweight-rating-ce7850dfd88df027"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LCLN",
+   "headline": "Lincoln International Acts as Financial Advisor to Blackstone in SEDIVER Acquisition",
+   "why": "analyst model: Lincoln International acted as an advisor on an acquisition, which has a negligible impact on the advisor's own stock relative to the market.",
+   "url": "https://www.prnewswire.com/news-releases/maclean-power-systems-and-sediver-join-forces-to-expand-global-presence-and-strengthen-transmission-grid-solutions-offering-302968155.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LCLN",
+   "headline": "Lincoln International Advises Singer Industrial on Acquisition by SunSource",
+   "why": "analyst model: Lincoln International served as financial advisor on another acquisition, which is standard advisory work and lacks material revenue impact.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215cg21171/sunsource-joins-forces-with-singer-industrial"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FCPT",
+   "headline": "Raymond James Issues Neutral Rating for Four Corners Property Trust",
+   "why": "analyst model: A neutral rating assignment from Raymond James does not provide a catalyst for upward price movement.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/four-corners-property-trust-inc-raymond-james-gibt-eine-neutrale-bewertung-ab-ce7850ded08efe25"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DK",
+   "headline": "Morgan Stanley Lowers Delek US Holdings Price Target",
+   "why": "analyst model: Morgan Stanley lowering its price target from $81 to $60 is a bearish analyst action.",
+   "url": "https://www.moomoo.com/ja/news/post/1007662616"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "WOR",
+   "headline": "Worthington Enterprises Declares Quarterly Dividend",
+   "why": "analyst model: Declaring a regular quarterly dividend is routine and expected behavior, lacking immediate upside catalysts.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896495/worthington-enterprises-declares-quarterly-dividend"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MGEE",
+   "headline": "Morgan Stanley Adjusts Price Target on MGE Energy to $74 From $76",
+   "why": "analyst model: A lowered price target and an Underweight rating from Morgan Stanley is a negative analyst update.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-mge-energy-to-74-from-76-keeps-underweight-rating-ce7850dfd88cf721"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TRNO",
+   "headline": "Barclays Adjusts Terreno Realty Price Target",
+   "why": "analyst model: A minor price target tweak alongside an Equal-Weight rating does not drive outperformance.",
+   "url": "https://www.moomoo.com/hans/news/post/1007667086"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GPI",
+   "headline": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology",
+   "why": "analyst model: Executive appointments for internal technology strategy are routine operational updates.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215da21235/group-1-automotive-appoints-mike-pandher-as-vice-president-ai-and-enterprise-technology"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TROW",
+   "headline": "Deutsche Bank Adjusts T. Rowe Price Group Price Target to $97 From $106",
+   "why": "analyst model: A downward revision of a price target by Deutsche Bank is a negative signal.",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-t-rowe-price-group-price-target-to-97-from-106-ce7850dfd881f72c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LIF",
+   "headline": "Life360, Inc. Insider Files Form 144",
+   "why": "analyst model: A Form 144 insider filing for a proposed sale indicates potential upcoming selling pressure.",
+   "url": "https://www.streetinsider.com/SEC+Filings"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ACT",
+   "headline": "UBS Adjusts Price Target on Enact to $45.50 From $42, Maintains Neutral Rating",
+   "why": "analyst model: A neutral rating paired with a minor target adjustment is unlikely to move the stock significantly.",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-enact-to-45-50-from-42-maintains-neutral-rating-ce7850dfd88ff725"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BEI.UN",
+   "headline": "Boardwalk Real Estate Investment Trust Declares Monthly Distribution",
+   "why": "analyst model: Regular monthly distribution announcements are expected routine events for REITs.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70386459-dividendenbekanntmachungen-15-12-2026-035.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IDA",
+   "headline": "Morgan Stanley Adjusts IDACORP Price Target to $151",
+   "why": "analyst model: A slight reduction in Morgan Stanley's price target is a minor analyst update that lacks strong catalyst power.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-idacorp-price-target-to-151-from-155-maintains-overweight-rating-ce7850dfd88dff2d"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FUL",
+   "headline": "H.B. Fuller Company Settles TEC Power Grout Class Action Lawsuit",
+   "why": "analyst model: Resolving a class-action lawsuit via a $75 million settlement resolves a legal overhang but involves a significant cash payout, limiting short-term upside.",
+   "url": "https://www.classaction.org/news/tec-power-grout-settlement-75m-deal-wraps-up-false-advertising-lawsuit"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "OGS",
+   "headline": "Morgan Stanley Adjusts Price Target on ONE Gas to $84 From $85",
+   "why": "analyst model: A minor price target adjustment with an Equalweight rating is neutral and routine.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-one-gas-to-84-from-85-keeps-equalweight-rating-ce7850dfd88cf423"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AVEX",
+   "headline": "AEVEX Corp. Partners with Mississippi State University for UAS Manufacturing",
+   "why": "daily buy limit reached",
+   "url": "https://ayondo.com/en/bwr/US00835T1079/aevex-corp/aevex-announces-defense-backed-manufacturing-initiative-with-mississippi-state-university-20261215971276r1"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CAI",
+   "headline": "BofA Adjusts Price Target on Caris Life Sciences to $22",
+   "why": "analyst model: Bank of America lowered the price target significantly from $38 to $22, which is a negative signal despite maintaining a buy rating.",
+   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-caris-life-sciences-to-22-from-38-keeps-buy-rating-ce7850dfd98cfe20"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TVK",
+   "headline": "CIBC Raises Price Target for TerraVest Industries Inc.",
+   "why": "analyst model: Analyst price target increases are often already priced in or reflect minor consensus adjustments.",
+   "url": "https://www.marketscreener.com/news/terravest-industries-price-target-raised-to-ca-157-at-cibc-ce7850dfd98dfe23"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BOX",
+   "headline": "Box, Inc. Unveils Box Architect and Receives Document AI Market Recognition",
+   "why": "analyst model: Product launches and industry recognition reports are positive developments but rarely drive immediate short-term trading spikes.",
+   "url": "https://www.prnewswire.com/news-releases/box-recognized-as-a-star-in-marketsandmarkets-360quadrants-platform-for-the-document-ai-market-302966875.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RRR",
+   "headline": "Station Casinos Reports Stable Business and Revenue Gains from Property Upgrades",
+   "why": "analyst model: Reporting stable business conditions at a conference is general commentary rather than a quantifiable earnings beat or contract win.",
+   "url": "https://cdcgaming.com/gaming-companies-remain-optimistic-at-boston-conference/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AAOI",
+   "headline": "Market Analysis Links Oracle's Capital Spending Guidance to Applied Optoelectronics Outlook",
+   "why": "analyst model: Market commentary and speculation regarding another company's capital spending guidance represent external opinion rather than direct corporate news.",
+   "url": "https://news.futunn.com/post/1007436430/there-are-2-negatives-for-this-ai-stock-in-oracle"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DFTX",
+   "headline": "Definium Therapeutics Announces Employee Inducement Grants",
+   "why": "analyst model: Inducement grants for newly hired non-executive employees are standard operational filings.",
+   "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CNO",
+   "headline": "RBC Capital Markets Initiates Coverage on CNO Financial Group",
+   "why": "daily buy limit reached",
+   "url": "https://www.marketscreener.com/news/cno-financial-s-middle-income-focus-supports-growth-outlook-rbc-says-ce7850dfdb8af624"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0661283
+  "2026-12-15": 0.0739736
  },
  "equity": {
-  "2026-12-15": 99632.31
+  "2026-12-15": 99605.69
  },
  "errors": [
   {
@@ -2357,7 +2387,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 242
+  "2026-12-15": 272
  },
  "config": {
   "position_pct": 0.045,
@@ -2379,7 +2409,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T18:56:34+00:00",
+ "updated": "2026-12-15T19:07:22+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -2480,6 +2510,11 @@
    "t": "2026-12-15T18:56+00:00",
    "equity": 99632.31,
    "spy": 691.45
+  },
+  {
+   "t": "2026-12-15T19:07+00:00",
+   "equity": 99605.69,
+   "spy": 691.64
   }
  ],
  "prices": {
@@ -2543,6 +2578,10 @@
    [
     "2026-12-15T18:56+00:00",
     168.68
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    168.44
    ]
   ],
   "IOT": [
@@ -2597,6 +2636,10 @@
    [
     "2026-12-15T18:56+00:00",
     41.13
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    41.185
    ]
   ],
   "KLAR": [
@@ -2639,6 +2682,10 @@
    [
     "2026-12-15T18:56+00:00",
     14.475
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    14.465
    ]
   ],
   "NBIS": [
@@ -2681,6 +2728,10 @@
    [
     "2026-12-15T18:56+00:00",
     86.03
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    86.19
    ]
   ],
   "MLTX": [
@@ -2719,6 +2770,10 @@
    [
     "2026-12-15T18:56+00:00",
     14.38
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    14.29
    ]
   ],
   "IRMD": [
@@ -2744,6 +2799,10 @@
    ],
    [
     "2026-12-15T18:56+00:00",
+    82.395
+   ],
+   [
+    "2026-12-15T19:07+00:00",
     82.395
    ]
   ],
@@ -2771,6 +2830,10 @@
    [
     "2026-12-15T18:56+00:00",
     13.84
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    13.75
    ]
   ],
   "PVLA": [
@@ -2797,6 +2860,10 @@
    [
     "2026-12-15T18:56+00:00",
     171.21
+   ],
+   [
+    "2026-12-15T19:07+00:00",
+    170.4
    ]
   ]
  }
