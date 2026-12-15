@@ -21,7 +21,7 @@ DATA_API = "https://data.alpaca.markets"
 START_TRUST = {"sec-8k": 0.85, "benzinga": 0.75}
 
 DEFAULTS = {"position_pct": 0.045, "stop_pct": 0.04, "target_pct": 0.06, "exit_day": 2,
-            "max_stock_pct": 0.10, "max_new_per_day": 8, "max_open": 20, "min_score": 0.5, "max_chase": 0.08,
+            "max_stock_pct": 0.10, "max_new_per_day": 8, "max_open": 20, "min_score": 0.4, "max_chase": 0.08,
             "min_cash_pct": 0.01, "paused": False, "sell_all": False, "blocked": [], "rules": ""}
 BOUNDS = {"position_pct": (0.005, 0.25), "max_stock_pct": (0.01, 0.25), "stop_pct": (0.01, 0.15), "target_pct": (0.01, 0.30),
           "exit_day": (1, 3), "max_new_per_day": (0, 15), "max_open": (0, 40),
