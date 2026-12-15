@@ -1,493 +1,495 @@
 {
-  "trades": [],
-  "trust": {},
-  "seen": [],
-  "mail_seen": [
-    "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
-    "2e2e21d8661cc828407b95290188d522762d682b",
-    "28aa84c1e84b5d3debd85236c38ee073ff3da867",
-    "782e1b00c44b1b05083f2511f286853e3fe1a23d",
-    "ea45b8666d87fbdf3c97d49370fe7fa9c3aaff84",
-    "d538c43cdd04ad7492c732dde6e8782c9c0b1576",
-    "2df107de766f6c1b43130e3c5da561d00f016a5c",
-    "5b4ba55214fccb5d987c18f69a6843ba1d6b76df",
-    "7f31851468d241fb40c35c90d571f92c0924f5ad",
-    "000d0a44f7a4b481637b30b0910f9bbba175e67f",
-    "04b727cd49073620f5501c461d77b0c381bf0861",
-    "d1e72a5954622365b86831da927e95e7ae0e3632",
-    "274704b4efb352cc394248de13a17b5f8d1ee6d6",
-    "f371f60fa5f5cc5a1d4b456f945d9942aa7f9e18",
-    "b224e65bc520462eee18bb743b18c5010aeac267",
-    "54be9791679524a99baa4eff37960adcd61e5907",
-    "bda91f384b091b8571868dacc9622a0db428e99a",
-    "12fe94eeddec8654c38dca327071e77e4733ad97",
-    "b44d7a80a5bd14d5e7747916a0ced97c6e39478f",
-    "64b89c156645a0d681e14670ca4678e4d5f19225",
-    "8c61aec85017e1b50e68efa4abd6f09332a016b5",
-    "5140e5f54a3e35d1215cbffc46bb53f51d488530",
-    "d11749c33839c58e5620bc4d489523d3fc5054a0",
-    "033d3e36f1b2473bb9604c77a9f46a23b32414d9",
-    "4e9241a5e733b458fbae57d6cc593ade155fb85a",
-    "cb4b41aabe684998a9062f74832229618a0370e3",
-    "d01b87c59b4f50ab37b74ed5e32a57dde1fc972e",
-    "a42bb0e46f9a706c878950347b118bae1c6e4d41",
-    "aa4f7e131d8c24c93fffc6db0e9d488fb7cc8e89",
-    "39c4bc8cb97a76b3b8f1e00996e803d619f20cbb",
-    "78f8bc4c19c628a8e51dc6e77a7112a2f37b6461",
-    "1fb5ef76a63ae65f38a840f1e70eb3aaa24a37d7",
-    "f464877bba25cf8a673e020c0c4f1c805ea2be1f",
-    "4b899a6edc8e79a235b276767092fb81782ac763",
-    "6c45409c230f6d87f3877ab341aa6c65a6c84c47",
-    "c4b3b8ac2de049eb3aea5111d5e7b9b7fc6cd8a1",
-    "0c6a4af87e2e988b63cc1bf1486d7fa902e8f88a",
-    "caf28038039aa08294639cedf3b63834da42f110",
-    "da9510de69b7ce933588674c09b74785aafb5851",
-    "a0fc0ba1e400ac7593dff8848cdc01f6dd92f2f1",
-    "b49f434dc9998ae95027798d384527abe4bbadfc",
-    "226bf2006d5b8574d2038368876ad090db546ac2",
-    "05c7391da2e408c1591337587502bc43fc803234",
-    "94d56436a593b7e670d28888011a5ab991abf197",
-    "06010f78dc84c35161f30f6e5fa39c22e48f0361",
-    "93599bc322c2c0b9405924459ccc232dd83e9c66",
-    "d425f58d7e919bac4e7d9d8134f038d7fcb269d6",
-    "c815a6d1050166a834600aedb6d8a9a5780fb5fd",
-    "3a3279073d76ce7dcded08edd62a63fb95b554f0",
-    "e497aff19233c6d955ee755935ccedfadeff0319",
-    "4093b1f5cc7f9c49f2d01b074e2a762ba961a953",
-    "f2d4fa4f99369ef6796e7e772c69a6e491e5d310",
-    "3e8389bbdd30764dd415eea261efe779d5748364",
-    "740b5b6e76a46245cef2e9b10fb0d16c73004183",
-    "b607aa97a1e96a5f26616e89db0150f152c0b4ee",
-    "855f1621fc81e641fb16082faa6b7eadcf4c62cf",
-    "8df864e5f6c1fb83247f2e1f5b472469e6b0c6cc",
-    "78f88637ddd396b51c88dc0280af2e60305024d8",
-    "985d7854b4d23a8da0f2c450f385a63d79142cc4",
-    "49be42bae385a808600628e9cc00b933424c0d0a",
-    "7b61fea89f79158a1284828ef3f7a1f66ed4bc48",
-    "7dab1bc1a364a67550a56fd2c1aa49e66387a02b",
-    "7433b5c33cee77f4a3b766ef6521a3302fc130da",
-    "1692c502db75019db5aff50d57434661830403c0",
-    "48fd89491de305de883eed29caddc710b662475c"
-  ],
-  "changes": [
-    {
-      "date": "2026-12-15",
-      "from": "james@mail.hunter.io",
-      "subject": "What does a former NYC educator recommend on making your AI human?",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "careerprep@mesaschool.co",
-      "subject": "Invitation: [Offline ] BSL Demo Day | Superliving 2 | Room- 2J (2nd F... @ Mon Dec 14, 2026 10am - 10:30am (IST) (vyom_b",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "careerprep@mesaschool.co",
-      "subject": "Invitation: [Offline] BSL Demo Day | Superliving 2 | Room- 2J (2nd Fl... @ Mon Dec 14, 2026 10am - 10:30am (IST) (vyom_b",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "genesis@superliving.ai",
-      "subject": "\u201cEmergency Meeting\u201d is ready",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "careerprep@mesaschool.co",
-      "subject": "Canceled event: [Offline ] BSL Demo Day | Superliving 2 | Room- 2J (2nd F... @ Mon Dec 14, 2026 10am - 10:30am (IST) (vy",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.theresanaiforthat.com",
-      "subject": "\ud83e\ude78 Rewind Your Blood Cells (AI Helps)",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "Oyo, Razorpay, Phonepe, and the things companies tell you before an IPO",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "forms-receipts-noreply@google.com",
-      "subject": "Thanks for filling out this form: BUSINESS STRATEGY LAB - SUBMISSIONS ",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "Your Mesa - Nexus sign-in code",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@gradnext.co",
-      "subject": "Invitation: gradnext Case session: Vyom Bhatnagar x Arushi Gupta @ Tue Dec 15, 2026 2:30pm - 3:15pm (IST) (vyom_bhatnaga",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.gradnext.co",
-      "subject": "Booked: Case session, Tue 15 Dec 2026, 02:30 PM IST",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "welcome@zenrows.com",
-      "subject": "Choose how you want to use Fetch\u00a0",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.theresanaiforthat.com",
-      "subject": "\ud83d\udc40 Google's AI Shows You How, Live",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.gradnext.co",
-      "subject": "Your Case session feedback is ready",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "Your Mesa - Nexus sign-in code",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "careerprep@mesaschool.co",
-      "subject": "Updated invitation: [Offline] BSL Demo Day | Superliving 2 | Room- 2M (2nd Fl... @ Mon Dec 14, 2026 10am - 10:30am (IST)",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "careerprep@mesaschool.co",
-      "subject": "Updated invitation: [Offline] BSL Demo Day | Superliving 2 | Room- 2J (2nd Fl... @ Mon Dec 14, 2026 10am - 10:30am (IST)",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "First Principles: Becoming the kind of person who doesn\u2019t make decisions",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "vyom.bhatnagar16@gmail.com",
-      "subject": "[E2E-001] Reminder: E2E Loop Test",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "vyom.bhatnagar16@gmail.com",
-      "subject": "[INV-902] Reminder: Your Reply Test",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "How Walmart rebuffed Flipkart\u2019s CEO, the Indian farm robot making it big in the US, Atomberg\u2019s bet on R&D, and more",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "Your Mesa - Nexus sign-in code",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "A new access token was created on your Mesa - Nexus account",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "support@alpaca.markets",
-      "subject": "Verify your Alpaca account",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "app@mail.alpaca.markets",
-      "subject": "Welcome to Alpaca",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "ant.wilson@supabase.com",
-      "subject": "Your Supabase Project vyomverse is going to be paused.",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "notification@slack-mail.com",
-      "subject": "Your invitation from Mindcase expires in 11 days",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hello-elite@mail.alpaca.markets",
-      "subject": "Prediction markets are now in paper trading at Alpaca",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "app@mail.alpaca.markets",
-      "subject": "Equity options extended hours now available via Alpaca's Trading API",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "posts-recaps@mail.instagram.com",
-      "subject": "See what mesa.school and 8 others shared",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "alerts@email.neon.tech",
-      "subject": "You've used 86% of your monthly public network transfer",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.theresanaiforthat.com",
-      "subject": "\ud83d\ude93 Bad Boys 5 Gets AI Help",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "What India\u2019s retail giants need to fend off imminent irrelevance: a Walmart-style resurgence",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "onboarding@resend.dev",
-      "subject": "Your week in rooms \u00b7 7 registrations close this week, 14 Dec",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "learning@mesaschool.co",
-      "subject": "AI hackathons this week: 25 open, 1 new",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "Inside the rise and crash of vibe-coding startup Rocket",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "Your Mesa - Nexus sign-in code",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "signwelldocs@signwell.com",
-      "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.gradnext.co",
-      "subject": "Reset your gradnext password",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "googleplay-noreply@google.com",
-      "subject": "Upcoming changes to Google Play purchase verification",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "vyom.bhatnagar16@gmail.com",
-      "subject": "Creator outreach summary",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "vyom.bhatnagar16@gmail.com",
-      "subject": "Creator outreach summary",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.gradnext.co",
-      "subject": "Reminder: Case session in 24 hours",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "signwelldocs@signwell.com",
-      "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "sanya.kumari@apify.com",
-      "subject": "Your free $5 is back. Get fresh data today.",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "ant.wilson@supabase.com",
-      "subject": "Your Supabase Project vyomverse has been paused.",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "unread-messages@mail.instagram.com",
-      "subject": "From aa18dit and 1 other: 2 unread messages",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "signwelldocs@signwell.com",
-      "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "james@mail.hunter.io",
-      "subject": "Only 4% of cold emails do this",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "Your Mesa - Nexus sign-in code",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "learning@pg27.mesaschool.co",
-      "subject": "Invitation: Shradha Shrishrimal <> Vyom Bhatnagar @ Tue Dec 15, 2026 5:30pm - 6pm (IST) (vyom_bhatnagar@pg27.mesaschool.",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@gradnext.co",
-      "subject": "Updated invitation: gradnext Case session: Vyom Bhatnagar x Arushi Gupta @ Thu Dec 17, 2026 2:30pm - 3:15pm (IST) (vyom_",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.gradnext.co",
-      "subject": "Moved: Case session, now Thu 17 Dec 2026, 02:30 PM IST",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "fred@fireflies.ai",
-      "subject": "It\u2019s here: Fireflies Scheduler \ud83d\udcc5",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "hi@mail.theresanaiforthat.com",
-      "subject": "\u26a1 ChatGPT Clicks as Fast as You Talk",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "IRCTC tries to woo Taj and Oberoi as passengers skip train meals",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@survey.wework.com",
-      "subject": "Reminder: WeWork Salarpuria Symbiosis wants to hear from you",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "info@the-ken.com",
-      "subject": "Cyberattacks reach the factory floor: why Dabur, Grasim, and JK Cement don't want to be caught unawares",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "noreply@mesaschool.co.in",
-      "subject": "Your Mesa - Nexus sign-in code",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "signwelldocs@signwell.com",
-      "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "welcome@zenrows.com",
-      "subject": "Your first Zenrows request takes a minute",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "support@readme.com",
-      "subject": "Here\u2019s your documentation login link!",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "learning@pg27.mesaschool.co",
-      "subject": "Canceled event: Available \u2014 Shradha Shrishrimal (Mentor slot) @ Tue Dec 15, 2026 5:30pm - 6pm (IST) (vyom_bhatnagar@pg27",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "no-reply@accounts.google.com",
-      "subject": "Security alert",
-      "result": "ignored: not a verified email from the investment head"
-    },
-    {
-      "date": "2026-12-15",
-      "from": "vyom_bhatnagar@pg27.mesaschool.co",
-      "subject": "Anchorline pilot: test",
-      "result": "ignored: not a verified email from the investment head"
-    }
-  ],
-  "skips": [],
-  "costs": {},
-  "equity": {
-    "2026-12-15": 100000.0
+ "trades": [],
+ "trust": {},
+ "seen": [],
+ "mail_seen": [
+  "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
+  "2e2e21d8661cc828407b95290188d522762d682b",
+  "28aa84c1e84b5d3debd85236c38ee073ff3da867",
+  "782e1b00c44b1b05083f2511f286853e3fe1a23d",
+  "ea45b8666d87fbdf3c97d49370fe7fa9c3aaff84",
+  "d538c43cdd04ad7492c732dde6e8782c9c0b1576",
+  "2df107de766f6c1b43130e3c5da561d00f016a5c",
+  "5b4ba55214fccb5d987c18f69a6843ba1d6b76df",
+  "7f31851468d241fb40c35c90d571f92c0924f5ad",
+  "000d0a44f7a4b481637b30b0910f9bbba175e67f",
+  "04b727cd49073620f5501c461d77b0c381bf0861",
+  "d1e72a5954622365b86831da927e95e7ae0e3632",
+  "274704b4efb352cc394248de13a17b5f8d1ee6d6",
+  "f371f60fa5f5cc5a1d4b456f945d9942aa7f9e18",
+  "b224e65bc520462eee18bb743b18c5010aeac267",
+  "54be9791679524a99baa4eff37960adcd61e5907",
+  "bda91f384b091b8571868dacc9622a0db428e99a",
+  "12fe94eeddec8654c38dca327071e77e4733ad97",
+  "b44d7a80a5bd14d5e7747916a0ced97c6e39478f",
+  "64b89c156645a0d681e14670ca4678e4d5f19225",
+  "8c61aec85017e1b50e68efa4abd6f09332a016b5",
+  "5140e5f54a3e35d1215cbffc46bb53f51d488530",
+  "d11749c33839c58e5620bc4d489523d3fc5054a0",
+  "033d3e36f1b2473bb9604c77a9f46a23b32414d9",
+  "4e9241a5e733b458fbae57d6cc593ade155fb85a",
+  "cb4b41aabe684998a9062f74832229618a0370e3",
+  "d01b87c59b4f50ab37b74ed5e32a57dde1fc972e",
+  "a42bb0e46f9a706c878950347b118bae1c6e4d41",
+  "aa4f7e131d8c24c93fffc6db0e9d488fb7cc8e89",
+  "39c4bc8cb97a76b3b8f1e00996e803d619f20cbb",
+  "78f8bc4c19c628a8e51dc6e77a7112a2f37b6461",
+  "1fb5ef76a63ae65f38a840f1e70eb3aaa24a37d7",
+  "f464877bba25cf8a673e020c0c4f1c805ea2be1f",
+  "4b899a6edc8e79a235b276767092fb81782ac763",
+  "6c45409c230f6d87f3877ab341aa6c65a6c84c47",
+  "c4b3b8ac2de049eb3aea5111d5e7b9b7fc6cd8a1",
+  "0c6a4af87e2e988b63cc1bf1486d7fa902e8f88a",
+  "caf28038039aa08294639cedf3b63834da42f110",
+  "da9510de69b7ce933588674c09b74785aafb5851",
+  "a0fc0ba1e400ac7593dff8848cdc01f6dd92f2f1",
+  "b49f434dc9998ae95027798d384527abe4bbadfc",
+  "226bf2006d5b8574d2038368876ad090db546ac2",
+  "05c7391da2e408c1591337587502bc43fc803234",
+  "94d56436a593b7e670d28888011a5ab991abf197",
+  "06010f78dc84c35161f30f6e5fa39c22e48f0361",
+  "93599bc322c2c0b9405924459ccc232dd83e9c66",
+  "d425f58d7e919bac4e7d9d8134f038d7fcb269d6",
+  "c815a6d1050166a834600aedb6d8a9a5780fb5fd",
+  "3a3279073d76ce7dcded08edd62a63fb95b554f0",
+  "e497aff19233c6d955ee755935ccedfadeff0319",
+  "4093b1f5cc7f9c49f2d01b074e2a762ba961a953",
+  "f2d4fa4f99369ef6796e7e772c69a6e491e5d310",
+  "3e8389bbdd30764dd415eea261efe779d5748364",
+  "740b5b6e76a46245cef2e9b10fb0d16c73004183",
+  "b607aa97a1e96a5f26616e89db0150f152c0b4ee",
+  "855f1621fc81e641fb16082faa6b7eadcf4c62cf",
+  "8df864e5f6c1fb83247f2e1f5b472469e6b0c6cc",
+  "78f88637ddd396b51c88dc0280af2e60305024d8",
+  "985d7854b4d23a8da0f2c450f385a63d79142cc4",
+  "49be42bae385a808600628e9cc00b933424c0d0a",
+  "7b61fea89f79158a1284828ef3f7a1f66ed4bc48",
+  "7dab1bc1a364a67550a56fd2c1aa49e66387a02b",
+  "7433b5c33cee77f4a3b766ef6521a3302fc130da",
+  "1692c502db75019db5aff50d57434661830403c0",
+  "48fd89491de305de883eed29caddc710b662475c"
+ ],
+ "changes": [
+  {
+   "date": "2026-12-15",
+   "from": "james@mail.hunter.io",
+   "subject": "What does a former NYC educator recommend on making your AI human?",
+   "result": "ignored: not a verified email from the investment head"
   },
-  "errors": [],
-  "reports": [],
-  "reviewed": {},
-  "config": {
-    "position_pct": 0.045,
-    "stop_pct": 0.04,
-    "target_pct": 0.06,
-    "exit_day": 2,
-    "max_stock_pct": 0.1,
-    "max_new_per_day": 8,
-    "max_open": 20,
-    "min_score": 0.5,
-    "max_chase": 0.08,
-    "min_cash_pct": 0.01,
-    "paused": false,
-    "sell_all": false,
-    "blocked": [],
-    "rules": ""
+  {
+   "date": "2026-12-15",
+   "from": "careerprep@mesaschool.co",
+   "subject": "Invitation: [Offline ] BSL Demo Day | Superliving 2 | Room- 2J (2nd F... @ Mon Dec 14, 2026 10am - 10:30am (IST) (vyom_b",
+   "result": "ignored: not a verified email from the investment head"
   },
-  "last_report": {
-    "date": "2026-12-15",
-    "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nDashboard: https://anchorline-pilot-web.vercel.app"
+  {
+   "date": "2026-12-15",
+   "from": "careerprep@mesaschool.co",
+   "subject": "Invitation: [Offline] BSL Demo Day | Superliving 2 | Room- 2J (2nd Fl... @ Mon Dec 14, 2026 10am - 10:30am (IST) (vyom_b",
+   "result": "ignored: not a verified email from the investment head"
   },
-  "updated": "2026-12-15T14:11:21+00:00"
+  {
+   "date": "2026-12-15",
+   "from": "genesis@superliving.ai",
+   "subject": "\u201cEmergency Meeting\u201d is ready",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "careerprep@mesaschool.co",
+   "subject": "Canceled event: [Offline ] BSL Demo Day | Superliving 2 | Room- 2J (2nd F... @ Mon Dec 14, 2026 10am - 10:30am (IST) (vy",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83e\ude78 Rewind Your Blood Cells (AI Helps)",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "Oyo, Razorpay, Phonepe, and the things companies tell you before an IPO",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "forms-receipts-noreply@google.com",
+   "subject": "Thanks for filling out this form: BUSINESS STRATEGY LAB - SUBMISSIONS ",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@gradnext.co",
+   "subject": "Invitation: gradnext Case session: Vyom Bhatnagar x Arushi Gupta @ Tue Dec 15, 2026 2:30pm - 3:15pm (IST) (vyom_bhatnaga",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Booked: Case session, Tue 15 Dec 2026, 02:30 PM IST",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "welcome@zenrows.com",
+   "subject": "Choose how you want to use Fetch\u00a0",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83d\udc40 Google's AI Shows You How, Live",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Your Case session feedback is ready",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "careerprep@mesaschool.co",
+   "subject": "Updated invitation: [Offline] BSL Demo Day | Superliving 2 | Room- 2M (2nd Fl... @ Mon Dec 14, 2026 10am - 10:30am (IST)",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "careerprep@mesaschool.co",
+   "subject": "Updated invitation: [Offline] BSL Demo Day | Superliving 2 | Room- 2J (2nd Fl... @ Mon Dec 14, 2026 10am - 10:30am (IST)",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "First Principles: Becoming the kind of person who doesn\u2019t make decisions",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "vyom.bhatnagar16@gmail.com",
+   "subject": "[E2E-001] Reminder: E2E Loop Test",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "vyom.bhatnagar16@gmail.com",
+   "subject": "[INV-902] Reminder: Your Reply Test",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "How Walmart rebuffed Flipkart\u2019s CEO, the Indian farm robot making it big in the US, Atomberg\u2019s bet on R&D, and more",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "A new access token was created on your Mesa - Nexus account",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "support@alpaca.markets",
+   "subject": "Verify your Alpaca account",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "app@mail.alpaca.markets",
+   "subject": "Welcome to Alpaca",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "ant.wilson@supabase.com",
+   "subject": "Your Supabase Project vyomverse is going to be paused.",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "notification@slack-mail.com",
+   "subject": "Your invitation from Mindcase expires in 11 days",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hello-elite@mail.alpaca.markets",
+   "subject": "Prediction markets are now in paper trading at Alpaca",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "app@mail.alpaca.markets",
+   "subject": "Equity options extended hours now available via Alpaca's Trading API",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "posts-recaps@mail.instagram.com",
+   "subject": "See what mesa.school and 8 others shared",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "alerts@email.neon.tech",
+   "subject": "You've used 86% of your monthly public network transfer",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83d\ude93 Bad Boys 5 Gets AI Help",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "What India\u2019s retail giants need to fend off imminent irrelevance: a Walmart-style resurgence",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "onboarding@resend.dev",
+   "subject": "Your week in rooms \u00b7 7 registrations close this week, 14 Dec",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "learning@mesaschool.co",
+   "subject": "AI hackathons this week: 25 open, 1 new",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "Inside the rise and crash of vibe-coding startup Rocket",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Reset your gradnext password",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "googleplay-noreply@google.com",
+   "subject": "Upcoming changes to Google Play purchase verification",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "vyom.bhatnagar16@gmail.com",
+   "subject": "Creator outreach summary",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "vyom.bhatnagar16@gmail.com",
+   "subject": "Creator outreach summary",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Reminder: Case session in 24 hours",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "sanya.kumari@apify.com",
+   "subject": "Your free $5 is back. Get fresh data today.",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "ant.wilson@supabase.com",
+   "subject": "Your Supabase Project vyomverse has been paused.",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "unread-messages@mail.instagram.com",
+   "subject": "From aa18dit and 1 other: 2 unread messages",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "james@mail.hunter.io",
+   "subject": "Only 4% of cold emails do this",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Invitation: Shradha Shrishrimal <> Vyom Bhatnagar @ Tue Dec 15, 2026 5:30pm - 6pm (IST) (vyom_bhatnagar@pg27.mesaschool.",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@gradnext.co",
+   "subject": "Updated invitation: gradnext Case session: Vyom Bhatnagar x Arushi Gupta @ Thu Dec 17, 2026 2:30pm - 3:15pm (IST) (vyom_",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Moved: Case session, now Thu 17 Dec 2026, 02:30 PM IST",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "fred@fireflies.ai",
+   "subject": "It\u2019s here: Fireflies Scheduler \ud83d\udcc5",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\u26a1 ChatGPT Clicks as Fast as You Talk",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "IRCTC tries to woo Taj and Oberoi as passengers skip train meals",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@survey.wework.com",
+   "subject": "Reminder: WeWork Salarpuria Symbiosis wants to hear from you",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "info@the-ken.com",
+   "subject": "Cyberattacks reach the factory floor: why Dabur, Grasim, and JK Cement don't want to be caught unawares",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "welcome@zenrows.com",
+   "subject": "Your first Zenrows request takes a minute",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "support@readme.com",
+   "subject": "Here\u2019s your documentation login link!",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Canceled event: Available \u2014 Shradha Shrishrimal (Mentor slot) @ Tue Dec 15, 2026 5:30pm - 6pm (IST) (vyom_bhatnagar@pg27",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "no-reply@accounts.google.com",
+   "subject": "Security alert",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-15",
+   "from": "vyom_bhatnagar@pg27.mesaschool.co",
+   "subject": "Anchorline pilot: test",
+   "result": "ignored: not a verified email from the investment head"
+  }
+ ],
+ "skips": [],
+ "costs": {},
+ "equity": {
+  "2026-12-15": 100000.0
+ },
+ "errors": [],
+ "reports": [
+  "2026-12-15"
+ ],
+ "reviewed": {},
+ "config": {
+  "position_pct": 0.045,
+  "stop_pct": 0.04,
+  "target_pct": 0.06,
+  "exit_day": 2,
+  "max_stock_pct": 0.1,
+  "max_new_per_day": 8,
+  "max_open": 20,
+  "min_score": 0.5,
+  "max_chase": 0.08,
+  "min_cash_pct": 0.01,
+  "paused": false,
+  "sell_all": false,
+  "blocked": [],
+  "rules": ""
+ },
+ "last_report": {
+  "date": "2026-12-15",
+  "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
+ },
+ "updated": "2026-12-15T14:21:48+00:00"
 }
