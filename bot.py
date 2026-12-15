@@ -528,7 +528,7 @@ def report_text(s, equity, last_session):
     lines += ["", "SOLD"]
     lines += [f"- {x['symbol']}: {x['exit_reason']}, {x['pnl']:+,.2f} USD ({x['excess']:+.2%} against the market). "
               f"Source {x['source']} now trusted {x['trust_after']:.2f}." for x in sold] or ["- Nothing."]
-    lines += ["", "STILL HELD"] + ([f"- {x['symbol']} since {x['entry_date']}: {x['headline']}"
+    lines += ["", "STILL HELD"] + ([f"- {x['symbol']} x{x['qty']:g}, open since {x['entry_date']} (sold by trading day {s['config']['exit_day'] + 1}): {x['headline']}"
                                     for x in t if x["status"] == "open"] or ["- Nothing."])
     mails = [m for m in s["changes"] if m["date"] >= since]
     if mails:
@@ -536,6 +536,7 @@ def report_text(s, equity, last_session):
     errors = [e for e in s["errors"] if e["date"] >= since]
     if errors:
         lines += ["", f"PROBLEMS: {len(errors)} errors since the last report, latest: {errors[-1]['where']}: {errors[-1]['error']}"]
+    lines += ["", "Sent by the system's own account: " + os.environ.get("EMAIL_USER", "(not set)")]
     if os.getenv("DASHBOARD_URL"):
         lines += ["", "Dashboard: " + os.environ["DASHBOARD_URL"]]
     return "\n".join(lines)
