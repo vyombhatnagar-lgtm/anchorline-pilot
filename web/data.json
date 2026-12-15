@@ -31,7 +31,35 @@
   "bz-144436785",
   "bz-144436784",
   "bz-144436783",
-  "bz-144436782"
+  "bz-144436782",
+  "bz-144436781",
+  "bz-144436780",
+  "bz-144436779",
+  "bz-144436778",
+  "bz-144436777",
+  "bz-144436776",
+  "bz-144436775",
+  "bz-144436774",
+  "bz-144436773",
+  "bz-144436772",
+  "bz-144436771",
+  "bz-144436770",
+  "bz-144436769",
+  "bz-144436768",
+  "bz-144436767",
+  "bz-144436766",
+  "bz-144436765",
+  "bz-144436764",
+  "bz-144436763",
+  "bz-144436762",
+  "sec-0000037996-26-000222-index.htm",
+  "sec-0000811589-26-000167-index.htm",
+  "sec-0001493152-26-056786-index.htm",
+  "sec-0001683168-26-009520-index.htm",
+  "sec-0001493152-26-056783-index.htm",
+  "sec-0001193125-26-496757-index.htm",
+  "sec-0001628280-26-079083-index.htm",
+  "sec-0001615165-26-000014-index.htm"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -723,10 +751,206 @@
    "headline": "Cushman & Wakefield Releases 2026 AI Cities Index",
    "why": "analyst model: Cushman & Wakefield published its AI Cities Index report.",
    "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KD",
+   "headline": "Kyndryl Launches AI-Powered Cybersecurity Service Using Anthropic's Claude Mythos",
+   "why": "evidence score 0.49 below 0.5",
+   "url": "https://www.prnewswire.com/news-releases/kyndryl-launches-security-service-for-mission-critical-systems-with-anthropics-claude-mythos-302967379.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TDC",
+   "headline": "Teradata Joins Immuta's Authorization Connect Network",
+   "why": "evidence score 0.45 below 0.5",
+   "url": "https://www.prnewswire.com/news-releases/immuta-expands-authorization-connect-the-data-authorization-layer-for-ai-agents-with-the-authorization-connect-network-302967147.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FBNC",
+   "headline": "8-K - FIRST BANCORP /NC/ (0000811589) (Filer)",
+   "why": "analyst model: First Bancorp declared a regular cash dividend of $0.24 per share.",
+   "url": "https://www.sec.gov/Archives/edgar/data/811589/000081158926000167/0000811589-26-000167-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GM",
+   "headline": "8-K - General Motors Co (0001467858) (Filer)",
+   "why": "analyst model: General Motors announced executive leadership appointments and role changes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LFTO",
+   "headline": "Liftoff Mobile Announces New Enhancements to GameRefinery Platform",
+   "why": "analyst model: Company announced platform enhancements and new intelligence features.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "F-PD",
+   "headline": "8-K - FORD MOTOR CO (0000037996) (Filer)",
+   "why": "analyst model: Ford amended a credit agreement to extend loan commitments and maturity dates.",
+   "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000222/0000037996-26-000222-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MMTXW",
+   "headline": "8-K - Miluna Acquisition Corp (0002077033) (Filer)",
+   "why": "analyst model: Postponement of a shareholder meeting regarding a business combination.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077033/000149315226056783/0001493152-26-056783-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VERI",
+   "headline": "8-K - Veritone, Inc. (0001615165) (Filer)",
+   "why": "analyst model: Veritone entered exchange agreements to refinance maturing convertible notes into term loans and warrants.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615165/000161516526000014/0001615165-26-000014-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BFH",
+   "headline": "Bank of America Securities Maintains Buy Rating on Bread Financial, Raises Price Target",
+   "why": "analyst model: Analyst price target increase and rating maintenance.",
+   "url": "https://www.moomoo.com/ja/news/post/1007630774/bofa-securities-maintains-bread-financial-bfhus-with-buy-rating-raises"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ARQT",
+   "headline": "Frank Watanabe, CEO of Arcutis Biotherapeutics, Nominated to ProQR Therapeutics Board",
+   "why": "analyst model: Nomination of an executive to another company's board of directors.",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318171/proqr-announces-nomination-of-frank-watanabe-to-its-board-of-directors"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CLDX",
+   "headline": "Celldex Therapeutics Names Robert Mecca as Chief Financial Officer",
+   "why": "analyst model: Appointment of a new Chief Financial Officer.",
+   "url": "https://www.nasdaq.com/articles/celldex-names-robert-mecca-cfo"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FFR",
+   "headline": "8-K - FF EAI Robotics Ecosystem Inc. (0001460702) (Filer)",
+   "why": "analyst model: Small private placement of stock to executives with dilutive features.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226056786/0001493152-26-056786-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NEOVW",
+   "headline": "8-K - NeoVolta Inc. (0001748137) (Filer)",
+   "why": "analyst model: Registered direct offering of common stock and warrants resulting in dilution.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/0001683168-26-009520-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AIN",
+   "headline": "8-K - ALBANY INTERNATIONAL CORP /DE/ (0000819793) (Filer)",
+   "why": "analyst model: Hosting of an investor-analyst day event.",
+   "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079083/0001628280-26-079083-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SF",
+   "headline": "Stifel Initiates Coverage of Avalyn Pharma with Buy Rating",
+   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
+   "url": "https://www.marketscreener.com/news/stifel-initiates-avalyn-pharma-at-buy-with-68-price-target-ce7850dfd988f12c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SF",
+   "headline": "Stifel Initiates Coverage of Ocular Therapeutix with Buy Rating",
+   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
+   "url": "https://www.marketscreener.com/news/stifel-initiates-ocular-therapeutix-at-buy-with-31-price-target-ce7850dfd988f722"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SF",
+   "headline": "Stifel Initiates Coverage of Pharvaris with Buy Rating",
+   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
+   "url": "https://www.marketscreener.com/news/stifel-initiates-pharvaris-at-buy-with-59-price-target-ce7850dfd988f62c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RJF",
+   "headline": "Raymond James Initiates Coverage on HCI Group",
+   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
+   "url": "https://www.marketscreener.com/news/raymond-james-initiates-hci-at-outperform-with-210-price-target-ce7850ded081f42d"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RJF",
+   "headline": "Raymond James Adjusts Price Target on Humana",
+   "why": "analyst model: Price target adjustment by an analyst.",
+   "url": "https://www.marketscreener.com/news/raymond-james-adjusts-price-target-on-humana-to-550-from-520-maintains-strong-buy-rating-ce7850ded081f321"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RJF",
+   "headline": "Raymond James Downgrades Four Corners Property Trust",
+   "why": "analyst model: Analyst rating downgrade.",
+   "url": "https://www.marketscreener.com/news/raymond-james-downgrades-four-corners-property-trust-to-market-perform-from-outperform-ce7850ded08aff20"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "GOLF",
+   "headline": "Ladenburg Thalmann Initiates Acushnet at Buy With $100 Price Target",
+   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
+   "url": "https://www.marketscreener.com/news/ladenburg-thalmann-initiates-acushnet-at-buy-with-100-price-target-ce7850dfd988f020"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CARG",
+   "headline": "CarGurus Releases Research on Consumer Pricing Transparency Awareness",
+   "why": "analyst model: Publication of consumer research survey results.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421611/0/en/cargurus-research-3-in-4-shoppers-aren-t-aware-of-new-us-guidelines-making-car-pricing-more-transparent.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "TGTX",
+   "headline": "BofA Adjusts Price Target on TG Therapeutics to $25 From $21, Keeps Underperform Rating",
+   "why": "analyst model: Analyst price target update with an Underperform rating.",
+   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-tg-therapeutics-to-25-from-21-keeps-underperform-rating-ce7850dfd98cf12c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CGNX",
+   "headline": "Goldman Sachs Adjusts Cognex Price Target",
+   "why": "analyst model: Analyst price target reduction.",
+   "url": "https://www.moomoo.com/hans/news/post/1007649847"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SM",
+   "headline": "Scotiabank Lowers Price Target for SM Energy",
+   "why": "analyst model: Analyst price target cut.",
+   "url": "https://www.moomoo.com/ja/news/flash/1007637882/sm-energy-co-scotiabank-cuts-target-price-to-36-from"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AEE",
+   "headline": "Morgan Stanley Adjusts Price Target on Ameren to $114 From $119",
+   "why": "analyst model: Analyst price target reduction.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-ameren-to-114-from-119-keeps-equalweight-rating-ce7850dfd88cf324"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "UDR",
+   "headline": "Huntington Securities Initiates Coverage of UDR with 'Outperform' Rating",
+   "why": "analyst model: Analyst coverage initiation without new fundamental company facts.",
+   "url": "https://www.moomoo.com/hans/news/post/1007621162"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NRG",
+   "headline": "Jefferies & Co. Adjusts NRG Energy Price Target",
+   "why": "analyst model: Analyst price target increase.",
+   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-nrg-energy-price-target-to-120-from-116-ce7850dfd98ff223"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0075991
+  "2026-12-15": 0.0159704
  },
  "equity": {
   "2026-12-15": 100000.0
@@ -747,7 +971,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 30
+  "2026-12-15": 58
  },
  "config": {
   "position_pct": 0.045,
@@ -769,5 +993,13 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T15:15:01+00:00"
+ "updated": "2026-12-15T15:29:04+00:00",
+ "series": [
+  {
+   "t": "2026-12-15T15:28+00:00",
+   "equity": 100000.0,
+   "spy": 695.55
+  }
+ ],
+ "prices": {}
 }
