@@ -434,7 +434,29 @@
   "bz-144819341",
   "bz-144819340",
   "bz-144819339",
-  "bz-144819338"
+  "bz-144819338",
+  "bz-144819337",
+  "bz-144819336",
+  "bz-144819335",
+  "bz-144819334",
+  "bz-144819333",
+  "bz-144819332",
+  "bz-144819331",
+  "bz-144819330",
+  "bz-144819329",
+  "bz-144819328",
+  "bz-144819327",
+  "bz-144819326",
+  "bz-144819325",
+  "bz-144819324",
+  "bz-144819323",
+  "bz-144819322",
+  "bz-144819321",
+  "bz-144819320",
+  "bz-144819319",
+  "bz-144819318",
+  "sec-0001096906-26-001982-index.htm",
+  "sec-0001493152-26-056828-index.htm"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -924,160 +946,6 @@
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "NEE",
-   "headline": "Morgan Stanley Adjusts NextEra Energy Price Target to $115",
-   "why": "analyst model: Morgan Stanley lowered its price target on NextEra Energy.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-nextera-energy-price-target-to-115-from-117-maintains-overweight-rating-ce7850dfd88cf325"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "MPC",
-   "headline": "Morgan Stanley Adjusts Price Target on Marathon Petroleum",
-   "why": "analyst model: Morgan Stanley lowered its price target on Marathon Petroleum.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marathon-petroleum-to-395-from-458-ce7850dfd88ffe20"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "HOOD",
-   "headline": "Deutsche Bank Adjusts Robinhood Markets Price Target to $85 From $115",
-   "why": "analyst model: Deutsche Bank significantly lowered its price target on Robinhood Markets.",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-robinhood-markets-price-target-to-85-from-115-ce7850dfd88efe22"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "KKR",
-   "headline": "Deutsche Bank Adjusts Price Target on KKR to $112 From $115",
-   "why": "analyst model: Deutsche Bank lowered its price target on KKR & Co.",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-kkr-to-112-from-115-ce7850dfd881f325"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VLO",
-   "headline": "Morgan Stanley Adjusts Price Target for Valero Energy",
-   "why": "analyst model: Morgan Stanley lowered its price target on Valero Energy significantly.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/valero-energy-corporation-morgan-stanley-gibt-neutrale-einschaetzung-ce7850dfd880f521"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TITC",
-   "headline": "Eurobank Equities Adjusts Titan S.A. Target Price",
-   "why": "analyst model: Eurobank Equities lowered its target price for Titan S.A.",
-   "url": "https://www.euro2day.gr/news/market/article/2384904/eurobank-equities-kovei-thn-timhstoho-gia-titan-al.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "LLY",
-   "headline": "Tampa General Hospital Amends Lawsuit Against Eli Lilly Over 340B Discounts",
-   "why": "analyst model: Tampa General Hospital amended a lawsuit against Eli Lilly, which is negative legal news.",
-   "url": "https://www.rava.com/noticias?ticker=LLY"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NOK",
-   "headline": "Nokia Announces New Energy Efficiency Initiatives for Network Solutions",
-   "why": "analyst model: Nokia announced general energy efficiency initiatives and research updates without immediate financial catalysts.",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70392279-nokia-is-helping-customers-improve-energy-efficiency-through-more-efficient-networks-200.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NOK",
-   "headline": "Nokia Reportedly Plans 205 Job Cuts in Finland",
-   "why": "analyst model: Nokia is planning 205 job cuts in Finland, which is an operational reduction rather than a direct growth catalyst.",
-   "url": "https://www.marketscreener.com/news/nokia-reportedly-plans-205-job-cuts-in-finland-ce7850ded18bf521"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "DIS",
-   "headline": "BofA Securities Raises Price Target on The Walt Disney Company",
-   "why": "analyst model: BofA Securities raised its price target on The Walt Disney Company, which is analyst chatter without new fundamental company events.",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-walt-disney-to-195-from-135-maintains-buy-rating-ce7850dfdb8bff21"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SHW",
-   "headline": "Goldman Sachs Adjusts Sherwin-Williams Price Target to $425 From $400",
-   "why": "analyst model: Goldman Sachs raised its price target on The Sherwin-Williams Company, which is analyst commentary.",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-sherwin-williams-price-target-to-425-from-400-ce7850dfdb8bf52c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "ICE",
-   "headline": "Deutsche Bank Adjusts Price Target on Intercontinental Exchange to $203 From $192",
-   "why": "analyst model: Deutsche Bank raised its price target on Intercontinental Exchange.",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-intercontinental-exchange-to-203-from-192-ce7850dfd881f520"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "GILD",
-   "headline": "Morgan Stanley Adjusts Price Target on Gilead Sciences to $198 From $183",
-   "why": "analyst model: Morgan Stanley raised its price target on Gilead Sciences.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-gilead-sciences-to-198-from-183-ce7850dfdb89f42c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "KKR",
-   "headline": "Ownership Works Appoints Libbi Lee to Lead European Expansion",
-   "why": "analyst model: Ownership Works appointed a Managing Director for European expansion, which is minor news for KKR.",
-   "url": "https://www.prnewswire.com/news-releases/ownership-works-appoints-former-mckinsey-partner-libbi-lee-to-lead-european-expansion-302962521.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "METSO",
-   "headline": "Barclays upgrades Metso rating to 'neutral'",
-   "why": "analyst model: Barclays upgraded Metso's rating to neutral.",
-   "url": "https://www.finanzen.at/nachrichten/aktien/aktien-im-fokus-nordex-und-knorr-bremse-als-ki-alternativen-gesucht-1036842003"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "REGN",
-   "headline": "Morgan Stanley Adjusts Price Target for Regeneron Pharmaceuticals",
-   "why": "analyst model: Morgan Stanley adjusted its price target for Regeneron Pharmaceuticals.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-regeneron-pharmaceuticals-to-897-from-855-ce7850dfdb89f422"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CEG",
-   "headline": "Morgan Stanley Adjusts Constellation Energy Price Target to $400",
-   "why": "analyst model: Morgan Stanley raised its price target for Constellation Energy.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-constellation-energy-pt-to-400-from-393-maintains-overweight-rating-ce7850dfd88cf723"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VRTX",
-   "headline": "Morgan Stanley Adjusts Vertex Pharmaceuticals Price Target to $664",
-   "why": "analyst model: Morgan Stanley updated its price target for Vertex Pharmaceuticals.",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-vertex-pharmaceuticals-price-target-to-664-from-660-ce7850dfd881f522"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VLO",
-   "headline": "RBC Capital Markets Identifies Valero Energy as Well-Positioned in Refining Sector",
-   "why": "analyst model: RBC Capital Markets highlighted Valero Energy as well-positioned, which is analyst commentary.",
-   "url": "https://www.marketscreener.com/news/valero-energy-is-best-positioned-to-capture-refining-strength-rbc-capital-markets-says-ce7850dfdb8af72c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "MRSH",
-   "headline": "Marsh & McLennan Companies to Remove 'McLennan' from Legal Name",
-   "why": "analyst model: Marsh & McLennan is shortening its legal name to Marsh, a branding update with no direct financial impact.",
-   "url": "https://www.marketscreener.com/news/marsh-to-drop-mclennan-from-legal-name-ce7850dfdb8af22c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TXN",
-   "headline": "Texas Instruments to Present at CES 2027 Foundry Program",
-   "why": "analyst model: Texas Instruments scheduled a presentation at an upcoming conference, which is routine corporate marketing.",
-   "url": "http://www.airtimes.my/pr-newswire/?rkey=20261215MS19915&filter=15583"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TD",
-   "headline": "TD Bank Reports on Canadian Housing Starts for November 2026",
-   "why": "analyst model: TD Bank published macroeconomic commentary on Canadian housing starts.",
-   "url": "https://www.marketscreener.com/news/canada-s-housing-starts-rise-in-november-but-recovery-remains-weak-td-says-ce7850dfdb89f420"
-  },
   {
    "date": "2026-12-15",
    "symbol": "COST",
@@ -2323,13 +2191,167 @@
    "headline": "RBC Capital Markets Initiates Coverage on CNO Financial Group",
    "why": "daily buy limit reached",
    "url": "https://www.marketscreener.com/news/cno-financial-s-middle-income-focus-supports-growth-outlook-rbc-says-ce7850dfdb8af624"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SOARW",
+   "headline": "8-K - SOAR AI, Inc. (0001853070) (Filer)",
+   "why": "analyst model: Filing of an updated investor presentation is routine and not an immediate catalyst.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226056828/0001493152-26-056828-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "OGE",
+   "headline": "Morgan Stanley Adjusts Price Target on OGE Energy to $50 From $51",
+   "why": "analyst model: Analyst price target reduction without new operational facts.",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-oge-energy-to-50-from-51-keeps-equalweight-rating-ce7850dfd88cfe26"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "OTTR",
+   "headline": "Otter Tail Corporation Foundation Donates $1 Million to Combat Food Insecurity",
+   "why": "analyst model: Charitable foundation donation does not drive short-term stock outperformance.",
+   "url": "https://www.businesswire.com/newsroom"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ERAS",
+   "headline": "BofA Securities Adjusts Price Target on Erasca to $22",
+   "why": "analyst model: Analyst price target adjustment with a neutral rating.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/erasca-inc-bofa-securities-gibt-eine-neutrale-bewertung-ab-ce7850dfd88df52c"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RHI",
+   "headline": "Analyst Stephanie Moore Adjusts Price Target for Robert Half",
+   "why": "analyst model: Analyst downgrade and price target cut.",
+   "url": "https://www.moomoo.com/hans/news/post/1007636980/jefferies-maintains-robert-half-rhius-with-sell-rating-cuts-target"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CRT.UN",
+   "headline": "CT REIT Declares Distribution for December 2026",
+   "why": "analyst model: Routine monthly REIT distribution declaration.",
+   "url": "https://www.newswire.ca/fr/news-releases/la-fiducie-de-placement-ct-reit-declare-une-distribution-pour-la-periode-du-1erau-31-decembre-2026-820053596.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ESNT",
+   "headline": "UBS Adjusts Price Target on Essent Group to $66 From $63",
+   "why": "analyst model: Analyst price target update with a neutral rating.",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-essent-to-66-from-63-maintains-neutral-rating-ce7850dfd88ff02d"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CNS",
+   "headline": "Cohen & Steers Capital Management Files Form 8.3 Disclosure Regarding Prologis, Inc.",
+   "why": "analyst model: Routine Form 8.3 regulatory ownership disclosure.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70391610-cohen-steers-capital-management-inc-form-8-3-prologis-inc-008.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MUR",
+   "headline": "Goldman Sachs Maintains Hold Rating on Murphy Oil and Lowers Price Target",
+   "why": "analyst model: Analyst price target cut with a hold rating.",
+   "url": "https://www.moomoo.com/hans/news/post/1007637108/goldman-sachs-maintains-murphy-oil-murus-with-hold-rating-cuts"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MAT",
+   "headline": "Mattel Recognized in Newsweek's America's Greatest Workplaces for Culture & Belonging 2027",
+   "why": "analyst model: Workplace culture award inclusion.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421977/0/en/newsweek-names-america-s-greatest-workplaces-for-culture-belonging-2027.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FHI",
+   "headline": "Federated Hermes Announces Availability of Monthly Portfolio Data for Premier Municipal Income Fund",
+   "why": "analyst model: Routine monthly portfolio data availability.",
+   "url": "https://www.prnewswire.com/news-releases/month-end-portfolio-data-now-available-for-federated-hermes-premier-municipal-income-fund-302967966.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MC",
+   "headline": "Moelis & Company Acts as Financial Adviser in Capricorn Acquisition",
+   "why": "analyst model: Advisory role on an acquisition closing does not generate direct corporate financial upside for the advisor's stock.",
+   "url": "https://www.investegate.co.uk/announcement/rns/capricorn-energy--cne/de-listing-and-cancellation-of-capricorn-shares/9925196"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "PJT",
+   "headline": "PJT Partners Advises on Completion of Capricorn Acquisition",
+   "why": "analyst model: Advisory role on an completed acquisition.",
+   "url": "https://www.investegate.co.uk/announcement/rns/capricorn-energy--cne/de-listing-and-cancellation-of-capricorn-shares/9925196"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IOVA",
+   "headline": "Iovance Biotherapeutics Presents New Clinical Data at ESMO-IO 2026",
+   "why": "analyst model: Presentation of clinical data at a conference is routine scientific communication rather than a definitive near-term catalyst.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421534/0/en/iovance-highlights-til-platform-and-next-generation-interleukin-2-il-2-approach-at-esmo-immuno-oncology-advanced-therapies-congress-2026.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KGS",
+   "headline": "DOJ Declines to Prosecute Kodiak Gas Services, Inc. Following Voluntary Self-Disclosure",
+   "why": "analyst model: DOJ declination to prosecute involving a financial forfeiture.",
+   "url": "https://natlawreview.com/article/doj-declines-prosecute-kodiak-gas-services-first-corporate-resolution-combining"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SRRK",
+   "headline": "BioNTech Completes Purchase of Priority Review Voucher from Scholar Rock",
+   "why": "daily buy limit reached",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/4investors.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BHIC",
+   "headline": "8-K - BioScience Health Innovations, Inc. (0001784440) (Filer)",
+   "why": "daily buy limit reached",
+   "url": "https://www.sec.gov/Archives/edgar/data/1784440/000109690626001982/0001096906-26-001982-index.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SNEX",
+   "headline": "StoneX Payments Partners with South Korea's iM Bank for Cross-Border Payments",
+   "why": "daily buy limit reached",
+   "url": "https://cxp.asia/2026/12/15/im-bank-appoints-stonex-payments-to-expand-global-cross-border-payment-capabilities/"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VSH",
+   "headline": "Vishay Intertechnology Introduces New High Precision Thin Film Wraparound Chip Resistor",
+   "why": "analyst model: Routine product launch of a new chip resistor.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421932/0/en/vishay-intertechnology-thin-film-chip-resistor-combines-high-power-and-precision-enables-efficient-use-of-board-space.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FMCC",
+   "headline": "Gateless Integrates Self-Employed Income Calculations with Freddie Mac API",
+   "why": "analyst model: Software integration update with Freddie Mac API.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421625/0/en/gateless-integrates-with-the-freddie-mac-income-calculator-api.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LION",
+   "headline": "2026 Ebony Power 100 Gala to Air on Ebony TV by Lionsgate",
+   "why": "analyst model: Broadcasting agreement for a gala event is minor promotional news.",
+   "url": "https://www.prnewswire.com/news-releases/2026-ebony-power-100-gala-hosted-by-tisha-campbell-to-air-sunday-january-17-exclusively-on-ebony-tv-by-lionsgate-302967996.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MTN",
+   "headline": "Vail Resorts Announces Advance Purchase Savings for Lift Tickets",
+   "why": "analyst model: Routine promotional advance purchase discount for lift tickets.",
+   "url": "https://www.prnewswire.com/news-releases/plan-ahead-and-save-more-than-100-per-lift-ticket-at-north-americas-most-iconic-mountain-resorts-302968056.html"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0739736
+  "2026-12-15": 0.0797365
  },
  "equity": {
-  "2026-12-15": 99605.69
+  "2026-12-15": 99662.78
  },
  "errors": [
   {
@@ -2387,7 +2409,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 272
+  "2026-12-15": 294
  },
  "config": {
   "position_pct": 0.045,
@@ -2409,7 +2431,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T19:07:22+00:00",
+ "updated": "2026-12-15T19:18:02+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -2515,6 +2537,11 @@
    "t": "2026-12-15T19:07+00:00",
    "equity": 99605.69,
    "spy": 691.64
+  },
+  {
+   "t": "2026-12-15T19:17+00:00",
+   "equity": 99662.78,
+   "spy": 692.96
   }
  ],
  "prices": {
@@ -2582,6 +2609,10 @@
    [
     "2026-12-15T19:07+00:00",
     168.44
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    168.28
    ]
   ],
   "IOT": [
@@ -2640,6 +2671,10 @@
    [
     "2026-12-15T19:07+00:00",
     41.185
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    41.06
    ]
   ],
   "KLAR": [
@@ -2686,6 +2721,10 @@
    [
     "2026-12-15T19:07+00:00",
     14.465
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    14.48
    ]
   ],
   "NBIS": [
@@ -2732,6 +2771,10 @@
    [
     "2026-12-15T19:07+00:00",
     86.19
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    86.08
    ]
   ],
   "MLTX": [
@@ -2774,6 +2817,10 @@
    [
     "2026-12-15T19:07+00:00",
     14.29
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    14.24
    ]
   ],
   "IRMD": [
@@ -2804,6 +2851,10 @@
    [
     "2026-12-15T19:07+00:00",
     82.395
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    83
    ]
   ],
   "LYEL": [
@@ -2834,6 +2885,10 @@
    [
     "2026-12-15T19:07+00:00",
     13.75
+   ],
+   [
+    "2026-12-15T19:17+00:00",
+    13.75
    ]
   ],
   "PVLA": [
@@ -2863,6 +2918,10 @@
    ],
    [
     "2026-12-15T19:07+00:00",
+    170.4
+   ],
+   [
+    "2026-12-15T19:17+00:00",
     170.4
    ]
   ]
