@@ -39,6 +39,42 @@
    "spy_entry": 694.6,
    "entry_price": 41.957333,
    "filled": true
+  },
+  {
+   "id": "al-cab05080de89887dcff9",
+   "news_id": "bz-144634915",
+   "symbol": "NBIS",
+   "qty": 51,
+   "source": "benzinga/analyst",
+   "confidence": 0.65,
+   "score": 0.488,
+   "trust": 0.75,
+   "headline": "New Street Research Initiates Coverage of Nebius Group with Buy Rating",
+   "url": "https://www.marketscreener.com/news/new-street-initiates-nebius-at-buy-ce7850dfd988f12d",
+   "published": "2026-12-15T17:02:42Z",
+   "reason": "New coverage initiation with a 'Buy' rating by New Street Research can drive short-term institutional buying interest in Nebius Group.",
+   "order_id": "bd63bcc0-7f1e-466e-afea-c1da74dea186",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 694.32
+  },
+  {
+   "id": "al-580bdf4fb7284e6b07f2",
+   "news_id": "bz-144634920",
+   "symbol": "KLAR",
+   "qty": 306,
+   "source": "benzinga/contract",
+   "confidence": 0.6,
+   "score": 0.45,
+   "trust": 0.75,
+   "headline": "Klarna Partners with UATP to Expand Flexible Payment Options to Airlines",
+   "url": "https://www.prnewswire.com/news-releases/uatp-and-citcon-bring-klarnas-flexible-payment-options-to-airlines-302967330.html",
+   "published": "2026-12-15T17:02:46Z",
+   "reason": "Klarna has launched its payment services across the global UATP network, providing airlines with installment options which could expand its transaction volume.",
+   "order_id": "26bc8a0e-e427-401c-b5bc-73a352da9032",
+   "status": "open",
+   "entry_date": "2026-12-15",
+   "spy_entry": 694.32
   }
  ],
  "trust": {},
@@ -160,7 +196,37 @@
   "bz-144592118",
   "bz-144592117",
   "bz-144592116",
-  "bz-144592115"
+  "bz-144592115",
+  "bz-144636412",
+  "bz-144634928",
+  "bz-144634927",
+  "bz-144634926",
+  "bz-144634925",
+  "bz-144634924",
+  "bz-144634923",
+  "bz-144634922",
+  "bz-144634921",
+  "bz-144634920",
+  "bz-144634919",
+  "bz-144634918",
+  "bz-144634917",
+  "bz-144634916",
+  "bz-144634915",
+  "bz-144634914",
+  "bz-144634913",
+  "bz-144634912",
+  "bz-144634911",
+  "bz-144634910",
+  "bz-144634909",
+  "bz-144634908",
+  "bz-144634907",
+  "bz-144634906",
+  "bz-144634905",
+  "bz-144634904",
+  "bz-144634903",
+  "bz-144634902",
+  "bz-144634901",
+  "bz-144634900"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1454,13 +1520,209 @@
    "headline": "Sidetrade Announces 2027 Financial Calendar",
    "why": "analyst model: Indicative financial calendar release for the upcoming fiscal year.",
    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421334/0/en/sidetrade-2027-financial-calendar.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CEC",
+   "headline": "JD.com Launches Public Delisting Offer for CECONOMY AG",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421436/0/en/jd-com-announces-public-delisting-acquisition-offer-for-ceconomy-ag.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "HOLN",
+   "headline": "Holcim Wins Carbon Contract for Difference for German Carbon Capture Project",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.marketscreener.com/news/holcim-wins-up-to-eur1-98-billion-carbon-contract-for-difference-for-german-project-ce7850dfdb8cf525"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NBIS",
+   "headline": "AIB Data Centers Advances CLT1 Project with Nebius as Colocation Partner",
+   "why": "already held",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421524/0/en/aib-data-centers-receives-approvals-for-clt1-construction-permits-and-development-agreements-for-three-additional-data-centers-in-spartanburg-county.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BC8",
+   "headline": "Bechtle Launches AI Factory in Nuremberg",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/4investors.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SWEC.B",
+   "headline": "Sweco to Potentially Double Geotechnical Operations in Denmark",
+   "why": "analyst model: Sweco announced potential plans to expand operations, but plans and targets lack the immediate impact of signed contracts or closed deals.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F10_c73ac966-35c6-4e22-be3d-19d4859c62f6"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ALO",
+   "headline": "Alstom Begins Testing of First Avelia Stream Train for Italo",
+   "why": "analyst model: Alstom has begun dynamic testing for the first Avelia Stream train for Italo, which is an operational milestone rather than an immediate revenue-generating cata",
+   "url": "https://www.milanofinanza.it/news/italo-primo-treno-avelia-stream-lascia-lo-stabilimento-alstom-al-via-i-test-in-repubblica-ceca-202612151522324161"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "PNDX.B",
+   "headline": "Pandox Finalizes SEK644 Million Scandic Alvik Property Sale",
+   "why": "analyst model: Pandox finalized the previously announced sale of a hotel property for SEK 644 million; since the sale was already known, market pricing has likely adjusted.",
+   "url": "https://www.marketscreener.com/news/pandox-finalizes-sek644-million-scandic-alvik-property-sale-ce7850ded08ff523"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KLAR",
+   "headline": "Klarna Group Launches One-Day Cashback Promotion",
+   "why": "analyst model: A one-day promotional cashback event is a standard marketing tactic and unlikely to materially move the stock over a multi-day period.",
+   "url": "https://www.marketscreener.com/news/klarna-group-offers-customers-higher-cashback-rates-in-one-day-promotion-ce7850dfd88ef422"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AC",
+   "headline": "Accor Completes $115 Million Rimrock Banff Transformation",
+   "why": "analyst model: Accor completed a property transformation, which is an operational finish rather than a direct financial earnings driver.",
+   "url": "https://www.einnews.com/pr_news/962639931/luxury-hotel-photographer-antonio-cuellar-and-vessel-media-capture-accor-s-115-million-rimrock-banff-transformation"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LDO",
+   "headline": "Morgan Stanley designates Leonardo as top pick in European defense sector",
+   "why": "analyst model: Morgan Stanley designating Leonardo as a preferred choice ahead of a capital markets day months away is long-term broker commentary.",
+   "url": "https://www.milanofinanza.it/news/leonardo-perche-morgan-stanley-scommette-sul-titolo-in-vista-del-capital-markets-day-del-4-marzo-202612151521209755"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "FCT",
+   "headline": "Fincantieri Hosts Coin Ceremony for Oceania Sonata",
+   "why": "analyst model: Hosting a traditional coin ceremony for a cruise ship is a symbolic milestone event rather than a financial catalyst.",
+   "url": "https://www.prnewswire.com/news-releases/oceania-cruises-celebrates-coin-ceremony-for-oceania-sonata-heralding-a-new-era-of-luxury-cruising-302967455.html"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KBC",
+   "headline": "AlphaValue/Baader Europe Upgrades KBC Group to Add",
+   "why": "analyst model: Analyst rating upgrades without accompanying earnings surprises or new fundamental data typically do not drive sustained outperformance.",
+   "url": "https://de.marketscreener.com/kurs/aktie/KBC-GROUPE-NV-5967/news/KBC-Groupe-NV-AlphaValue-Baader-Europe-erhoht-von-Verkaufen-auf-Kaufen-54951142/?utm_medium=RSS&utm_source=googlenews&utm_content=20261215"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "STM",
+   "headline": "BofA Names STMicroelectronics Analog Top Pick Among Semiconductor Stocks",
+   "why": "analyst model: Top pick designations by analysts represent broker opinion rather than corporate news catalysts.",
+   "url": "https://www.marketscreener.com/news/bofa-names-stmicroelectronics-analog-top-pick-among-semiconductor-stocks-ce7850dfdb8cf420"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "APTV",
+   "headline": "Goldman Sachs Adjusts Aptiv Price Target to $47 From $54",
+   "why": "analyst model: A price target reduction is a negative analyst update, but price target changes alone lack strong short-term predictive value.",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-aptiv-price-target-to-47-from-54-ce7850dfd98ef625"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ASSA.B",
+   "headline": "AlphaValue/Baader Europe Upgrades Assa Abloy to Add",
+   "why": "analyst model: Analyst rating upgrades are subjective opinions and do not constitute new corporate earnings or contract events.",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-assa-abloy-to-add-ce7850dfd980f020"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "KBX",
+   "headline": "Barclays Analyst Recommends Knorr-Bremse as Defensive Alternative",
+   "why": "analyst model: Recommendations to buy a stock as a defensive alternative are analyst commentary rather than corporate catalysts.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/nordex-und-knorr-bremse-aktien-gefragt-barclays-setzt-auf-werte-ohne-ki-bezug-1036842003"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ESSITY.B",
+   "headline": "Nordea Raises Target Price for Essity",
+   "why": "analyst model: Target price adjustments by analysts are broker opinions and do not directly drive immediate equity appreciation.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_2c4c9f3b-c0f5-4f82-beba-14df27013b11"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CRSP",
+   "headline": "BofA Securities Adjusts Price Target on CRISPR Therapeutics to $82 From $80, Maintains Buy Rating",
+   "why": "analyst model: Price target increases from analysts are routine updates and do not represent material company business events.",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-crispr-therapeutics-to-82-from-80-maintains-buy-rating-ce7850dfd98cf724"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "EVO",
+   "headline": "Kepler Cheuvreux Raises Price Target for Evolution",
+   "why": "analyst model: Price target revisions by brokerages are opinions and do not constitute new earnings or operational announcements.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_be8d99d4-a6ec-4254-8ee9-28d9445e8f53"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "STVN",
+   "headline": "BofA Securities Adjusts Price Target on Stevanato Group to $19",
+   "why": "analyst model: A price target cut from a bank is analyst chatter rather than a new company development.",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-stevanato-to-19-from-22-50-maintains-buy-rating-ce7850dfd98ff327"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BGN",
+   "headline": "Banca Generali Executive Discusses Wealth Advisory and Real Estate Strategy",
+   "why": "analyst model: Executive commentary and participation at industry events do not represent material company-specific catalysts.",
+   "url": "https://www.milanofinanza.it/news/immobiliare-di-pregio-la-sfida-del-passaggio-generazionale-ridisegna-il-mercato-milanese-202612151518128053"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CBK",
+   "headline": "Commerzbank Advises Against Purchasing Belgian Government Bonds",
+   "why": "analyst model: Analyst commentary advising against government bond purchases relates to macro political events rather than Commerzbank's own earnings.",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_6cc3e902-4fd6-431d-9b19-b87a486ade5b"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AHTS",
+   "headline": "AHTS Group Ltd. Announces Sale of Own Shares",
+   "why": "analyst model: Routine corporate share transactions are standard and typically do not drive short-term alpha.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_43847d00-09cb-4f27-8373-a0c85da045f1"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AD",
+   "headline": "Moody's Maintains Ahold Delhaize's Credit Rating",
+   "why": "analyst model: Moody's maintaining an existing credit rating is a confirmatory assessment rather than a positive ratings upgrade catalyst.",
+   "url": "https://www.marketscreener.com/news/moody-s-maintains-ahold-delhaize-s-rating-on-strong-business-profile-profitability-ce7850dfdb88f524"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SHB.A",
+   "headline": "Handelsbanken Raises Price Target for Electrolux Professional",
+   "why": "analyst model: Price target increases by Handelsbanken for Electrolux Professional are analyst updates without direct corporate announcements.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9dc147be-1116-4925-9c72-b8a79e5d71a8"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "CON",
+   "headline": "Continental Aktiengesellschaft: Voting Rights Notification",
+   "why": "analyst model: Standard regulatory voting rights notifications are routine compliance disclosures.",
+   "url": "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=139ba04b37baf535"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "WKL",
+   "headline": "Wolters Kluwer Releases Findings on AI Adoption in Finance",
+   "why": "analyst model: Survey findings on general AI adoption in finance are industry commentary rather than company-specific news.",
+   "url": "https://ayondo.com/en/bwr/NL0000395903/wolters-kluwer/wolters-kluwer-polling-finds-finance-sees-productivity-as-ais-top-opportunity-but-reliable-data-and-demonstrated-accuracy-come-first-20261215346946r1"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "SBNOR",
+   "headline": "Sparebanken Norge Interest Rate Adjustment",
+   "why": "analyst model: Routine interest rate adjustment notices for financial instruments are standard operational maintenance.",
+   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news"
   }
  ],
  "costs": {
-  "2026-12-15": 0.0311548
+  "2026-12-15": 0.0392277
  },
  "equity": {
-  "2026-12-15": 99993.6
+  "2026-12-15": 99980.99
  },
  "errors": [
   {
@@ -1513,7 +1775,7 @@
   "2026-12-15"
  ],
  "reviewed": {
-  "2026-12-15": 118
+  "2026-12-15": 148
  },
  "config": {
   "position_pct": 0.045,
@@ -1535,7 +1797,7 @@
   "date": "2026-12-15",
   "text": "Anchorline pilot report, 2026-12-15\nPortfolio: $100,000.00 (+0.00%). Completed trades so far: 0 of 20.\n\nBOUGHT\n- Nothing.\n  Why: no new news items were reviewed (market closed, buying paused or outside the pilot window).\n\nSOLD\n- Nothing.\n\nSTILL HELD\n- Nothing.\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-15T16:59:04+00:00",
+ "updated": "2026-12-15T17:09:34+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -1581,6 +1843,11 @@
    "t": "2026-12-15T16:58+00:00",
    "equity": 99993.6,
    "spy": 694.55
+  },
+  {
+   "t": "2026-12-15T17:09+00:00",
+   "equity": 99980.99,
+   "spy": 694.29
   }
  ],
  "prices": {
@@ -1600,6 +1867,10 @@
    [
     "2026-12-15T16:58+00:00",
     168.8
+   ],
+   [
+    "2026-12-15T17:09+00:00",
+    168.755
    ]
   ],
   "IOT": [
@@ -1610,6 +1881,10 @@
    [
     "2026-12-15T16:58+00:00",
     42.06
+   ],
+   [
+    "2026-12-15T17:09+00:00",
+    41.94
    ]
   ]
  }
