@@ -34,8 +34,11 @@ SAFER = {"position_pct": -1, "max_stock_pct": -1, "stop_pct": -1, "exit_day": -1
 def http(url, body=None, headers=None, method=None, raw=False):
     data = None if body is None else json.dumps(body).encode()
     req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        text = r.read().decode("utf-8", "replace")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            text = r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:  # name the service, or "401" alone cannot be traced to a key
+        raise RuntimeError(f"HTTP {e.code} from {urllib.parse.urlparse(url).netloc}{urllib.parse.urlparse(url).path[:40]}") from e
     return text if raw else (json.loads(text) if text else {})
 
 
