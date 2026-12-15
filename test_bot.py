@@ -122,6 +122,8 @@ def main():
     assert len(sent) == 2 and "BOUGHT" in sent[1][1]
     bot.run()
     assert len(sent) == 2, "one report a day"
+    st = bot.load()
+    assert st["series"] and {"t", "equity", "spy"} <= set(st["series"][-1]) and st["prices"], "chart data must be recorded"
     n = bot.verify_audit()
     assert n > 30 and {"fill", "exit_order", "closed", "trust_update", "report_sent"} <= \
         {json.loads(l)["kind"] for l in open(bot.audit_path())}

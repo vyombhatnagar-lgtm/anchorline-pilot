@@ -324,6 +324,18 @@ def price_of(snap):
     return snap["latestTrade"]["p"]
 
 
+def track(s, equity):
+    """Chart data for the dashboard: portfolio value, the market (SPY) and every held stock, once per pass."""
+    syms = sorted({t["symbol"] for t in s["trades"] if t["status"] == "open"} | {"SPY"})
+    snaps, stamp = snapshots(syms), datetime.now(timezone.utc).isoformat(timespec="minutes")
+    s.setdefault("series", []).append({"t": stamp, "equity": round(equity, 2), "spy": price_of(snaps["SPY"])})
+    for sym in syms:
+        if sym in snaps and sym != "SPY":
+            s.setdefault("prices", {}).setdefault(sym, []).append([stamp, price_of(snaps[sym])])
+    s["series"] = s["series"][-1500:]
+    s["prices"] = {k: v[-1500:] for k, v in s.get("prices", {}).items()}
+
+
 def reconcile(s):
     for t in [t for t in s["trades"] if t["status"] == "open"]:
         o = alpaca(f"/v2/orders/{t['order_id']}", nested="true")
@@ -585,6 +597,10 @@ def run():
                 except Exception as e:  # a mail failure must not stop the buying below; retried next pass
                     log_error(s, "report email", e)
         if clock["is_open"]:
+            try:
+                track(s, equity)  # charts only: a failure here must never stop trading
+            except Exception as e:
+                log_error(s, "chart data", e)
             exits(s, cal, equity)
             minutes = t.hour * 60 + t.minute
             buying = (START <= today() < END and 9 * 60 + 45 <= minutes <= 15 * 60 + 30
