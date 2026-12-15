@@ -271,10 +271,9 @@ function pipelineCard(m) {
 const withTitle = (t, d, kids) => [el('h2', t, {style: "font:400 22px 'DM Serif Display',Georgia,serif;margin:6px 0 2px"}), el('p', d, {class: 'note'}), ...kids];
 const PAGES = {
   overview: (m, sh) => {
-    const g = el('div', [el('div', [statCards(m, sh)], {class: 'card c9'}), intelCard(m, 'c3'), perfCard(m, sh, 'c5'), glanceCard(m), healthCard(m, 'c3'),
-      positionsCard(m, sh, 'c5'), activityCard(m, sh, 'c4'), pipelineCard(m)], {class: 'grid'});
-    g.children[0].style.gridColumn = 'span 9'; g.children[2].style.gridColumn = 'span 5'; g.children[3].style.gridColumn = 'span 4'; g.children[4].style.gridColumn = 'span 3';
-    g.children[5].style.gridColumn = 'span 5'; g.children[6].style.gridColumn = 'span 4';
+    const g = el('div', [el('div', [statCards(m, sh)], {class: 'card'}), intelCard(m, ''), perfCard(m, sh, ''), glanceCard(m), positionsCard(m, sh, ''), healthCard(m, ''), activityCard(m, sh, ''), pipelineCard(m)], {class: 'grid'});
+    const span = [[9], [3, 'span 2'], [9], [4], [5], [3], [12], [12]];
+    span.forEach(([c, r], i) => { g.children[i].style.gridColumn = 'span ' + c; if (r) g.children[i].style.gridRow = r; });
     return g;
   },
   portfolio: m => {
