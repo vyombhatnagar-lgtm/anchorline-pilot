@@ -383,7 +383,7 @@
    "id": "al-572fadba3485c7d0134a",
    "news_id": "bz-146650133",
    "symbol": "MICC",
-   "qty": 223,
+   "qty": 223.0,
    "source": "benzinga/deal",
    "confidence": 0.65,
    "score": 0.488,
@@ -395,7 +395,45 @@
    "order_id": "5f873518-bc6b-448b-840c-889902cea49a",
    "status": "open",
    "entry_date": "2026-12-17",
-   "spy_entry": 715.315
+   "spy_entry": 715.315,
+   "entry_price": 20.07,
+   "filled": true
+  },
+  {
+   "id": "al-e464b913b0afa0da6b60",
+   "news_id": "sec-0001104659-26-138146-index.htm",
+   "symbol": "STLD",
+   "qty": 22,
+   "source": "sec-8k/guidance",
+   "confidence": 0.85,
+   "score": 0.722,
+   "trust": 0.85,
+   "headline": "8-K - STEEL DYNAMICS INC (0001022671) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/0001104659-26-138146-index.htm",
+   "published": "2026-12-17T09:43:26-05:00",
+   "reason": "Steel Dynamics provided fourth quarter earnings guidance well above sequential and prior-year results.",
+   "order_id": "b1bbbdda-ca64-4c6b-aa0a-a30d6de222a9",
+   "status": "open",
+   "entry_date": "2026-12-17",
+   "spy_entry": 715.34
+  },
+  {
+   "id": "al-47116bb5f40fdbedf407",
+   "news_id": "sec-0001753926-26-002444-index.htm",
+   "symbol": "RKLB",
+   "qty": 81,
+   "source": "sec-8k/deal",
+   "confidence": 0.8,
+   "score": 0.68,
+   "trust": 0.85,
+   "headline": "8-K - Rocket Lab Corp (0001819994) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+   "published": "2026-12-17T09:24:26-05:00",
+   "reason": "Rocket Lab completed its acquisition of Iridium, issuing cash and stock considerations.",
+   "order_id": "d15d3b27-e115-4058-9e8d-f905b57683ba",
+   "status": "open",
+   "entry_date": "2026-12-17",
+   "spy_entry": 715.34
   }
  ],
  "trust": {
@@ -789,7 +827,35 @@
   "bz-146650122",
   "bz-146650121",
   "bz-146650120",
-  "bz-146650119"
+  "bz-146650119",
+  "bz-146650118",
+  "bz-146650117",
+  "bz-146650116",
+  "bz-146650115",
+  "bz-146650114",
+  "bz-146650113",
+  "bz-146650112",
+  "bz-146650111",
+  "bz-146650110",
+  "bz-146650109",
+  "bz-146650108",
+  "bz-146650107",
+  "bz-146650106",
+  "bz-146650105",
+  "bz-146650104",
+  "bz-146650103",
+  "bz-146650102",
+  "bz-146650101",
+  "bz-146650100",
+  "bz-146650099",
+  "sec-0001213900-26-130370-index.htm",
+  "sec-0001683168-26-009606-index.htm",
+  "sec-0001104659-26-138146-index.htm",
+  "sec-0001493152-26-057156-index.htm",
+  "sec-0001493152-26-057155-index.htm",
+  "sec-0001493152-26-057154-index.htm",
+  "sec-0001753926-26-002444-index.htm",
+  "sec-0001493152-26-057149-index.htm"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1454,174 +1520,6 @@
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "NETC",
-   "headline": "Netcompany Launches New Digital Tax Platform for Lithuania",
-   "why": "analyst model: Implementation of a digital platform for a state tax agency is project execution rather than a sudden earnings driver.",
-   "url": "https://www.epixeiro.gr/business-news/article/487940/netcompany-h-lithoiania-eksighkhronizei-ti-forologhiki-tis-dioikisi-aksiopoiwntas-nea-platforma-me-vasi-to-solon-tax"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "MONC",
-   "headline": "Intermonte lowers Moncler target price to 52.7 EUR",
-   "why": "analyst model: Analyst target price cut without fresh fundamental earnings catalysts.",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-intermonte-lime-tp-e-resta-outperform-202612151356023093"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SAX",
-   "headline": "Str\u00f6er SE & Co. KGaA Voting Rights Notification",
-   "why": "analyst model: Standard regulatory notification regarding voting rights and shareholdings.",
-   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-stroeer-se-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036842152"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SGSN",
-   "headline": "SGS Announces Launch of New Exporter Portal for Q1 2027",
-   "why": "analyst model: Announcement of a digital portal launch scheduled far out in Q1 2027.",
-   "url": "https://www.einpresswire.com/article/962686354/sgs-to-launch-new-exporter-portal-to-simplify-product-conformity-assessment-requests"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "BESI",
-   "headline": "Bank of America Lowers Price Target for Besi",
-   "why": "analyst model: Analyst price target reduction based on a cautious sector outlook.",
-   "url": "https://www.moomoo.com/hans/news/post/1007640602"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TEF",
-   "headline": "Telef\u00f3nica Recognized with 2026 Appian Innovation Award for Legal Operations Transformation",
-   "why": "analyst model: Company received an industry innovation award for internal legal operations.",
-   "url": "https://www.prnewswire.com/news-releases/appian-celebrates-2026-emea-innovation-award-winners-302968008.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "KIT",
-   "headline": "Kitron Announces Regional Restructuring and Management Appointments",
-   "why": "analyst model: Regional restructuring and management appointments.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421480/0/en/kitron-expands-group-management.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "YOU",
-   "headline": "YouGov Survey Reports German Public Sentiment for 2027",
-   "why": "analyst model: General macroeconomic survey about German sentiment rather than company-specific financial news.",
-   "url": "https://www.finanzen.at/nachrichten/aktien/umfrage-zu-2027-duestere-prognose-fuer-deutschland-hellere-fuer-sich-1036841429"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "N91",
-   "headline": "Ninety One Investment Director Sahil Mahtani on Market Supply Trends",
-   "why": "analyst model: General market commentary by an investment director regarding equity market supply trends.",
-   "url": "https://www.moomoo.com/hans/news/post/1007577866/the-ai-funding-frenzy-disrupts-the-20-year-supply-demand"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SSPG",
-   "headline": "RBC Capital Markets issues neutral rating on SSP Group plc",
-   "why": "analyst model: RBC Capital Markets assigned a neutral rating to SSP Group plc, which lacks positive upside catalysts.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-rbc-capital-markets-gibt-neutrale-bewertung-ab-ce7850dfd88bf526"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VCT",
-   "headline": "JPMorgan Issues Neutral Rating for Victrex plc",
-   "why": "analyst model: JPMorgan issued a neutral assessment for Victrex plc.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/victrex-plc-jpmorgan-gibt-neutrale-einschaetzung-ce7850dfd88bf524"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TT",
-   "headline": "Goldman Sachs Adjusts Price Target on Trane Technologies",
-   "why": "analyst model: Goldman Sachs lowered its price target on Trane Technologies from $556 to $499, presenting a negative sentiment.",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-trane-technologies-to-499-from-556-ce7850dfdb88f525"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TPK",
-   "headline": "Panmure Liberum Adjusts Travis Perkins 2027 Earnings Forecast",
-   "why": "analyst model: Panmure Liberum reduced its earnings forecast for Travis Perkins by 18%.",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/asktraders-com.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RZLV",
-   "headline": "Rezolve AI Extends Monroe Capital Facility and Reports $42 Million in Annualized Cost Savings",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421520/0/en/rezolve-ai-extends-monroe-capital-facility-delivers-42-million-in-annualized-cost-savings-and-expects-no-further-capital-raise-to-fund-operations.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NSCL",
-   "headline": "Nscale Explored Reverse Merger with Ionic Digital",
-   "why": "analyst model: Nscale merely explored a potential reverse merger, which is speculative and unconfirmed.",
-   "url": "https://www.moomoo.com/news/post/1007556076/energy-down-as-oil-wallows-near-lows-energy-roundup"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "OPT",
-   "headline": "Berenberg Research Reaffirms Buy Rating for Optima Health PLC",
-   "why": "analyst model: Berenberg Research reiterated an existing buy recommendation, which is generally already priced in.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/optima-health-plc-berenberg-research-bekraeftigt-seine-kaufempfehlung-ce7850dfd888fe2d"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "JUP",
-   "headline": "Jupiter Fund Management plc: Director Shareholding Notification",
-   "why": "analyst model: Routine insider share purchase by the Chair of the Board.",
-   "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-shareholding/9927324"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AXIN",
-   "headline": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 Announce Form F-4 Submission and Business Combination Amendment",
-   "why": "analyst model: Submission of a draft Form F-4 and business combination amendment is a procedural step in a SPAC merger.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421393/0/en/terra-quantum-advances-3-5-billion-transaction-and-accelerates-commercialization-of-its-quantum-technology-portfolio.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "IMCR",
-   "headline": "Immunocore Presents Phase 1/2 Clinical Data for Brenetafusp at ESMO Immuno-Oncology 2026",
-   "why": "analyst model: Presentation of early Phase 1/2 clinical data at a medical conference is standard scientific reporting rather than an immediate commercial catalyst.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421011/0/en/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a-02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentat.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "WVIA",
-   "headline": "Winvia Entertainment to Sell Romanian Online Business to GTB Global Business",
-   "why": "analyst model: Divestiture of a single online gaming operation is a standard portfolio adjustment.",
-   "url": "https://g3newswire.com/category/sports-betting/"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RWS",
-   "headline": "RWS Holdings plc Announces Board Departure",
-   "why": "analyst model: Planned departure of a non-executive director far in advance.",
-   "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/directorate-change/9925249"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VCT",
-   "headline": "Victrex plc Announces Transaction in Own Shares",
-   "why": "analyst model: Routine share buyback transactions typically do not drive significant outperformance over a 1-2 day period.",
-   "url": "https://www.investegate.co.uk/announcement/rns/victrex-plc--vct/transaction-in-own-shares/9925174"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "HAS",
-   "headline": "Hays plc Director Shareholding Disclosure",
-   "why": "analyst model: Director share acquisition via a dividend reinvestment is a routine administrative filing.",
-   "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9926784"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VIC",
-   "headline": "Victorian Plumbing Group plc Announces Share Buyback Transaction",
-   "why": "analyst model: Standard ongoing share buyback execution.",
-   "url": "https://www.investegate.co.uk/announcement/rns/victorian-plumbing-group--vic/transaction-in-own-shares/9925215"
-  },
   {
    "date": "2026-12-15",
    "symbol": "JDW",
@@ -2853,17 +2751,185 @@
    "headline": "Italian Government Golden Power Interventions in 2026",
    "why": "analyst model: Government regulatory interventions and prescriptions represent compliance constraints.",
    "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "HODO",
+   "headline": "8-K - House of Doge Inc. (0001903595) (Filer)",
+   "why": "analyst model: House of Doge terminated its letter of intent to acquire McQueen Labs and received a default notice.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026130370/0001213900-26-130370-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TMGI",
+   "headline": "8-K - Transglobal Management Group, Inc. (0001434601) (Filer)",
+   "why": "analyst model: Transglobal Management Group issued substantial convertible notes and shares, causing equity dilution.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434601/000168316826009606/0001683168-26-009606-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ERF",
+   "headline": "Eurofins Professional Scientific Services Midwest Files WARN Notice for Layoffs in Kalamazoo",
+   "why": "analyst model: Eurofins filed a WARN notice for permanent layoffs at its Michigan facility.",
+   "url": "https://www.prlog.org/13190587-kalamazoos-newest-layoff-is-not-auto-71-lab-workers-got-warning-window.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SIX2",
+   "headline": "Sixt SE Announces Publication Date for Annual Financial Report",
+   "why": "analyst model: Sixt issued a routine preliminary announcement regarding the future publication date of its annual financial report.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-sixt-se-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten-gemass-%C2%A7%C2%A7-114-115-117-wphg-1036846146"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "VK",
+   "headline": "Vallourec Publishes Monthly Voting Rights and Share Capital Information",
+   "why": "analyst model: Vallourec published standard monthly share capital and voting rights information.",
+   "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/vallourec-monthly-information-relating-to-the-total-number-of-voting-rights-and-shares-comprising-the-share-capital/2493754"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TKA",
+   "headline": "thyssenkrupp AG Announces Virtual Annual General Meeting for February 2027",
+   "why": "analyst model: Thyssenkrupp scheduled its upcoming virtual annual general meeting.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036845766"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SW",
+   "headline": "Sodexo Announces Ex-Dividend Date for December 18, 2026",
+   "why": "analyst model: Sodexo announced a scheduled ex-dividend date and payment.",
+   "url": "https://www.moomoo.com/hans/news/post/1007839309/sodexo-to-go-ex-dividend-on-december-18th-2026-with"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "RHM",
+   "headline": "Rheinmetall Secures \u20ac1 Billion Artillery Ammunition Order from Bundeswehr",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "WCH",
+   "headline": "Jefferies Lowers Price Target for Wacker Chemie",
+   "why": "analyst model: Jefferies lowered its price target for Wacker Chemie while maintaining a hold rating.",
+   "url": "https://www.finanzen.ch/analyse/wacker-chemie-hold-1125571"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "KER",
+   "headline": "Bernstein Downgrades Kering to 'Underperform' Amid Luxury Sector Slowdown",
+   "why": "analyst model: Bernstein downgraded Kering to underperform and lowered its price target due to sector weakness.",
+   "url": "https://www.abcbourse.com/marches/bernstein-se-montre-plus-prudent-sur-le-luxe-et-degrade-lvmh-hermes-et-kering_707831"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "IVF",
+   "headline": "8-K - INVO Fertility, Inc. (0001417926) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "P911",
+   "headline": "Volkswagen Investors Press Porsche and Pi\u00ebch Families for Succession and Governance Reforms",
+   "why": "analyst model: Investors are pressing controlling families for governance reforms and succession plans.",
+   "url": "https://www.marketscreener.com/news/volkswagen-investors-said-to-press-porsche-piech-families-for-succession-plans-board-reforms-ce7850dddb8cf526"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "STLA",
+   "headline": "Stellantis Denies Capital Increase Rumors",
+   "why": "analyst model: Stellantis merely denied market rumors regarding a potential capital increase.",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MVIS",
+   "headline": "8-K - MICROVISION, INC. (0000065770) (Filer)",
+   "why": "analyst model: MicroVision outlined a plan to fund its ongoing cash burn and operations using potential ATM capacity and asset sales.",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226057156/0001493152-26-057156-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "OHB",
+   "headline": "Airbus Awarded German Armed Forces Contract for Early-Warning Satellites with OHB as Subcontractor",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/airbus-aktie-zieht-an-bundeswehr-setzt-bei-raketenfruehwarnung-auf-airbus-satelliten-1036846132"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ASSA.B",
+   "headline": "Pareto Securities Raises Target Price for ASSA ABLOY",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_f678c433-5a23-44f5-8285-e0d75a09e1a2"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TEMN",
+   "headline": "Temenos Secures Peruvian Financial Platform Yape as New Customer",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/temenos-aktie-peruanische-finanzplattform-yape-wird-neuer-kunde-1036845760"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "XTNT",
+   "headline": "8-K - Xtant Medical Holdings, Inc. (0001453593) (Filer)",
+   "why": "analyst model: Xtant Medical announced the termination of a distribution agreement, resulting in a fee refund.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453593/000149315226057155/0001493152-26-057155-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "FGCPP",
+   "headline": "8-K - FG Communities Holdings Inc. (0001591890) (Filer)",
+   "why": "analyst model: FG Communities entered into a related-party property management agreement.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/0001493152-26-057154-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "LOOMIS",
+   "headline": "Loomis Strengthens Automated Solutions Offering in Spain Through Acquisitions",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.prnewswire.com/news-releases/loomis-strengthens-its-automated-solutions-offering-in-spain-through-acquisitions-302970860.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ACS",
+   "headline": "Greenland Mines Appoints ACS Group Subsidiary Sedgman as Process Engineering Adviser",
+   "why": "analyst model: A subsidiary of ACS Group was appointed as a process engineering adviser for a mining project.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423559/0/en/greenland-mines-appoints-sedgman-as-process-engineering-advisor-for-the-skaergaard-palladium-platinum-gold-project.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MAP",
+   "headline": "Allianz Trade to Sell Brazilian Business to Solunion Joint Venture",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-trade-bringt-brasilien-geschaft-in-joint-venture-ein-1036846162"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "HEXA.B",
+   "headline": "Hexagon CEO Discusses Potential Financial Target Increases and Robotics Partnerships",
+   "why": "analyst model: Hexagon's CEO discussed potential future target increases and speculative robotics partnerships in an interview.",
+   "url": "https://www.borsvarlden.com/finwire/FWM0107B85"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SGSN",
+   "headline": "SGS Laboratories in China Gain FIBA Accreditation",
+   "why": "analyst model: SGS laboratories in China gained FIBA equipment testing accreditation, which is a minor operational development.",
+   "url": "https://news.europawire.eu/basketball-equipment-makers-gain-fiba-testing-access-through-three-sgs-labs-in-china/2026/12/17/15/32/04/195306/"
   }
  ],
  "costs": {
   "2026-12-15": 0.0802813,
   "2026-12-16": 0.0159373,
-  "2026-12-17": 0.007762
+  "2026-12-17": 0.0167077
  },
  "equity": {
   "2026-12-15": 99877.28,
   "2026-12-16": 100102.38,
-  "2026-12-17": 100910.26
+  "2026-12-17": 100940.8
  },
  "errors": [
   {
@@ -2920,6 +2986,16 @@
    "date": "2026-12-17",
    "where": "buy VEI",
    "error": "RuntimeError: HTTP 422 from paper-api.alpaca.markets/v2/orders"
+  },
+  {
+   "date": "2026-12-17",
+   "where": "buy STR",
+   "error": "RuntimeError: HTTP 422 from paper-api.alpaca.markets/v2/orders"
+  },
+  {
+   "date": "2026-12-17",
+   "where": "buy ALE",
+   "error": "RuntimeError: HTTP 422 from paper-api.alpaca.markets/v2/orders"
   }
  ],
  "reports": [
@@ -2930,7 +3006,7 @@
  "reviewed": {
   "2026-12-15": 295,
   "2026-12-16": 58,
-  "2026-12-17": 30
+  "2026-12-17": 58
  },
  "config": {
   "position_pct": 0.045,
@@ -2952,7 +3028,7 @@
   "date": "2026-12-17",
   "text": "Anchorline pilot report, 2026-12-17\nPortfolio: $100,910.26 (+0.91%). Completed trades so far: 9 of 20.\n\nBOUGHT\n- QBTS x505: D-Wave Quantum secured its first $15 million purchase agreement for a gate-model quantum computer.\n  News: https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer\n- UNH x13: UnitedHealth Group announced a $5 billion share repurchase plan for the 2027 fiscal year.\n  News: https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-dennoch-schwacher-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051\n- PEG x62: Scotiabank upgraded its price target and issued a buy rating for Public Service Enterprise Group.\n  News: https://ch.marketscreener.com/boerse-nachrichten/public-service-enterprise-group-inc-scotiabank-gibt-eine-kauf-bewertung-ab-ce7850dcd98bf527\n- UBER x77: Uber announced a partnership with Illumia to integrate Uber Eats and ride-hailing into campus platforms.\n  News: https://www.quantisnow.com/insight/uber-and-illumia-partner-to-advance-innovation-in-campus-dining-6831195\n- THFF x68: First Financial Corporation declared a quarterly dividend increase of 12.5% to $0.63 per share.\n  News: https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm\n- CFFI x46: C&F Financial Corporation authorized a new $10.0 million share repurchase program.\n  News: https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm\n- FLG x483: Liberty 77 Capital, affiliated with director Steven Mnuchin, disclosed a $50.1 million share purchase in Flagstar Bank.\n  News: https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today\n- CLF x419: Cleveland-Cliffs CFO Celso L. Goncalves Jr. purchased 50,000 shares for over $510,000.\n  News: https://www.moomoo.com/hans/news/post/1007795025/cleveland-cliffs-insider-bought-shares-worth-510875-according-to-a\n\nSOLD\n- DASH: time exit on trading day 2, -66.56 USD (-1.75% against the market). Source benzinga/contract now trusted 0.73.\n- IOT: stop-loss hit, -170.06 USD (-4.30% against the market). Source benzinga/approval now trusted 0.71.\n- NBIS: target hit, +271.56 USD (+5.68% against the market). Source benzinga/analyst now trusted 0.80.\n- KLAR: time exit on trading day 2, +67.32 USD (+1.02% against the market). Source benzinga/contract now trusted 0.74.\n- MLTX: time exit on trading day 2, -156.57 USD (-4.13% against the market). Source sec-8k/approval now trusted 0.84.\n- LYEL: time exit on trading day 2, -67.41 USD (-2.28% against the market). Source sec-8k/earnings now trusted 0.83.\n- IRMD: time exit on trading day 2, +85.33 USD (+1.15% against the market). Source sec-8k/other now trusted 0.86.\n- PVLA: target hit, +190.58 USD (+3.49% against the market). Source sec-8k/approval now trusted 0.89.\n- QBTS: target hit, +262.60 USD (+3.32% against the market). Source benzinga/contract now trusted 0.78.\n\nSTILL HELD\n- UNH x13, open since 2026-12-16 (sold by trading day 3): UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027\n- PEG x62, open since 2026-12-16 (sold by trading day 3): Scotiabank Upgrades Price Target for Public Service Enterprise Group\n- UBER x77, open since 2026-12-16 (sold by trading day 3): Uber and Illumia Announce Partnership for Campus Dining and Mobility\n- THFF x68, open since 2026-12-16 (sold by trading day 3): 8-K - FIRST FINANCIAL CORP /IN/ (0000714562) (Filer)\n- CFFI x46, open since 2026-12-16 (sold by trading day 3): 8-K - C & F FINANCIAL CORP (0000913341) (Filer)\n- FLG x483, open since 2026-12-16 (sold by trading day 3): Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank\n- CLF x419, open since 2026-12-16 (sold by trading day 3): Cleveland-Cliffs CFO Purchases Shares\n\nEMAILS RECEIVED\n- notifications@github.com: ignored: not a verified email from the investment head \n- hello@m.higgsfield.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-17T17:12:26+00:00",
+ "updated": "2026-12-17T17:23:11+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -3113,6 +3189,11 @@
    "t": "2026-12-17T17:12+00:00",
    "equity": 100910.26,
    "spy": 715.43
+  },
+  {
+   "t": "2026-12-17T17:22+00:00",
+   "equity": 100940.8,
+   "spy": 715.38
   }
  ],
  "prices": {
@@ -3664,6 +3745,10 @@
    [
     "2026-12-17T17:12+00:00",
     72.2
+   ],
+   [
+    "2026-12-17T17:22+00:00",
+    72.1
    ]
   ],
   "QBTS": [
@@ -3704,6 +3789,10 @@
    [
     "2026-12-17T17:12+00:00",
     59.315
+   ],
+   [
+    "2026-12-17T17:22+00:00",
+    59.385
    ]
   ],
   "UNH": [
@@ -3726,6 +3815,10 @@
    [
     "2026-12-17T17:12+00:00",
     345.94
+   ],
+   [
+    "2026-12-17T17:22+00:00",
+    345.16
    ]
   ],
   "CFFI": [
@@ -3743,6 +3836,10 @@
    ],
    [
     "2026-12-17T17:12+00:00",
+    94.86
+   ],
+   [
+    "2026-12-17T17:22+00:00",
     94.86
    ]
   ],
@@ -3762,6 +3859,10 @@
    [
     "2026-12-17T17:12+00:00",
     10.875
+   ],
+   [
+    "2026-12-17T17:22+00:00",
+    10.87
    ]
   ],
   "FLG": [
@@ -3780,6 +3881,10 @@
    [
     "2026-12-17T17:12+00:00",
     9.42
+   ],
+   [
+    "2026-12-17T17:22+00:00",
+    9.455
    ]
   ],
   "THFF": [
@@ -3798,6 +3903,16 @@
    [
     "2026-12-17T17:12+00:00",
     65.66
+   ],
+   [
+    "2026-12-17T17:22+00:00",
+    65.66
+   ]
+  ],
+  "MICC": [
+   [
+    "2026-12-17T17:22+00:00",
+    20.06
    ]
   ]
  }
