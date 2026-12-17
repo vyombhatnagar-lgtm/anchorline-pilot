@@ -498,6 +498,24 @@
    "spy_entry": 716.105,
    "entry_price": 223.55,
    "filled": true
+  },
+  {
+   "id": "al-233b72ff426263338834",
+   "news_id": "bz-146734544",
+   "symbol": "SNY",
+   "qty": 87,
+   "source": "benzinga/contract",
+   "confidence": 0.6,
+   "score": 0.466,
+   "trust": 0.776,
+   "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+   "published": "2026-12-17T18:01:35Z",
+   "reason": "EUROAPI entered into a significant six-year supply agreement with Sanofi.",
+   "order_id": "f2ecd5b5-4a09-42e9-858c-b21ab67ebc65",
+   "status": "open",
+   "entry_date": "2026-12-17",
+   "spy_entry": 717.18
   }
  ],
  "trust": {
@@ -952,7 +970,19 @@
   "sec-0001437749-26-040096-index.htm",
   "sec-0001213900-26-130300-index.htm",
   "sec-0000723254-26-000052-index.htm",
-  "sec-0001193125-26-500402-index.htm"
+  "sec-0001193125-26-500402-index.htm",
+  "bz-146736001",
+  "bz-146736000",
+  "bz-146735999",
+  "bz-146734550",
+  "bz-146734549",
+  "bz-146734548",
+  "bz-146734547",
+  "bz-146734546",
+  "bz-146734545",
+  "bz-146734544",
+  "bz-146734543",
+  "bz-146734542"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1617,83 +1647,6 @@
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "ABBN",
-   "headline": "ABB Wins New Contracts for Northern Lights Carbon Storage Project",
-   "why": "daily buy limit reached",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/abb-erhaelt-weitere-auftraege-fuer-den-ausbau-des-co2-abscheidungs-und-speicherprojekts-northern-ligh-ce7850dfdb81ff25"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SCT",
-   "headline": "Jefferies Upgrades Softcat to Buy, Boosts Price Target",
-   "why": "daily buy limit reached",
-   "url": "https://www.marketscreener.com/news/jefferies-upgrades-softcat-to-buy-boosts-pt-ce7850dfd980f027"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CNH",
-   "headline": "BofA Securities Upgrades CNH Industrial to Buy",
-   "why": "daily buy limit reached",
-   "url": "https://www.marketscreener.com/news/cnh-industrial-poised-to-benefit-from-farm-equipment-rebound-bofa-says-ce7850dfdb8ff02c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RSW",
-   "headline": "Deutsche Bank Upgrades Renishaw to Buy",
-   "why": "daily buy limit reached",
-   "url": "https://www.moomoo.com/news/post/1007633323/global-equities-roundup-market-talk"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "PNN",
-   "headline": "Pennon Group Announces Ofwat 2026 Cost Change Final Decision",
-   "why": "evidence score 0.38 below 0.4",
-   "url": "https://www.investegate.co.uk/announcement/rns/pennon-group--pnn/2026-cost-change-final-decision/9926649"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "ALLE",
-   "headline": "Goldman Sachs Adjusts Price Target on Allegion plc",
-   "why": "analyst model: Goldman Sachs adjusted its price target for Allegion plc from $206 to $216 without an upgrade.",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-allegion-public-to-216-from-206-ce7850dfdb88f42c"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "WTW",
-   "headline": "TD Cowen Adjusts Price Target on Willis Towers Watson to $459",
-   "why": "analyst model: TD Cowen made a minor price target adjustment for Willis Towers Watson.",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-willis-towers-watson-public-to-459-from-455-ce7850dfdb8bf322"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "QLT",
-   "headline": "Deutsche Bank Research Lowers Quilter Price Target, Maintains Hold Rating",
-   "why": "analyst model: Deutsche Bank lowered Quilter's price target while maintaining a hold rating.",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-research-lowers-quilter-pt-keeps-hold-rating-ce7850dfd980f12d"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "IMB",
-   "headline": "Imperial Brands Rejects Joint Takeover Bid from Altria and Japan Tobacco",
-   "why": "analyst model: Imperial Brands rejected a joint takeover bid from Altria Group and Japan Tobacco.",
-   "url": "https://www.marketscreener.com/news/altria-and-japan-tobacco-s-joint-takeover-bid-rejected-by-imperial-brands-ft-reports-ce7850dfda89f327"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AIR",
-   "headline": "China Aircraft Leasing's SPV Enters Airbus Aircraft Sale Contract",
-   "why": "analyst model: An SPV of China Aircraft Leasing entered a contract to sell an Airbus aircraft.",
-   "url": "https://www.marketscreener.com/news/china-aircraft-leasing-s-spv-enters-airbus-aircraft-sale-contract-ce7850ded180f326"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AIR",
-   "headline": "Airbus to Expand Fuselage Production Site in North Carolina, US",
-   "why": "analyst model: Airbus announced plans to expand its fuselage production site in North Carolina.",
-   "url": "https://www.marketscreener.com/news/airbus-to-expand-fuselage-production-site-in-north-carolina-us-ce7850dfdb81f424"
-  },
   {
    "date": "2026-12-15",
    "symbol": "MKS",
@@ -3016,17 +2969,94 @@
    "headline": "8-K - BioCardia, Inc. (0000925741) (Filer)",
    "why": "no usable price data, or under $5",
    "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926040096/0001437749-26-040096-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AAL",
+   "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+   "why": "analyst model: Grangex executed restructuring agreements and a rights issue involving Anglo American, but the rights issue causes dilution and is immaterial to mega-cap Anglo ",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "CFR",
+   "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
+   "why": "analyst model: Swiss watch export data reflect sector trends rather than direct company-specific earnings catalysts.",
+   "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ROP",
+   "headline": "AbbVie Joins Bio-Hermes-002 Alzheimer's Study Alongside Roche",
+   "why": "analyst model: AbbVie joined an existing Alzheimer's study partnership that includes Roche, which is a minor incremental research update.",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership-o88fsc"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "WTW",
+   "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+   "why": "analyst model: Jefferies raised its price target on Willis Towers Watson, which is analyst chatter without new fundamental company facts.",
+   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ITH",
+   "headline": "Ithaca Energy Announces Share Issuance for Employee Benefit Trust",
+   "why": "analyst model: Share issuance for an employee benefit trust dilutes existing shareholders.",
+   "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/issue-of-shares-to-ebt-and-total-voting-rights/9931662"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "PSO",
+   "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+   "why": "analyst model: Pearson Ventures participated in a venture funding round for Kira, which is too minor to move Pearson's stock.",
+   "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "RMV",
+   "headline": "Rightmove plc Receives Notification of Major Holdings",
+   "why": "analyst model: Standard notification of major holdings change.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416981-rightmove-plc-holding-s-in-company-008.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "EMG",
+   "headline": "Man Group plc Form 8.3 Disclosure regarding RHI Magnesita N.V.",
+   "why": "analyst model: Routine regulatory Form 8.3 disclosure.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423411/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MAB",
+   "headline": "Mitchells & Butlers Files 2026 Annual Report and Notice of 2027 AGM",
+   "why": "analyst model: Filing of annual report and AGM notice.",
+   "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/annual-report-2026/9931647"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "VOD",
+   "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
+   "why": "analyst model: Outline of general strategic priorities and potential future plans for 2027.",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "INF",
+   "headline": "Technomic Inc. Announces Leadership Transition",
+   "why": "analyst model: Routine leadership transition and retirement announcement.",
+   "url": "https://www.einpresswire.com/article/962540960/technomic-marks-joe-pawlak-s-retirement-and-names-david-henkes-managing-principal"
   }
  ],
  "costs": {
   "2026-12-15": 0.0802813,
   "2026-12-16": 0.0159373,
-  "2026-12-17": 0.0262954
+  "2026-12-17": 0.0293805
  },
  "equity": {
   "2026-12-15": 99877.28,
   "2026-12-16": 100102.38,
-  "2026-12-17": 101016.71
+  "2026-12-17": 101050.34
  },
  "errors": [
   {
@@ -3103,7 +3133,7 @@
  "reviewed": {
   "2026-12-15": 295,
   "2026-12-16": 58,
-  "2026-12-17": 91
+  "2026-12-17": 103
  },
  "config": {
   "position_pct": 0.045,
@@ -3125,7 +3155,7 @@
   "date": "2026-12-17",
   "text": "Anchorline pilot report, 2026-12-17\nPortfolio: $100,910.26 (+0.91%). Completed trades so far: 9 of 20.\n\nBOUGHT\n- QBTS x505: D-Wave Quantum secured its first $15 million purchase agreement for a gate-model quantum computer.\n  News: https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer\n- UNH x13: UnitedHealth Group announced a $5 billion share repurchase plan for the 2027 fiscal year.\n  News: https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-dennoch-schwacher-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051\n- PEG x62: Scotiabank upgraded its price target and issued a buy rating for Public Service Enterprise Group.\n  News: https://ch.marketscreener.com/boerse-nachrichten/public-service-enterprise-group-inc-scotiabank-gibt-eine-kauf-bewertung-ab-ce7850dcd98bf527\n- UBER x77: Uber announced a partnership with Illumia to integrate Uber Eats and ride-hailing into campus platforms.\n  News: https://www.quantisnow.com/insight/uber-and-illumia-partner-to-advance-innovation-in-campus-dining-6831195\n- THFF x68: First Financial Corporation declared a quarterly dividend increase of 12.5% to $0.63 per share.\n  News: https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm\n- CFFI x46: C&F Financial Corporation authorized a new $10.0 million share repurchase program.\n  News: https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm\n- FLG x483: Liberty 77 Capital, affiliated with director Steven Mnuchin, disclosed a $50.1 million share purchase in Flagstar Bank.\n  News: https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today\n- CLF x419: Cleveland-Cliffs CFO Celso L. Goncalves Jr. purchased 50,000 shares for over $510,000.\n  News: https://www.moomoo.com/hans/news/post/1007795025/cleveland-cliffs-insider-bought-shares-worth-510875-according-to-a\n\nSOLD\n- DASH: time exit on trading day 2, -66.56 USD (-1.75% against the market). Source benzinga/contract now trusted 0.73.\n- IOT: stop-loss hit, -170.06 USD (-4.30% against the market). Source benzinga/approval now trusted 0.71.\n- NBIS: target hit, +271.56 USD (+5.68% against the market). Source benzinga/analyst now trusted 0.80.\n- KLAR: time exit on trading day 2, +67.32 USD (+1.02% against the market). Source benzinga/contract now trusted 0.74.\n- MLTX: time exit on trading day 2, -156.57 USD (-4.13% against the market). Source sec-8k/approval now trusted 0.84.\n- LYEL: time exit on trading day 2, -67.41 USD (-2.28% against the market). Source sec-8k/earnings now trusted 0.83.\n- IRMD: time exit on trading day 2, +85.33 USD (+1.15% against the market). Source sec-8k/other now trusted 0.86.\n- PVLA: target hit, +190.58 USD (+3.49% against the market). Source sec-8k/approval now trusted 0.89.\n- QBTS: target hit, +262.60 USD (+3.32% against the market). Source benzinga/contract now trusted 0.78.\n\nSTILL HELD\n- UNH x13, open since 2026-12-16 (sold by trading day 3): UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027\n- PEG x62, open since 2026-12-16 (sold by trading day 3): Scotiabank Upgrades Price Target for Public Service Enterprise Group\n- UBER x77, open since 2026-12-16 (sold by trading day 3): Uber and Illumia Announce Partnership for Campus Dining and Mobility\n- THFF x68, open since 2026-12-16 (sold by trading day 3): 8-K - FIRST FINANCIAL CORP /IN/ (0000714562) (Filer)\n- CFFI x46, open since 2026-12-16 (sold by trading day 3): 8-K - C & F FINANCIAL CORP (0000913341) (Filer)\n- FLG x483, open since 2026-12-16 (sold by trading day 3): Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank\n- CLF x419, open since 2026-12-16 (sold by trading day 3): Cleveland-Cliffs CFO Purchases Shares\n\nEMAILS RECEIVED\n- notifications@github.com: ignored: not a verified email from the investment head \n- hello@m.higgsfield.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-17T17:55:54+00:00",
+ "updated": "2026-12-17T18:06:38+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -3306,6 +3336,11 @@
    "t": "2026-12-17T17:55+00:00",
    "equity": 101016.71,
    "spy": 716.695
+  },
+  {
+   "t": "2026-12-17T18:06+00:00",
+   "equity": 101050.34,
+   "spy": 717.18
   }
  ],
  "prices": {
@@ -3873,6 +3908,10 @@
    [
     "2026-12-17T17:55+00:00",
     72.295
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    72.34
    ]
   ],
   "QBTS": [
@@ -3929,6 +3968,10 @@
    [
     "2026-12-17T17:55+00:00",
     59.315
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    59.42
    ]
   ],
   "UNH": [
@@ -3967,6 +4010,10 @@
    [
     "2026-12-17T17:55+00:00",
     347.35
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    347.26
    ]
   ],
   "CFFI": [
@@ -4000,6 +4047,10 @@
    ],
    [
     "2026-12-17T17:55+00:00",
+    94.86
+   ],
+   [
+    "2026-12-17T18:06+00:00",
     94.86
    ]
   ],
@@ -4035,6 +4086,10 @@
    [
     "2026-12-17T17:55+00:00",
     10.885
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    10.87
    ]
   ],
   "FLG": [
@@ -4069,6 +4124,10 @@
    [
     "2026-12-17T17:55+00:00",
     9.465
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    9.445
    ]
   ],
   "THFF": [
@@ -4103,6 +4162,10 @@
    [
     "2026-12-17T17:55+00:00",
     65.66
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    65.66
    ]
   ],
   "MICC": [
@@ -4121,6 +4184,10 @@
    [
     "2026-12-17T17:55+00:00",
     20.05
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    20.05
    ]
   ],
   "RKLB": [
@@ -4135,6 +4202,10 @@
    [
     "2026-12-17T17:55+00:00",
     55.42
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    55.27
    ]
   ],
   "STLD": [
@@ -4149,6 +4220,10 @@
    [
     "2026-12-17T17:55+00:00",
     203.05
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    202.91
    ]
   ],
   "BRSL": [
@@ -4159,6 +4234,10 @@
    [
     "2026-12-17T17:55+00:00",
     8.995
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    9.005
    ]
   ],
   "FTC": [
@@ -4169,12 +4248,20 @@
    [
     "2026-12-17T17:55+00:00",
     161.33
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    161.33
    ]
   ],
   "CTAS": [
    [
     "2026-12-17T17:55+00:00",
     224.04
+   ],
+   [
+    "2026-12-17T18:06+00:00",
+    225.69
    ]
   ]
  }
