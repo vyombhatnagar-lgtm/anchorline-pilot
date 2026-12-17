@@ -227,11 +227,17 @@
    "published": "2026-12-16T19:02:59Z",
    "reason": "D-Wave Quantum secured its first $15 million purchase agreement for a gate-model quantum computer.",
    "order_id": "fb861a31-babd-496b-a8e2-f07faf545dcb",
-   "status": "open",
+   "status": "closed",
    "entry_date": "2026-12-16",
    "spy_entry": 697.71,
    "entry_price": 8.84,
-   "filled": true
+   "filled": true,
+   "exit_price": 9.36,
+   "exit_reason": "target hit",
+   "exit_date": "2026-12-17",
+   "pnl": 262.6,
+   "excess": 0.0332,
+   "trust_after": 0.776
   },
   {
    "id": "al-7cc9a83582bff09d82ef",
@@ -372,13 +378,31 @@
    "spy_entry": 697.545,
    "entry_price": 10.63,
    "filled": true
+  },
+  {
+   "id": "al-572fadba3485c7d0134a",
+   "news_id": "bz-146650133",
+   "symbol": "MICC",
+   "qty": 223,
+   "source": "benzinga/deal",
+   "confidence": 0.65,
+   "score": 0.488,
+   "trust": 0.75,
+   "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
+   "published": "2026-12-17T17:02:33Z",
+   "reason": "Kwality Wall's signed definitive agreements to acquire ice cream brand Go Zero.",
+   "order_id": "5f873518-bc6b-448b-840c-889902cea49a",
+   "status": "open",
+   "entry_date": "2026-12-17",
+   "spy_entry": 715.315
   }
  ],
  "trust": {
   "benzinga/approval": 0.707,
   "benzinga/analyst": 0.8,
   "sec-8k/approval": 0.844,
-  "benzinga/contract": 0.743,
+  "benzinga/contract": 0.776,
   "sec-8k/earnings": 0.827,
   "sec-8k/other": 0.861
  },
@@ -735,7 +759,37 @@
   "sec-0000913341-26-000056-index.htm",
   "sec-0001185185-26-006069-index.htm",
   "sec-0001683168-26-009567-index.htm",
-  "sec-0001193125-26-498698-index.htm"
+  "sec-0001193125-26-498698-index.htm",
+  "bz-146650148",
+  "bz-146650147",
+  "bz-146650146",
+  "bz-146650145",
+  "bz-146650144",
+  "bz-146650143",
+  "bz-146650142",
+  "bz-146650141",
+  "bz-146650140",
+  "bz-146650139",
+  "bz-146650138",
+  "bz-146650137",
+  "bz-146650136",
+  "bz-146650135",
+  "bz-146650134",
+  "bz-146650133",
+  "bz-146650132",
+  "bz-146650131",
+  "bz-146650130",
+  "bz-146650129",
+  "bz-146650128",
+  "bz-146650127",
+  "bz-146650126",
+  "bz-146650125",
+  "bz-146650124",
+  "bz-146650123",
+  "bz-146650122",
+  "bz-146650121",
+  "bz-146650120",
+  "bz-146650119"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -820,7 +874,18 @@
   "72da1ee93734daaab0cc51e11f39c97df166e42f",
   "1f32e6babb1a41787e89af5f2b5a01ffd9925a00",
   "d9bd457404b6f9447ac11e988f7a996d02f213eb",
-  "58387b7d730c509c087737ab631fc8322da375c4"
+  "58387b7d730c509c087737ab631fc8322da375c4",
+  "1782881aa74a6fb8ef884c63a89b1de3f2e3873f",
+  "998fcd7f2028d33c3458335ae4887ee4fcb4b87f",
+  "565ec989020d0965479948d2b423f98c2c25c7e2",
+  "a8fa5103086d0576a43facb394c84bd768eb1ffe",
+  "a5d5de9385768ccb6c44a69ecde493c13e39f751",
+  "d9a246e3cdb8c4014985ade76ab3c983ab59ab94",
+  "a02da6024a1f531e00ce08e1bb84b52c248de73f",
+  "fecf0bd2b6e2fde40962f6dce03497ab8fb012a1",
+  "374d260ca9c257f8c0ce34484ba5fa2b8b86ec3c",
+  "7cff242a483cdb0ce1d634ea00d9c77a81a94251",
+  "d6dcaa2dadf83d590ba96ea680bf7123dce28b54"
  ],
  "changes": [
   {
@@ -1320,205 +1385,75 @@
    "from": "learning@pg27.mesaschool.co",
    "subject": "Invitation: Saurabh kale <> Vyom Bhatnagar @ Fri Dec 18, 2026 5pm - 6pm (IST) (vyom_bhatnagar@pg27.mesaschool.co)",
    "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83e\udde9 GPT Cracks Your Password by Watching",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "app@mail.alpaca.markets",
+   "subject": "Correction: Higher Potential FDIC Pass-Through Coverage",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "info@the-ken.com",
+   "subject": "Is the KYC nuisance finally finding a fix?",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "info@the-ken.com",
+   "subject": "GCCs were going to save techies. Turns out it was a fantasy",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Reminder: Case session in 4 hours",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Feedback: your Case session",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "fred@fireflies.ai",
+   "subject": "Your meeting recap - gradnext Case session: Vyom Bhatnagar x Arushi Gupta",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-17",
+   "from": "hi@mail.gradnext.co",
+   "subject": "Your Case session feedback is ready",
+   "result": "ignored: not a verified email from the investment head"
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "BGN",
-   "headline": "Banca Generali Executive Discusses Wealth Advisory and Real Estate Strategy",
-   "why": "analyst model: Executive commentary and participation at industry events do not represent material company-specific catalysts.",
-   "url": "https://www.milanofinanza.it/news/immobiliare-di-pregio-la-sfida-del-passaggio-generazionale-ridisegna-il-mercato-milanese-202612151518128053"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CBK",
-   "headline": "Commerzbank Advises Against Purchasing Belgian Government Bonds",
-   "why": "analyst model: Analyst commentary advising against government bond purchases relates to macro political events rather than Commerzbank's own earnings.",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_6cc3e902-4fd6-431d-9b19-b87a486ade5b"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AHTS",
-   "headline": "AHTS Group Ltd. Announces Sale of Own Shares",
-   "why": "analyst model: Routine corporate share transactions are standard and typically do not drive short-term alpha.",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_43847d00-09cb-4f27-8373-a0c85da045f1"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AD",
-   "headline": "Moody's Maintains Ahold Delhaize's Credit Rating",
-   "why": "analyst model: Moody's maintaining an existing credit rating is a confirmatory assessment rather than a positive ratings upgrade catalyst.",
-   "url": "https://www.marketscreener.com/news/moody-s-maintains-ahold-delhaize-s-rating-on-strong-business-profile-profitability-ce7850dfdb88f524"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SHB.A",
-   "headline": "Handelsbanken Raises Price Target for Electrolux Professional",
-   "why": "analyst model: Price target increases by Handelsbanken for Electrolux Professional are analyst updates without direct corporate announcements.",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9dc147be-1116-4925-9c72-b8a79e5d71a8"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CON",
-   "headline": "Continental Aktiengesellschaft: Voting Rights Notification",
-   "why": "analyst model: Standard regulatory voting rights notifications are routine compliance disclosures.",
-   "url": "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=139ba04b37baf535"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "WKL",
-   "headline": "Wolters Kluwer Releases Findings on AI Adoption in Finance",
-   "why": "analyst model: Survey findings on general AI adoption in finance are industry commentary rather than company-specific news.",
-   "url": "https://ayondo.com/en/bwr/NL0000395903/wolters-kluwer/wolters-kluwer-polling-finds-finance-sees-productivity-as-ais-top-opportunity-but-reliable-data-and-demonstrated-accuracy-come-first-20261215346946r1"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SBNOR",
-   "headline": "Sparebanken Norge Interest Rate Adjustment",
-   "why": "analyst model: Routine interest rate adjustment notices for financial instruments are standard operational maintenance.",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "KYTX",
-   "headline": "8-K - Kyverna Therapeutics, Inc. (0001994702) (Filer)",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/0001193125-26-496751-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AIB",
-   "headline": "8-K - AIB Data Centers Inc. (0002070542) (Filer)",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/0001213900-26-129481-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "WKSP",
-   "headline": "8-K - Worksport Ltd (0001096275) (Filer)",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926039779/0001437749-26-039779-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "IACQW",
-   "headline": "8-K - Irenic Acquisition Corp. (0002122505) (Filer)",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926137173/0001104659-26-137173-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "ADYEN",
-   "headline": "Adyen and Samsung Electronics GmbH Expand Strategic Partnership",
-   "why": "no usable price data, or under $5",
-   "url": "https://glenbrook.com/payments-news/all-payments-news/"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SBMO",
-   "headline": "SBM Offshore Awarded Contracts for Front End Engineering and Design in Guyana",
-   "why": "no usable price data, or under $5",
-   "url": "https://caribbeannewsglobal.com/category/latest-news/page/716/"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SKF.B",
-   "headline": "SKF Agrees to Divest Automotive Seals Business to ECCO Group",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.prnewswire.com/news-releases/skf-divests-automotive-seals-business-as-part-of-the-industrial-focus-302967798.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RICHTER",
-   "headline": "Gedeon Richter Initiates Phase 2a Clinical Trial for Social Anxiety Disorder Candidate",
-   "why": "no usable price data, or under $5",
-   "url": "https://www.boerse.de/nachrichten/IRW-News-ACCESS-Newswire-Gedeon-Richter-hat-eine-klinische-Studie-mit-einem-neuen-Wirkstoffkandidaten-zur-Behandlung-der-sozialen-Angststoerung-begonnen/38771407"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "NEWTG",
-   "headline": "8-K - NewtekOne, Inc. (0001587987) (Filer)",
-   "why": "analyst model: Routine quarterly common and preferred stock dividend declarations.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "ERIC",
-   "headline": "Vonage Launches New RCS and Video Engagement Capabilities",
-   "why": "analyst model: Vonage introduced new RCS and video features, which is a routine product update unlikely to significantly move the parent stock in the short term.",
-   "url": "https://martechseries.com/video/vonage-brings-richer-and-more-dynamic-customer-engagement-to-intelligent-workspace/"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "AXP",
-   "headline": "8-K - AMERICAN EXPRESS CO (0000004962) (Filer)",
-   "why": "analyst model: Routine monthly delinquency and write-off statistics disclosure.",
-   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/0000004962-26-000454-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "KHC",
-   "headline": "8-K - Kraft Heinz Co (0001637459) (Filer)",
-   "why": "analyst model: CEO Steve Cahillane was appointed to the additional role of Board Chair.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000095/0001637459-26-000095-index.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "MBK",
-   "headline": "mBank S.A. Extends Credit Agreement with KPPD-Szczecinek S.A.",
-   "why": "analyst model: mBank extended a credit agreement term with another company, which is an ordinary banking transaction.",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/kppd-sa-302026-aneks-do-umowy-kredytowej-z-mbank-sa"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TUI1",
-   "headline": "TUI AG Director's Dealing: Marco Ciomperlik",
-   "why": "analyst model: Routine insider share purchase by a board member.",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-tui-ag-marco-ciomperlik-kauf-1036842721"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "O2D",
-   "headline": "Telef\u00f3nica dispatches logistics unit",
-   "why": "analyst model: Logistics unit reorganization lacks immediate financial impact metrics.",
-   "url": "https://www.finanznachrichten.de/nachrichten-branche/telekom.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "ADYEN",
-   "headline": "Adyen Joins Open Secure AI Alliance",
-   "why": "analyst model: Joining a large open AI security alliance is a general membership rather than a direct commercial catalyst.",
-   "url": "https://www.moomoo.com/hans/news/post/1007653230/open-secure-ai-alliance-reaches-300-members-to-advance-open"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "EDEN",
-   "headline": "French Parliament Passes Law Reforming Meal Voucher System",
-   "why": "analyst model: French parliament passed a general regulatory law regarding meal vouchers affecting the industry broadly.",
-   "url": "https://www.abcbourse.com/marches/titres-restaurant-l-usage-en-supermarche-perennise-les-commissions-des-emetteu_707665"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "UQA",
-   "headline": "UNIQA Insurance Group AG Board Member Ren\u00e9 Knapp Purchases Shares",
-   "why": "analyst model: Routine insider share acquisition.",
-   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-dd-uniqa-insurance-group-ag-di-rene-knapp-kauf-1036842290"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SWON",
-   "headline": "SoftwareOne Expands Partnership with Google Cloud to Advance AI Adoption",
-   "why": "analyst model: Expanded partnership with Google Cloud for AI adoption is long-term strategic rather than an immediate catalyst.",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/softwareone-expands-partnership-with-google-cloud-to-accelerate-ai-adoption-1036842272"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SCMN",
-   "headline": "Swisscom Enables RCS Messaging for iPhones",
-   "why": "analyst model: Enabling RCS messaging support for iPhone users is a standard telecom feature update.",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/swisscom-aktie-etwas-hoeher-rcs-nachrichtendienst-jetzt-auch-fuer-iphones-verfuegbar-1036842696"
-  },
   {
    "date": "2026-12-15",
    "symbol": "NETC",
@@ -2722,15 +2657,213 @@
    "headline": "Axsome Therapeutics Commercial Chief Resigns",
    "why": "analyst model: Axsome Therapeutics announced the resignation of its commercial chief, coinciding with a stock decline.",
    "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "G24",
+   "headline": "Scout24 SE Resolves to Launch Third Share Buy-Back Tranche",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-scout24-se-beschliesst-dritte-aktienrueckkauftranche-mit-einem-volumen-von-bis-zu-150-mio-eur-1036845671"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "BURE",
+   "headline": "Bure Equity's Subsidiary Allgon to Acquire Hetronic for $100 Million",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_8ac48b14-a43e-440d-a68a-5713dd0f8bdb"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "UHR",
+   "headline": "Swatch Group Shares Rise Following November Swiss Watch Export Data",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/richemont-und-swatch-aktien-gefragt-schweizer-uhrenexporte-legen-kraftig-zu-1036845353"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SWEC.B",
+   "headline": "Sweco Secures Assignment for Finnish Biomethanol Project",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_52f46114-f297-4b15-940a-22f1853b39ed"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TRE",
+   "headline": "T\u00e9cnicas Reunidas Receives Approval for Voerde Project",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.investor-sms.de/rwe-aktie-tecnicas-reunidas-hat-gruenes-licht-fuer-voerde/"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "LUND.B",
+   "headline": "L E Lundbergf\u00f6retagen AB Receives Credit Rating Upgrade from S&P",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_958e4b5c-6897-4b59-b00c-1c06f643fa38"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "BMA",
+   "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
+   "why": "analyst model: Reaffirmed buy ratings based on analyst chatter are standard opinions without new fundamental catalysts.",
+   "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MTX",
+   "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
+   "why": "analyst model: An analyst upgrade to 'Add' without concrete new earnings facts is general broker chatter.",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "PUB",
+   "headline": "AlphaValue/Baader Europe Raises Publicis Groupe to Add Rating",
+   "why": "analyst model: An analyst upgrade to 'Add' represents broker opinion rather than a hard corporate catalyst.",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-raises-publicis-groupe-to-add-rating-ce7850ddd88dfe27"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "HPOL.B",
+   "headline": "SHB Fonder Increases Ownership in HEXPOL",
+   "why": "analyst model: An institutional investor increasing ownership past 5% is minor accumulation news.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "EXO",
+   "headline": "Exor Participates in Tekion's $150 Million Series C Funding Round",
+   "why": "analyst model: Participation in a private company's Series C funding round has a negligible immediate impact on a large holding company.",
+   "url": "https://stockanalysis.com/private/tekion/"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "PUIG",
+   "headline": "Puig's Uriage Brand Launches XEMOSE C8+ Skincare Range",
+   "why": "analyst model: Product line launches are standard brand operations that rarely cause immediate stock outperformance.",
+   "url": "https://www.prnewswire.com/fr/communiques-de-presse/uriage-presente-xemose-c8--8-ceramides-biomimetiques-pour-restaurer-la-barriere-cutanee-des-peaux-seches-ou-a-tendance-a-leczema-atopique-302970647.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SSAB.B",
+   "headline": "Danske Bank Lowers Target Price for SSAB",
+   "why": "analyst model: A lowered target price by an analyst is not a positive catalyst.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "FGR",
+   "headline": "RBC Capital Markets Adjusts Eiffage Price Target",
+   "why": "analyst model: A target price adjustment with an existing rating is standard analyst maintenance.",
+   "url": "https://www.marketscreener.com/news/rbc-capital-markets-trims-eiffage-pt-maintains-outperform-rating-ce7850ddd88df020"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AAK",
+   "headline": "Jefferies raises target price for AAK to 175 SEK",
+   "why": "analyst model: An analyst target price bump while maintaining a hold rating does not drive outperformance.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ZGN",
+   "headline": "Deutsche Bank Maintains Buy Rating on Ermenegildo Zegna",
+   "why": "analyst model: Deutsche Bank lowered its target price while maintaining a buy rating, which is mixed news.",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ermenegildo-zegna-db-conferma-buy-202612171748027453"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "PIRC",
+   "headline": "Italian Government Imposes Governance and Technology Restrictions on Pirelli",
+   "why": "analyst model: Government governance and technology restrictions represent regulatory constraints rather than growth catalysts.",
+   "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "TREL.B",
+   "headline": "Trelleborg Maintains Optimistic Outlook at Recent Conference",
+   "why": "analyst model: An optimistic tone at an industry conference is qualitative commentary rather than concrete financial guidance.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "BEIJ.B",
+   "headline": "Marshall Wace Reports New Short Position in Beijer Ref",
+   "why": "analyst model: Disclosure of a new short position by Marshall Wace creates downward pressure.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "CAP",
+   "headline": "Capgemini Announces Share Capital Reduction",
+   "why": "analyst model: A routine declaration of share capital and voting rights is a standard corporate update.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423892/0/en/capgemini-se-declaration-of-the-number-of-shares-and-voting-rights.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "PAH3",
+   "headline": "Volkswagen Investors Press Porsche and Pi\u00ebch Families for Succession Plans and Board Reforms",
+   "why": "analyst model: Investor pressure for succession plans and board reforms is governance noise rather than immediate financial performance.",
+   "url": "https://www.marketscreener.com/news/volkswagen-investors-said-to-press-porsche-piech-families-for-succession-plans-board-reforms-ce7850dddb8cf526"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "GGAL",
+   "headline": "UBS Adjusts Price Target on Grupo Financiero Galicia to $35 From $45, Keeps Neutral Rating",
+   "why": "analyst model: An analyst price target reduction with a neutral rating does not provide a positive catalyst.",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-grupo-financiero-galicia-to-35-from-45-keeps-neutral-rating-ce7850dddb8dfe2d"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "VOW3",
+   "headline": "BofA Revises Volkswagen Earnings Estimates and Price Objective",
+   "why": "analyst model: Bank of America updated estimates expecting an earnings trough in 2027, which is a near-term headwind.",
+   "url": "https://www.marketscreener.com/news/bofa-still-sees-earnings-trough-for-volkswagen-in-2027-estimates-price-objective-revised-ce7850ddd98ef422"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MBG",
+   "headline": "Mercedes-Benz Group AG: Release of Voting Rights Notification",
+   "why": "analyst model: Regulatory voting rights notification is a standard disclosure without immediate directional catalyst.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ACLN",
+   "headline": "Accelleron to bring maintenance operations in-house in Baden",
+   "why": "analyst model: Transitioning maintenance operations in-house is an operational change rather than a material financial driver.",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fnvidia-avancerar-i-teknikledd-uppgang-2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "SY1",
+   "headline": "Symrise AG: Release according to Article 40, Section 1 of the WpHG",
+   "why": "analyst model: Standard WpHG regulatory disclosure regarding voting rights.",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_330f99d1-d398-4630-a6da-5ebd747639f3"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "JBS",
+   "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
+   "why": "analyst model: Facing an investigation over a political donation creates regulatory and legal uncertainty.",
+   "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AVIO",
+   "headline": "Italian Government Golden Power Interventions in 2026",
+   "why": "analyst model: Government regulatory interventions and prescriptions represent compliance constraints.",
+   "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436"
   }
  ],
  "costs": {
   "2026-12-15": 0.0802813,
-  "2026-12-16": 0.0159373
+  "2026-12-16": 0.0159373,
+  "2026-12-17": 0.007762
  },
  "equity": {
   "2026-12-15": 99877.28,
-  "2026-12-16": 100102.38
+  "2026-12-16": 100102.38,
+  "2026-12-17": 100910.26
  },
  "errors": [
   {
@@ -2782,15 +2915,22 @@
    "date": "2026-12-15",
    "where": "buying",
    "error": "RuntimeError: no model answered: gemini-3.5-flash-lite: HTTP 503 from generativelanguage.googleapis.com/v1beta/openai/chat/completions | gemini-flash-latest: The read operation timed out | openrouter/"
+  },
+  {
+   "date": "2026-12-17",
+   "where": "buy VEI",
+   "error": "RuntimeError: HTTP 422 from paper-api.alpaca.markets/v2/orders"
   }
  ],
  "reports": [
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "reviewed": {
   "2026-12-15": 295,
-  "2026-12-16": 58
+  "2026-12-16": 58,
+  "2026-12-17": 30
  },
  "config": {
   "position_pct": 0.045,
@@ -2809,10 +2949,10 @@
   "rules": ""
  },
  "last_report": {
-  "date": "2026-12-16",
-  "text": "Anchorline pilot report, 2026-12-16\nPortfolio: $100,217.06 (+0.22%). Completed trades so far: 3 of 20.\n\nBOUGHT\n- DASH x26: DoorDash entered a partnership with American Airlines allowing AAdvantage members to earn miles on deliveries.\n  News: https://www.marketscreener.com/news/doordash-american-airlines-sign-deal-allowing-aadvantage-members-to-earn-miles-on-deliveries-ce7850dfd881f624\n- IOT x105: SECO launched Clea OS 3.0, a major updated embedded Linux operating system for industrial devices.\n  News: https://www.milanofinanza.it/news/seco-lancia-clea-os-3-0-il-nuovo-sistema-operativo-linux-per-l-industria-202612150832538054\n- NBIS x51: New coverage initiation with a 'Buy' rating by New Street Research can drive short-term institutional buying interest in Nebius Group.\n  News: https://www.marketscreener.com/news/new-street-initiates-nebius-at-buy-ce7850dfd988f12d\n- KLAR x306: Klarna has launched its payment services across the global UATP network, providing airlines with installment options which could expand its transaction volume.\n  News: https://www.prnewswire.com/news-releases/uatp-and-citcon-bring-klarnas-flexible-payment-options-to-airlines-302967330.html\n- MLTX x307: FDA accepted the BLA for sonelokimab with a PDUFA goal date of September 30, 2027, alongside a new Phase 3 trial initiation.\n  News: https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/0001213900-26-129482-index.htm\n- LYEL x321: Lyell Immunopharma announced strong updated clinical data showing a 93% overall response rate and 73% complete response rate for ronde-cel in large B-cell lymphoma.\n  News: https://www.sec.gov/Archives/edgar/data/1806952/000119312526496741/0001193125-26-496741-index.htm\n- IRMD x53: IRadimed Corporation declared a special cash dividend of $1.00 per share, which typically provides positive near-term price support.\n  News: https://www.sec.gov/Archives/edgar/data/1325618/000162828026079151/0001628280-26-079151-index.htm\n- PVLA x26: Palvella Therapeutics announced the dosing of the first patient in its Phase 3 VIRTA trial for QTORIN rapamycin in cutaneous venous malformations.\n  News: https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/0001193125-26-496727-index.htm\n\nSOLD\n- IOT: stop-loss hit, -170.06 USD (-4.30% against the market). Source benzinga/approval now trusted 0.71.\n- NBIS: target hit, +271.56 USD (+5.68% against the market). Source benzinga/analyst now trusted 0.80.\n- PVLA: target hit, +190.58 USD (+3.49% against the market). Source sec-8k/approval now trusted 0.89.\n\nSTILL HELD\n- DASH x26, open since 2026-12-15 (sold by trading day 3): DoorDash and American Airlines Announce Partnership for AAdvantage Miles\n- KLAR x306, open since 2026-12-15 (sold by trading day 3): Klarna Partners with UATP to Expand Flexible Payment Options to Airlines\n- MLTX x307, open since 2026-12-15 (sold by trading day 3): 8-K - MoonLake Immunotherapeutics (0001821586) (Filer)\n- LYEL x321, open since 2026-12-15 (sold by trading day 3): 8-K - Lyell Immunopharma, Inc. (0001806952) (Filer)\n- IRMD x53, open since 2026-12-15 (sold by trading day 3): 8-K - IRADIMED CORP (0001325618) (Filer)\n\nEMAILS RECEIVED\n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- genesis@superliving.ai: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- forms-receipts-noreply@google.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- support@alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- notification@slack-mail.com: ignored: not a verified email from the investment head \n- hello-elite@mail.alpaca.markets: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- posts-recaps@mail.instagram.com: ignored: not a verified email from the investment head \n- alerts@email.neon.tech: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- onboarding@resend.dev: ignored: not a verified email from the investment head \n- learning@mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- googleplay-noreply@google.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- vyom.bhatnagar16@gmail.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- sanya.kumari@apify.com: ignored: not a verified email from the investment head \n- ant.wilson@supabase.com: ignored: not a verified email from the investment head \n- unread-messages@mail.instagram.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@gradnext.co: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@survey.wework.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- support@readme.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- no-reply@accounts.google.com: ignored: not a verified email from the investment head \n- vyom_bhatnagar@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- follow-suggestions@mail.instagram.com: ignored: not a verified email from the investment head \n- no-reply@youtube.com: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- james@mail.hunter.io: ignored: not a verified email from the investment head \n- notifications@github.com: ignored: not a verified email from the investment head \n- hello@m.higgsfield.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n\nPROBLEMS: 10 errors since the last report, latest: buying: RuntimeError: no model answered: gemini-3.5-flash-lite: HTTP 503 from generativelanguage.googleapis.com/v1beta/openai/chat/completions | gemini-flash-latest: The read operation timed out | openrouter/\n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
+  "date": "2026-12-17",
+  "text": "Anchorline pilot report, 2026-12-17\nPortfolio: $100,910.26 (+0.91%). Completed trades so far: 9 of 20.\n\nBOUGHT\n- QBTS x505: D-Wave Quantum secured its first $15 million purchase agreement for a gate-model quantum computer.\n  News: https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer\n- UNH x13: UnitedHealth Group announced a $5 billion share repurchase plan for the 2027 fiscal year.\n  News: https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-dennoch-schwacher-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051\n- PEG x62: Scotiabank upgraded its price target and issued a buy rating for Public Service Enterprise Group.\n  News: https://ch.marketscreener.com/boerse-nachrichten/public-service-enterprise-group-inc-scotiabank-gibt-eine-kauf-bewertung-ab-ce7850dcd98bf527\n- UBER x77: Uber announced a partnership with Illumia to integrate Uber Eats and ride-hailing into campus platforms.\n  News: https://www.quantisnow.com/insight/uber-and-illumia-partner-to-advance-innovation-in-campus-dining-6831195\n- THFF x68: First Financial Corporation declared a quarterly dividend increase of 12.5% to $0.63 per share.\n  News: https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm\n- CFFI x46: C&F Financial Corporation authorized a new $10.0 million share repurchase program.\n  News: https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm\n- FLG x483: Liberty 77 Capital, affiliated with director Steven Mnuchin, disclosed a $50.1 million share purchase in Flagstar Bank.\n  News: https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today\n- CLF x419: Cleveland-Cliffs CFO Celso L. Goncalves Jr. purchased 50,000 shares for over $510,000.\n  News: https://www.moomoo.com/hans/news/post/1007795025/cleveland-cliffs-insider-bought-shares-worth-510875-according-to-a\n\nSOLD\n- DASH: time exit on trading day 2, -66.56 USD (-1.75% against the market). Source benzinga/contract now trusted 0.73.\n- IOT: stop-loss hit, -170.06 USD (-4.30% against the market). Source benzinga/approval now trusted 0.71.\n- NBIS: target hit, +271.56 USD (+5.68% against the market). Source benzinga/analyst now trusted 0.80.\n- KLAR: time exit on trading day 2, +67.32 USD (+1.02% against the market). Source benzinga/contract now trusted 0.74.\n- MLTX: time exit on trading day 2, -156.57 USD (-4.13% against the market). Source sec-8k/approval now trusted 0.84.\n- LYEL: time exit on trading day 2, -67.41 USD (-2.28% against the market). Source sec-8k/earnings now trusted 0.83.\n- IRMD: time exit on trading day 2, +85.33 USD (+1.15% against the market). Source sec-8k/other now trusted 0.86.\n- PVLA: target hit, +190.58 USD (+3.49% against the market). Source sec-8k/approval now trusted 0.89.\n- QBTS: target hit, +262.60 USD (+3.32% against the market). Source benzinga/contract now trusted 0.78.\n\nSTILL HELD\n- UNH x13, open since 2026-12-16 (sold by trading day 3): UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027\n- PEG x62, open since 2026-12-16 (sold by trading day 3): Scotiabank Upgrades Price Target for Public Service Enterprise Group\n- UBER x77, open since 2026-12-16 (sold by trading day 3): Uber and Illumia Announce Partnership for Campus Dining and Mobility\n- THFF x68, open since 2026-12-16 (sold by trading day 3): 8-K - FIRST FINANCIAL CORP /IN/ (0000714562) (Filer)\n- CFFI x46, open since 2026-12-16 (sold by trading day 3): 8-K - C & F FINANCIAL CORP (0000913341) (Filer)\n- FLG x483, open since 2026-12-16 (sold by trading day 3): Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank\n- CLF x419, open since 2026-12-16 (sold by trading day 3): Cleveland-Cliffs CFO Purchases Shares\n\nEMAILS RECEIVED\n- notifications@github.com: ignored: not a verified email from the investment head \n- hello@m.higgsfield.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-16T21:10:54+00:00",
+ "updated": "2026-12-17T17:12:26+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -2968,6 +3108,11 @@
    "t": "2026-12-16T20:57+00:00",
    "equity": 100114.58,
    "spy": 697.83
+  },
+  {
+   "t": "2026-12-17T17:12+00:00",
+   "equity": 100910.26,
+   "spy": 715.43
   }
  ],
  "prices": {
@@ -3515,6 +3660,10 @@
    [
     "2026-12-16T20:57+00:00",
     71.83
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    72.2
    ]
   ],
   "QBTS": [
@@ -3551,6 +3700,10 @@
    [
     "2026-12-16T20:57+00:00",
     58.43
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    59.315
    ]
   ],
   "UNH": [
@@ -3569,6 +3722,10 @@
    [
     "2026-12-16T20:57+00:00",
     339.39
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    345.94
    ]
   ],
   "CFFI": [
@@ -3583,6 +3740,10 @@
    [
     "2026-12-16T20:57+00:00",
     95.545
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    94.86
    ]
   ],
   "CLF": [
@@ -3597,6 +3758,10 @@
    [
     "2026-12-16T20:57+00:00",
     10.69
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    10.875
    ]
   ],
   "FLG": [
@@ -3611,6 +3776,10 @@
    [
     "2026-12-16T20:57+00:00",
     9.165
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    9.42
    ]
   ],
   "THFF": [
@@ -3625,6 +3794,10 @@
    [
     "2026-12-16T20:57+00:00",
     64.71
+   ],
+   [
+    "2026-12-17T17:12+00:00",
+    65.66
    ]
   ]
  }
