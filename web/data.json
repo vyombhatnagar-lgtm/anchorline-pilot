@@ -403,7 +403,7 @@
    "id": "al-e464b913b0afa0da6b60",
    "news_id": "sec-0001104659-26-138146-index.htm",
    "symbol": "STLD",
-   "qty": 22,
+   "qty": 22.0,
    "source": "sec-8k/guidance",
    "confidence": 0.85,
    "score": 0.722,
@@ -415,13 +415,15 @@
    "order_id": "b1bbbdda-ca64-4c6b-aa0a-a30d6de222a9",
    "status": "open",
    "entry_date": "2026-12-17",
-   "spy_entry": 715.34
+   "spy_entry": 715.34,
+   "entry_price": 203.19,
+   "filled": true
   },
   {
    "id": "al-47116bb5f40fdbedf407",
    "news_id": "sec-0001753926-26-002444-index.htm",
    "symbol": "RKLB",
-   "qty": 81,
+   "qty": 81.0,
    "source": "sec-8k/deal",
    "confidence": 0.8,
    "score": 0.68,
@@ -433,7 +435,45 @@
    "order_id": "d15d3b27-e115-4058-9e8d-f905b57683ba",
    "status": "open",
    "entry_date": "2026-12-17",
-   "spy_entry": 715.34
+   "spy_entry": 715.34,
+   "entry_price": 55.59,
+   "filled": true
+  },
+  {
+   "id": "al-e7d29154d1a41b5c226c",
+   "news_id": "bz-146691369",
+   "symbol": "FTC",
+   "qty": 27,
+   "source": "benzinga/contract",
+   "confidence": 0.7,
+   "score": 0.543,
+   "trust": 0.776,
+   "headline": "Filtronic Announces \u20ac5.9m Contract Win and H1 FY2027 Trading Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/filtronic--ftc/contract-win-and-half-year-trading-update/9930169",
+   "published": "2026-12-17T17:31:53Z",
+   "reason": "Filtronic secured a \u20ac5.9m follow-on contract for satellite constellation RF assemblies and reported inline H1 trading.",
+   "order_id": "1a7d06b3-9b4d-42d5-addb-c8967a27469c",
+   "status": "open",
+   "entry_date": "2026-12-17",
+   "spy_entry": 716.025
+  },
+  {
+   "id": "al-b1d75b03877d1dca7e1c",
+   "news_id": "bz-146691370",
+   "symbol": "BRSL",
+   "qty": 502,
+   "source": "benzinga/contract",
+   "confidence": 0.65,
+   "score": 0.504,
+   "trust": 0.776,
+   "headline": "Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System",
+   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+   "published": "2026-12-17T17:31:53Z",
+   "reason": "Brightstar Lottery extended its contract with WestLotto to upgrade its central system in Germany.",
+   "order_id": "ccad2a39-e4e1-4681-88e0-28659a41673e",
+   "status": "open",
+   "entry_date": "2026-12-17",
+   "spy_entry": 716.025
   }
  ],
  "trust": {
@@ -855,7 +895,33 @@
   "sec-0001493152-26-057155-index.htm",
   "sec-0001493152-26-057154-index.htm",
   "sec-0001753926-26-002444-index.htm",
-  "sec-0001493152-26-057149-index.htm"
+  "sec-0001493152-26-057149-index.htm",
+  "bz-146692810",
+  "bz-146692809",
+  "bz-146692808",
+  "bz-146692807",
+  "bz-146691371",
+  "bz-146691370",
+  "bz-146691369",
+  "bz-146691368",
+  "bz-146691367",
+  "bz-146691366",
+  "bz-146691365",
+  "bz-146691364",
+  "bz-146691363",
+  "bz-146691362",
+  "bz-146691361",
+  "bz-146691360",
+  "bz-146691359",
+  "bz-146691358",
+  "sec-0000950103-26-019386-index.htm",
+  "sec-0001493152-26-057147-index.htm",
+  "sec-0001193125-26-500457-index.htm",
+  "sec-0001062993-26-006594-index.htm",
+  "sec-0001104659-26-138118-index.htm",
+  "sec-0001104659-26-138117-index.htm",
+  "sec-0001437749-26-040098-index.htm",
+  "sec-0001193125-26-500423-index.htm"
  ],
  "mail_seen": [
   "bc50f6f4f14c08898181fd7237e81559e69a5f7f",
@@ -1520,90 +1586,6 @@
   }
  ],
  "skips": [
-  {
-   "date": "2026-12-15",
-   "symbol": "JDW",
-   "headline": "J D Wetherspoon plc Announces Total Voting Rights",
-   "why": "analyst model: Routine disclosure of total voting rights.",
-   "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/total-voting-rights/9927074"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "GVR",
-   "headline": "Glenveagh Properties plc Announces Weekly Share Buyback Transaction",
-   "why": "analyst model: Routine weekly share buyback update.",
-   "url": "https://direct.euronext.com/api/PublicAnnouncements/RISDocument/202612140200RNS_____UKDISCLO_20261214_0238H.xml.xmlc.xml.html?id=79a5178c-fcc5-49dd-86d2-3903e91a25dc"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "GVR",
-   "headline": "Morgan Stanley Notifies Glenveagh Properties of Major Holdings Change",
-   "why": "analyst model: Standard major holdings notification regarding Morgan Stanley crossing a threshold.",
-   "url": "https://uk.advfn.com/stock-market/share-news/Glenveagh-Properties-plc-Holdings-in-Company/99897085"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "MPE",
-   "headline": "M.P. Evans Group PLC Announces Share Purchase for Cancellation",
-   "why": "analyst model: Routine share purchase for cancellation.",
-   "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/transaction-in-own-shares/9925193"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "TRB",
-   "headline": "Tribal Group plc Announces Change of Name to TRB Group plc",
-   "why": "analyst model: Corporate name change following asset sales.",
-   "url": "https://www.investegate.co.uk/announcement/rns/tribal-group--trb/change-of-name/9926897"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "RKH",
-   "headline": "Rockhopper Exploration Announces Allotment of 1,500,000 New Ordinary Shares",
-   "why": "analyst model: Allotment of new ordinary shares following option exercises creates slight dilution without immediate positive earnings impact.",
-   "url": "https://www.investegate.co.uk/announcement/rns/rockhopper-exploration--rkh/exercise-of-options-total-voting-rights/9925210"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "FGP",
-   "headline": "FirstGroup plc Announces Director/PDMR Shareholding",
-   "why": "analyst model: Routine minor share purchase by an executive through an incentive plan.",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394487-firstgroup-plc-director-pdmr-shareholding-008.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CLIG",
-   "headline": "City of London Investment Group PLC Announces Employee Benefit Trust Share Purchase",
-   "why": "analyst model: Routine share purchase by an Employee Benefit Trust.",
-   "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/holding-s-in-company/9926383"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "DEBS",
-   "headline": "Debenhams Group Launches AI-Powered Shopping Assistant",
-   "why": "analyst model: Launch of a customer-facing AI shopping feature is a minor operational update.",
-   "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "SAG",
-   "headline": "AB Dynamics plc Responds to Science Group plc Shareholding",
-   "why": "analyst model: Corporate response to an external stakeholder's shareholding disclosure.",
-   "url": "https://www.investegate.co.uk/announcement/rns/ab-dynamics--abdp/statement-following-science-group-plc-announcement/9922792"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "VSVS",
-   "headline": "Vesuvius plc: Holding(s) in Company Notification",
-   "why": "analyst model: Standard regulatory notification of major shareholdings.",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70382674-vesuvius-plc-holding-s-in-company-008.htm"
-  },
-  {
-   "date": "2026-12-15",
-   "symbol": "CKN",
-   "headline": "Clarksons Securities Serves as Financial Advisor in SEACOR Marine Take-Private Transaction",
-   "why": "analyst model: Disclosure of a financial advisory role in a transaction.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421197/0/en/seacor-marine-to-be-acquired-by-britoil-in-all-cash-transaction.html"
-  },
   {
    "date": "2026-12-15",
    "symbol": "AASP",
@@ -2919,17 +2901,101 @@
    "headline": "SGS Laboratories in China Gain FIBA Accreditation",
    "why": "analyst model: SGS laboratories in China gained FIBA equipment testing accreditation, which is a minor operational development.",
    "url": "https://news.europawire.eu/basketball-equipment-makers-gain-fiba-testing-access-through-three-sgs-labs-in-china/2026/12/17/15/32/04/195306/"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "IA",
+   "headline": "8-K - INNOVATIVE SOLUTIONS & SUPPORT INC (0000836690) (Filer)",
+   "why": "already up too much today; not chasing",
+   "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "INAB",
+   "headline": "8-K - IN8BIO, INC. (0001740279) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526500423/0001193125-26-500423-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "HDSN",
+   "headline": "8-K - HUDSON TECHNOLOGIES INC /NY (0000925528) (Filer)",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926138118/0001104659-26-138118-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AVON",
+   "headline": "Avon Protection Named as Industry Partner for U.S. Army High-Cut Helmet Modernization",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.dvidshub.net/news/581680/army-advances-high-cut-helmet-modernization-better-protect-and-connect-soldiers"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "VTU",
+   "headline": "Vertu Motors Acquires Two UK Car Dealerships for \u00a315.6 Million",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.marketscreener.com/news/vertu-motors-buys-two-uk-car-dealerships-for-gbp15-6-million-ce7850ddd98bf420"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "BYIT",
+   "headline": "Warburtons Deploys ControlUp ONE Platform Supplied by Bytes",
+   "why": "no usable price data, or under $5",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422402/0/en/warburtons-selects-controlup-one-to-simplify-it-operations-and-drive-digital-workspace-automation.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AXIN",
+   "headline": "Axiom and the OpenSSL Foundation Announce the First Formal Proof of Functional Correctness for OpenSSL's TLS 1.3 Client",
+   "why": "analyst model: Axiom and OpenSSL announced a formal proof of functional correctness for the OpenSSL TLS 1.3 client, which is a technical milestone but lacks immediate commerci",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27486201"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "CMPS",
+   "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
+   "why": "analyst model: COMPASS Pathways plans to donate COMP360 to veterans contingent upon future FDA approval, which is too far off for a 1-2 day trading horizon.",
+   "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "WOLF",
+   "headline": "8-K - WOLFSPEED, INC. (0000895419) (Filer)",
+   "why": "analyst model: Wolfspeed entered into a securities purchase agreement for a private placement, which dilutes existing shareholders.",
+   "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AON",
+   "headline": "Aon Advises Enlight on Acquisition of EEF",
+   "why": "analyst model: Aon served as an advisor on an acquisition, which is typically immaterial to Aon's overall share price.",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170600PRIMZONEFULLFEED9897889"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "ARQQ",
+   "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
+   "why": "analyst model: Arqit Quantum reported annual fiscal results with very low revenue of $990,000.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "RPI",
+   "headline": "Raspberry Pi Shares Rise Amid Tech Sector Optimism",
+   "why": "analyst model: Share price movement recap driven by broad European tech sector optimism rather than company-specific news.",
+   "url": "https://tnonline.uol.com.br/noticias/economia/bolsas-da-europa-fecham-em-alta-com-recuperacao-de-tecnologia-e-decisoes-do-bce-e-boe-1183147"
   }
  ],
  "costs": {
   "2026-12-15": 0.0802813,
   "2026-12-16": 0.0159373,
-  "2026-12-17": 0.0167077
+  "2026-12-17": 0.0227664
  },
  "equity": {
   "2026-12-15": 99877.28,
   "2026-12-16": 100102.38,
-  "2026-12-17": 100940.8
+  "2026-12-17": 101030.96
  },
  "errors": [
   {
@@ -3006,7 +3072,7 @@
  "reviewed": {
   "2026-12-15": 295,
   "2026-12-16": 58,
-  "2026-12-17": 58
+  "2026-12-17": 84
  },
  "config": {
   "position_pct": 0.045,
@@ -3028,7 +3094,7 @@
   "date": "2026-12-17",
   "text": "Anchorline pilot report, 2026-12-17\nPortfolio: $100,910.26 (+0.91%). Completed trades so far: 9 of 20.\n\nBOUGHT\n- QBTS x505: D-Wave Quantum secured its first $15 million purchase agreement for a gate-model quantum computer.\n  News: https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer\n- UNH x13: UnitedHealth Group announced a $5 billion share repurchase plan for the 2027 fiscal year.\n  News: https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-dennoch-schwacher-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051\n- PEG x62: Scotiabank upgraded its price target and issued a buy rating for Public Service Enterprise Group.\n  News: https://ch.marketscreener.com/boerse-nachrichten/public-service-enterprise-group-inc-scotiabank-gibt-eine-kauf-bewertung-ab-ce7850dcd98bf527\n- UBER x77: Uber announced a partnership with Illumia to integrate Uber Eats and ride-hailing into campus platforms.\n  News: https://www.quantisnow.com/insight/uber-and-illumia-partner-to-advance-innovation-in-campus-dining-6831195\n- THFF x68: First Financial Corporation declared a quarterly dividend increase of 12.5% to $0.63 per share.\n  News: https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm\n- CFFI x46: C&F Financial Corporation authorized a new $10.0 million share repurchase program.\n  News: https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm\n- FLG x483: Liberty 77 Capital, affiliated with director Steven Mnuchin, disclosed a $50.1 million share purchase in Flagstar Bank.\n  News: https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today\n- CLF x419: Cleveland-Cliffs CFO Celso L. Goncalves Jr. purchased 50,000 shares for over $510,000.\n  News: https://www.moomoo.com/hans/news/post/1007795025/cleveland-cliffs-insider-bought-shares-worth-510875-according-to-a\n\nSOLD\n- DASH: time exit on trading day 2, -66.56 USD (-1.75% against the market). Source benzinga/contract now trusted 0.73.\n- IOT: stop-loss hit, -170.06 USD (-4.30% against the market). Source benzinga/approval now trusted 0.71.\n- NBIS: target hit, +271.56 USD (+5.68% against the market). Source benzinga/analyst now trusted 0.80.\n- KLAR: time exit on trading day 2, +67.32 USD (+1.02% against the market). Source benzinga/contract now trusted 0.74.\n- MLTX: time exit on trading day 2, -156.57 USD (-4.13% against the market). Source sec-8k/approval now trusted 0.84.\n- LYEL: time exit on trading day 2, -67.41 USD (-2.28% against the market). Source sec-8k/earnings now trusted 0.83.\n- IRMD: time exit on trading day 2, +85.33 USD (+1.15% against the market). Source sec-8k/other now trusted 0.86.\n- PVLA: target hit, +190.58 USD (+3.49% against the market). Source sec-8k/approval now trusted 0.89.\n- QBTS: target hit, +262.60 USD (+3.32% against the market). Source benzinga/contract now trusted 0.78.\n\nSTILL HELD\n- UNH x13, open since 2026-12-16 (sold by trading day 3): UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027\n- PEG x62, open since 2026-12-16 (sold by trading day 3): Scotiabank Upgrades Price Target for Public Service Enterprise Group\n- UBER x77, open since 2026-12-16 (sold by trading day 3): Uber and Illumia Announce Partnership for Campus Dining and Mobility\n- THFF x68, open since 2026-12-16 (sold by trading day 3): 8-K - FIRST FINANCIAL CORP /IN/ (0000714562) (Filer)\n- CFFI x46, open since 2026-12-16 (sold by trading day 3): 8-K - C & F FINANCIAL CORP (0000913341) (Filer)\n- FLG x483, open since 2026-12-16 (sold by trading day 3): Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank\n- CLF x419, open since 2026-12-16 (sold by trading day 3): Cleveland-Cliffs CFO Purchases Shares\n\nEMAILS RECEIVED\n- notifications@github.com: ignored: not a verified email from the investment head \n- hello@m.higgsfield.ai: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- careerprep@mesaschool.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- noreply@mesaschool.co.in: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-17T17:23:11+00:00",
+ "updated": "2026-12-17T17:34:28+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -3194,6 +3260,11 @@
    "t": "2026-12-17T17:22+00:00",
    "equity": 100940.8,
    "spy": 715.38
+  },
+  {
+   "t": "2026-12-17T17:34+00:00",
+   "equity": 101030.96,
+   "spy": 716
   }
  ],
  "prices": {
@@ -3749,6 +3820,10 @@
    [
     "2026-12-17T17:22+00:00",
     72.1
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    72.15
    ]
   ],
   "QBTS": [
@@ -3793,6 +3868,10 @@
    [
     "2026-12-17T17:22+00:00",
     59.385
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    59.445
    ]
   ],
   "UNH": [
@@ -3819,6 +3898,10 @@
    [
     "2026-12-17T17:22+00:00",
     345.16
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    346.57
    ]
   ],
   "CFFI": [
@@ -3840,6 +3923,10 @@
    ],
    [
     "2026-12-17T17:22+00:00",
+    94.86
+   ],
+   [
+    "2026-12-17T17:34+00:00",
     94.86
    ]
   ],
@@ -3863,6 +3950,10 @@
    [
     "2026-12-17T17:22+00:00",
     10.87
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    10.925
    ]
   ],
   "FLG": [
@@ -3885,6 +3976,10 @@
    [
     "2026-12-17T17:22+00:00",
     9.455
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    9.475
    ]
   ],
   "THFF": [
@@ -3907,12 +4002,32 @@
    [
     "2026-12-17T17:22+00:00",
     65.66
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    65.66
    ]
   ],
   "MICC": [
    [
     "2026-12-17T17:22+00:00",
     20.06
+   ],
+   [
+    "2026-12-17T17:34+00:00",
+    20.055
+   ]
+  ],
+  "RKLB": [
+   [
+    "2026-12-17T17:34+00:00",
+    55.7
+   ]
+  ],
+  "STLD": [
+   [
+    "2026-12-17T17:34+00:00",
+    203.83
    ]
   ]
  }
