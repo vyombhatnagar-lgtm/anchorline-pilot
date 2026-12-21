@@ -1287,7 +1287,31 @@
   "63e7596e0613dac8fa3f28b7a7366ad74f39f8e8",
   "f16672b5a88f9fe644116f44e796ead59d544997",
   "f898c4c669a47c01d403bf1ec95bcb699e53b3ea",
-  "f806d3b4165e038ea8f038ed343e11dff9d2c531"
+  "f806d3b4165e038ea8f038ed343e11dff9d2c531",
+  "ffc60eb39479761a293a5be360a63b57312ebdb4",
+  "dbf3f35d209a40c717ece16f3ae71ff3265a9fd0",
+  "71475b1527bd18c93c36fe4bf3d0371675e42790",
+  "f112dec95b19c49a9ed10b163570b4a077f9f366",
+  "c37136157dd7d13558aa679f77ddb88d492bb741",
+  "c9dd3e6a2710bbd405830ebb59fd457e7411fa6f",
+  "aa8b5c42d399f9494da946d7ede5e8ae8fae6685",
+  "5c2455f2e737dd113ffe7b16d646b02d1c4d98c9",
+  "2113bc58d86971c51222a2cc878af86a957b7514",
+  "805f121dc2379b980902d7c4a9bec4665280ff38",
+  "e2004f329fd1d05f599b4e550e0ee9519fa05d87",
+  "a4627d89dd310907b16cb4d4c46a9d721ead6693",
+  "6cfa88ee7132bbccc6db43291a3319713b0d94cf",
+  "fb10083def86f0d3d35e926cdca96f0d92a388fb",
+  "692a77a293f041df45a7eab3d9193295cbfbb4ee",
+  "1a6315940d14b9414351b802bff3e39639bdab07",
+  "49b388234eaf90428a10ffee3b79a833aa431f70",
+  "15c7f1e839a4883f3c9205bd5f0b582a66564232",
+  "519c0ce3729a9d1286c89219d6881865edf5ed86",
+  "814838cebfc575acb65cace9ef34cb23ff454ade",
+  "ecf183c7483afcd467b2dd4c4f08fe04b6777ddf",
+  "eaabb8a835a415e005a3ee57b0e405262beb42fe",
+  "22ecaded3112525f128752295d4dd23475e4edf5",
+  "a09b0fc6350128023218be5b3c5de3f3272117e6"
  ],
  "changes": [
   {
@@ -1937,6 +1961,150 @@
    "date": "2026-12-18",
    "from": "welcome@supabase.com",
    "subject": "Supa Update December 2026",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83d\udcb0 Google Gemini Gets a Wallet",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "info@the-ken.com",
+   "subject": "Spicejet is grounded. With Adani sizing up the runway, Indigo is the one to worry about",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83e\udd10 Secrets People Only Tell AI",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "info@the-ken.com",
+   "subject": "First Principles: Our Sunday t\u00eate-\u00e0-t\u00eate",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "info@the-ken.com",
+   "subject": "GCCs fail to save techies, the rise and fall of vibe-coding startup Rocket, IRCTC\u2019s attempts to woo Taj and Oberoi, and ",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Behavioural Assessment MRS 4 | 21st to 30th December | Book Your Behavioural Slot",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Problem Solving Assessment (MRS 4): 21st to 30th December | Book Your GradNext Slot",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Invitation: Divya Agarwal <> Vyom Bhatnagar @ Mon Dec 28, 2026 9pm - 10pm (IST) (vyom_bhatnagar@pg27.mesaschool.co)",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "hi@mail.theresanaiforthat.com",
+   "subject": "\ud83c\udfac TAAFT Video Generator Hits 10,000,000 Users",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "info@the-ken.com",
+   "subject": "Don\u2019t be fooled by India\u2019s car exports. We\u2019re in for a world of pain",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "onboarding@resend.dev",
+   "subject": "Your week in rooms \u00b7 5 registrations close this week, 21 Dec",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "learning@mesaschool.co",
+   "subject": "AI hackathons this week: 22 open, 2 new",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "info@the-ken.com",
+   "subject": "The business of making young people feel \u2018smart\u2019\u2014and less lonely",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Data 102 | Term 2 | End Term Exam: your exam workbook link",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "learning@pg27.mesaschool.co",
+   "subject": "Data 102 | Term 2 | End Term Exam: your submitted copy (PDF)",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "noreply@mesaschool.co.in",
+   "subject": "Your Mesa - Nexus sign-in code",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "signwelldocs@signwell.com",
+   "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace Undertaking",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "unread-messages@mail.instagram.com",
+   "subject": "From aa18dit and 1 other: 2 unread messages",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "james@mail.hunter.io",
+   "subject": "Email writing 101",
+   "result": "ignored: not a verified email from the investment head"
+  },
+  {
+   "date": "2026-12-21",
+   "from": "ship@info.vercel.com",
+   "subject": "Introducing Token Pass: Get up to $100 in tokens for $5/month",
    "result": "ignored: not a verified email from the investment head"
   }
  ],
@@ -3352,7 +3520,8 @@
   "2026-12-15": 99877.28,
   "2026-12-16": 100102.38,
   "2026-12-17": 101141.14,
-  "2026-12-18": 101773.73
+  "2026-12-18": 101773.73,
+  "2026-12-21": 101772.96
  },
  "errors": [
   {
@@ -3452,7 +3621,7 @@
   "date": "2026-12-18",
   "text": "Anchorline pilot report, 2026-12-18\nPortfolio: $101,685.13 (+1.69%). Completed trades so far: 16 of 20.\n\nBOUGHT\n- MICC x223: Kwality Wall's signed definitive agreements to acquire ice cream brand Go Zero.\n  News: https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846\n- STLD x22: Steel Dynamics provided fourth quarter earnings guidance well above sequential and prior-year results.\n  News: https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/0001104659-26-138146-index.htm\n- RKLB x81: Rocket Lab completed its acquisition of Iridium, issuing cash and stock considerations.\n  News: https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm\n- FTC x27: Filtronic secured a \u20ac5.9m follow-on contract for satellite constellation RF assemblies and reported inline H1 trading.\n  News: https://www.investegate.co.uk/announcement/rns/filtronic--ftc/contract-win-and-half-year-trading-update/9930169\n- BRSL x502: Brightstar Lottery extended its contract with WestLotto to upgrade its central system in Germany.\n  News: https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/\n- CTAS x20: Cintas reported fiscal Q2 revenue growth of 9.5% and organic revenue growth of 9.3%, beating prior-year figures.\n  News: https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm\n- SNY x87: EUROAPI entered into a significant six-year supply agreement with Sanofi.\n  News: https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html\n- TVTX x74: Travere Therapeutics received Swissmedic approval for FILSPARI for the treatment of IgA nephropathy.\n  News: https://www.finanzen.net/nachrichten/alle/csl_2?intpagenr=2\n\nSOLD\n- QBTS: target hit, +262.60 USD (+3.32% against the market). Source benzinga/contract now trusted 0.78.\n- UNH: time exit on trading day 2, +74.75 USD (-1.02% against the market). Source benzinga/guidance now trusted 0.74.\n- PEG: time exit on trading day 2, +26.66 USD (-2.11% against the market). Source benzinga/analyst now trusted 0.78.\n- UBER: time exit on trading day 2, +98.73 USD (-0.49% against the market). Source benzinga/deal now trusted 0.74.\n- THFF: time exit on trading day 2, +39.44 USD (-1.84% against the market). Source sec-8k/guidance now trusted 0.83.\n- CFFI: time exit on trading day 2, +84.18 USD (-0.81% against the market). Source sec-8k/other now trusted 0.85.\n- FLG: time exit on trading day 2, +115.92 USD (-0.13% against the market). Source benzinga/other now trusted 0.75.\n- CLF: time exit on trading day 2, +150.84 USD (+0.65% against the market). Source benzinga/other now trusted 0.76.\n\nSTILL HELD\n- MICC x223, open since 2026-12-17 (sold by trading day 3): Kwality Wall's (India) Limited to Acquire Go Zero\n- STLD x22, open since 2026-12-17 (sold by trading day 3): 8-K - STEEL DYNAMICS INC (0001022671) (Filer)\n- RKLB x81, open since 2026-12-17 (sold by trading day 3): 8-K - Rocket Lab Corp (0001819994) (Filer)\n- FTC x27, open since 2026-12-17 (sold by trading day 3): Filtronic Announces \u20ac5.9m Contract Win and H1 FY2027 Trading Update\n- BRSL x502, open since 2026-12-17 (sold by trading day 3): Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System\n- CTAS x20, open since 2026-12-17 (sold by trading day 3): 8-K - CINTAS CORP (0000723254) (Filer)\n- SNY x87, open since 2026-12-17 (sold by trading day 3): EUROAPI and Sanofi Sign Six-Year API Supply Agreement\n- TVTX x74, open since 2026-12-17 (sold by trading day 3): CSL Vifor and Travere Therapeutics Announce Swissmedic Approval of FILSPARI\u00ae (sparsentan) for IgA Nephropathy\n\nEMAILS RECEIVED\n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- hi@mail.gradnext.co: ignored: not a verified email from the investment head \n- app@mail.alpaca.markets: ignored: not a verified email from the investment head \n- ship@info.vercel.com: ignored: not a verified email from the investment head \n- hi@mail.theresanaiforthat.com: ignored: not a verified email from the investment head \n- google-noreply@google.com: ignored: not a verified email from the investment head \n- fred@fireflies.ai: ignored: not a verified email from the investment head \n- learning@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- info@the-ken.com: ignored: not a verified email from the investment head \n- contact@hunter.io: ignored: not a verified email from the investment head \n- signwelldocs@signwell.com: ignored: not a verified email from the investment head \n- squad_2@pg27.mesaschool.co: ignored: not a verified email from the investment head \n- welcome@zenrows.com: ignored: not a verified email from the investment head \n- squad_1@pg27.mesaschool.co: Lowered the maximum single stock portfolio limit to 5%. {'max_stock_pct': 0.05}\n- welcome@supabase.com: ignored: not a verified email from the investment head \n\nPROBLEMS: 3 errors since the last report, latest: buy ALE: RuntimeError: HTTP 422 from paper-api.alpaca.markets/v2/orders\n\nSent by the system's own account: VYOM_BHATNAGAR@PG27.MESASCHOOL.CO \n\nDashboard: https://anchorline-pilot-web.vercel.app"
  },
- "updated": "2026-12-18T21:12:26+00:00",
+ "updated": "2026-12-21T20:11:33+00:00",
  "series": [
   {
    "t": "2026-12-15T15:28+00:00",
@@ -3838,6 +4007,11 @@
    "t": "2026-12-18T20:50+00:00",
    "equity": 101773.73,
    "spy": 726.695
+  },
+  {
+   "t": "2026-12-21T20:11+00:00",
+   "equity": 101772.96,
+   "spy": 731.14
   }
  ],
  "prices": {
